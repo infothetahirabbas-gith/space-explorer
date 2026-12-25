@@ -1,0 +1,26 @@
+-- Space PostgreSQL schema (Prisma-compatible model documented in docs/CMS.md)
+CREATE TABLE users(id UUID PRIMARY KEY, email TEXT UNIQUE NOT NULL, role TEXT NOT NULL CHECK(role IN ('admin','editor','author','reviewer','reader')), created_at TIMESTAMPTZ DEFAULT now());
+CREATE TABLE authors(id UUID PRIMARY KEY, user_id UUID REFERENCES users(id), name TEXT NOT NULL, bio TEXT, credentials TEXT);
+CREATE TABLE agencies(id UUID PRIMARY KEY, slug TEXT UNIQUE NOT NULL, name TEXT NOT NULL, country TEXT, kind TEXT, summary TEXT, official_url TEXT);
+CREATE TABLE celestial_objects(id UUID PRIMARY KEY, slug TEXT UNIQUE NOT NULL, name TEXT NOT NULL, kind TEXT NOT NULL, summary TEXT, facts JSONB DEFAULT '{}', parent_id UUID REFERENCES celestial_objects(id));
+CREATE TABLE planetary_systems(id UUID PRIMARY KEY, name TEXT NOT NULL, host_star TEXT, distance_ly NUMERIC);
+CREATE TABLE missions(id UUID PRIMARY KEY, slug TEXT UNIQUE NOT NULL, name TEXT NOT NULL, agency_id UUID REFERENCES agencies(id), launch_date DATE, status TEXT CHECK(status IN ('planned','active','completed','cancelled')), destination TEXT, objectives TEXT, discoveries TEXT);
+CREATE TABLE astronauts(id UUID PRIMARY KEY, slug TEXT UNIQUE NOT NULL, name TEXT NOT NULL, agency_id UUID REFERENCES agencies(id), bio TEXT);
+CREATE TABLE spacecraft(id UUID PRIMARY KEY, slug TEXT UNIQUE NOT NULL, name TEXT NOT NULL, mission_id UUID REFERENCES missions(id), kind TEXT);
+CREATE TABLE telescopes(id UUID PRIMARY KEY, slug TEXT UNIQUE NOT NULL, name TEXT NOT NULL, agency_id UUID REFERENCES agencies(id), wavelength TEXT);
+CREATE TABLE articles(id UUID PRIMARY KEY, slug TEXT UNIQUE NOT NULL, title TEXT NOT NULL, body TEXT, author_id UUID REFERENCES authors(id), status TEXT CHECK(status IN ('draft','review','published','archived')), published_at TIMESTAMPTZ, seo JSONB DEFAULT '{}');
+CREATE TABLE discoveries(id UUID PRIMARY KEY, title TEXT NOT NULL, discovered_on DATE, source TEXT, evidence TEXT, uncertainty TEXT);
+CREATE TABLE research_papers(id UUID PRIMARY KEY, title TEXT NOT NULL, doi TEXT, url TEXT, published_on DATE);
+CREATE TABLE sources(id UUID PRIMARY KEY, name TEXT NOT NULL, url TEXT, kind TEXT, licence TEXT);
+CREATE TABLE observations(id UUID PRIMARY KEY, object_id UUID REFERENCES celestial_objects(id), telescope_id UUID REFERENCES telescopes(id), observed_on DATE, source_id UUID REFERENCES sources(id));
+CREATE TABLE timeline_events(id UUID PRIMARY KEY, event_year INT NOT NULL, title TEXT NOT NULL, description TEXT);
+CREATE TABLE media(id UUID PRIMARY KEY, url TEXT NOT NULL, alt TEXT NOT NULL, credit TEXT, licence TEXT, source_id UUID REFERENCES sources(id), captured_on DATE);
+CREATE TABLE relationships(id UUID PRIMARY KEY, from_kind TEXT, from_id UUID, relation TEXT, to_kind TEXT, to_id UUID);
+CREATE TABLE ai_conversations(id UUID PRIMARY KEY, user_id UUID REFERENCES users(id), created_at TIMESTAMPTZ DEFAULT now());
+CREATE TABLE ai_citations(id UUID PRIMARY KEY, conversation_id UUID REFERENCES ai_conversations(id), source_id UUID REFERENCES sources(id), claim TEXT);
+CREATE TABLE space_data(id UUID PRIMARY KEY, module TEXT NOT NULL, payload JSONB, source TEXT, retrieved_at TIMESTAMPTZ, units TEXT, status TEXT);
+CREATE TABLE bookmarks(id UUID PRIMARY KEY, user_id UUID REFERENCES users(id), path TEXT NOT NULL, created_at TIMESTAMPTZ DEFAULT now());
+CREATE TABLE learning_paths(id UUID PRIMARY KEY, slug TEXT UNIQUE NOT NULL, title TEXT NOT NULL, level TEXT, duration TEXT);
+CREATE INDEX idx_missions_status ON missions(status);
+CREATE INDEX idx_articles_status ON articles(status);
+CREATE INDEX idx_objects_kind ON celestial_objects(kind);
