@@ -1,7 +1,8 @@
 import type {Metadata} from "next";import Link from "next/link";import {notFound} from "next/navigation";
 import {allPages,pageByPath,childrenOf,missions,discoveries,timeline,articles,glossary,learn,agencies} from "@/lib/content";
-import {site,abs} from "@/lib/site";import {Breadcrumbs,Card,JsonLd,PlanetOrb,SectionHead} from "@/components/ui";
-import {SolarExplorer,UniverseExplorer,Compare,SearchBox,AIDiscovery,Quiz,MissionFilter,Tools,Apod,Bookmark,SavedList,HonestForm} from "@/components/interactive";
+import {site,abs} from "@/lib/site";import {Breadcrumbs,Card,JsonLd,PlanetOrb,SectionHead,ImgCard,HeroImage} from "@/components/ui";
+import {imgFor} from "@/lib/images";
+import {SolarExplorer,UniverseExplorer,Compare,SearchBox,AIDiscovery,Quiz,MissionFilter,Tools,Apod,Bookmark,SavedList,HonestForm,Reveal} from "@/components/interactive";
 export function generateStaticParams(){return allPages.map(p=>({slug:p.path.split("/")}))}
 export async function generateMetadata({params}:{params:Promise<{slug:string[]}>}):Promise<Metadata>{
  const {slug}=await params;const page=pageByPath(slug.join("/"));if(!page)return{};
@@ -20,7 +21,11 @@ export default async function Page({params}:{params:Promise<{slug:string[]}>}){
   {"@type":page.type==="article"?"Article":page.type==="glossary"?"DefinedTerm":"WebPage",name:page.title,headline:page.title,description:page.summary,url:abs("/"+path+"/"),isPartOf:{"@type":"WebSite",name:site.name,url:site.url}},
   {"@type":"BreadcrumbList",itemListElement:[{"@type":"ListItem",position:1,name:"Home",item:site.url+"/"},{"@type":"ListItem",position:2,name:page.title,item:abs("/"+path+"/")}]}]}}/>
  <Breadcrumbs path={path} title={page.title}/>
- <section className="relative overflow-hidden rounded-3xl mt-4 p-7 md:p-12 stars" style={{background:`radial-gradient(ellipse at 85% 10%,${color}55,transparent 55%),linear-gradient(150deg,#111b35,#080d1a)`}}>
+ <section className="relative overflow-hidden rounded-3xl mt-4 p-7 md:p-12">
+  <img src={imgFor(path,page.title).src} alt={imgFor(path,page.title).alt} className="absolute inset-0 h-full w-full object-cover kenburns"/>
+  <div className="absolute inset-0" style={{background:`linear-gradient(100deg,rgba(8,13,26,.95) 34%,rgba(17,27,53,.78) 68%,${color}44)`}}/>
+  <span className="absolute bottom-2.5 right-4 mono text-[10px] text-white/60">Credit: {imgFor(path,page.title).credit}</span>
+  <div className="relative">
   <div className="flex flex-wrap items-start justify-between gap-6">
    <div className="max-w-3xl"><p className="chip !text-[#fbbf24]">{page.cat}</p>
    <h1 className="text-4xl md:text-6xl font-bold mt-4 leading-tight">{page.title}</h1>
@@ -28,7 +33,7 @@ export default async function Page({params}:{params:Promise<{slug:string[]}>}){
    <div className="flex flex-wrap gap-3 mt-6"><Bookmark path={"/"+path+"/"} title={page.title}/><Link className="btn btn-ghost text-sm" href="/ai-discovery/">Ask Space AI</Link><Link className="btn btn-ghost text-sm" href="/search/">Search</Link></div></div>
    {(page.type==="planet"||page.type==="hub")&&<div className="hidden md:block"><PlanetOrb color={color} size={150} label={page.title}/></div>}
   </div>
-  <dl className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3 mt-9">{page.facts.map(([k,v])=><div key={k} className="rounded-xl bg-black/30 border border-white/10 px-3 py-3"><dt className="mono text-[10px] uppercase tracking-wider text-[#42c6d8]">{k}</dt><dd className="font-semibold text-sm mt-0.5">{v}</dd></div>)}</dl>
+  <dl className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3 mt-9">{page.facts.map(([k,v])=><div key={k} className="rounded-xl bg-black/30 border border-white/10 px-3 py-3"><dt className="mono text-[10px] uppercase tracking-wider text-[#42c6d8]">{k}</dt><dd className="font-semibold text-sm mt-0.5">{v}</dd></div>)}</dl></div>
  </section>
 
  {path==="space-missions"&&<section className="py-12"><SectionHead kicker="Mission Database" title="Filter by agency and status"/><MissionFilter/></section>}
@@ -61,6 +66,7 @@ export default async function Page({params}:{params:Promise<{slug:string[]}>}){
    {page.points.map((p,i)=><p key={i}>{p}</p>)}
    <h2 className="text-2xl font-bold text-white pt-3">Evidence and uncertainty</h2>
    <p>Space separates measured facts, estimates and open questions. Measurements on this page carry units and, where values change with new discoveries, such as moon counts and exoplanet totals, they are dated estimates rather than permanent truths. Planned missions are labelled planned; nothing future is written as completed.</p>
+   <HeroImage image={imgFor(path+" gallery",page.title)} className="h-72 my-4"/>
    <h2 className="text-2xl font-bold text-white pt-3">Frequently asked</h2>
    <details className="card p-4"><summary className="font-semibold cursor-pointer">What is {page.title} in one line?</summary><p className="mt-2 text-[#a7b3cc]">{page.summary}</p></details>
    <details className="card p-4"><summary className="font-semibold cursor-pointer">Where can I verify this?</summary><p className="mt-2 text-[#a7b3cc]">Primary references are agency mission and data pages (NASA, ESA, ISRO, JAXA), the NASA Exoplanet Archive, JPL Small-Body Database and peer-reviewed literature. Start from our Research Library and Resources pages.</p></details>
@@ -74,7 +80,7 @@ export default async function Page({params}:{params:Promise<{slug:string[]}>}){
  </section>
 
  {kids.length>0&&<section className="pb-14"><SectionHead kicker="Explore" title={`Inside ${page.title}`}/>
- <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">{kids.map(k=><Card key={k.path} href={"/"+k.path+"/"} title={k.title} desc={k.summary} meta={k.cat} color={k.extra&&k.extra.startsWith("#")?k.extra:color}/>)}</div></section>}
+ <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">{kids.map((k,i)=><Reveal key={k.path} delay={i*50}><ImgCard href={"/"+k.path+"/"} title={k.title} desc={k.summary} meta={k.cat} image={imgFor(k.path,k.title)}/></Reveal>)}</div></section>}
  {kids.length===0&&related.length>0&&<section className="pb-14"><SectionHead kicker="Related" title="Continue exploring"/>
- <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">{related.map(k=><Card key={k.path} href={"/"+k.path+"/"} title={k.title} desc={k.summary} meta={k.cat}/>)}</div></section>}
+ <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">{related.map((k,i)=><Reveal key={k.path} delay={i*50}><ImgCard href={"/"+k.path+"/"} title={k.title} desc={k.summary} meta={k.cat} image={imgFor(k.path,k.title)}/></Reveal>)}</div></section>}
  </div>}

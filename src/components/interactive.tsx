@@ -138,3 +138,12 @@ export function HonestForm({kind}:{kind:string}){const [done,setDone]=useState(f
   <button className="btn btn-primary mt-5" type="submit">{kind==="contact"?"Compose message":"Subscribe"}</button>
   {done&&<p className="mt-4 text-sm text-[#fbbf24]">Honest state: no {kind==="contact"?"inbox":"newsletter"} provider is connected yet, so nothing was sent or stored. This activates when the provider is configured.</p>}
   {!done&&<p className="mt-3 text-xs text-[#8b98b5]">Provider not connected yet. Submitting will not send anything; we state this plainly rather than fake success.</p>}</form>}
+export function Reveal({children,delay=0}:{children:React.ReactNode;delay?:number}){
+ const ref=useRef<HTMLDivElement>(null);
+ useEffect(()=>{const el=ref.current;if(!el)return;const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){el.classList.add("in");io.disconnect()}}),{threshold:.12});io.observe(el);return()=>io.disconnect()},[]);
+ return <div ref={ref} className="reveal" style={{transitionDelay:delay+"ms"}}>{children}</div>}
+export function Counter({to,label}:{to:number;label:string}){
+ const [n,setN]=useState(0);const ref=useRef<HTMLDivElement>(null);
+ useEffect(()=>{const el=ref.current;if(!el)return;const io=new IntersectionObserver(es=>{if(es[0].isIntersecting){io.disconnect();const t0=performance.now();
+  const tick=(t:number)=>{const p=Math.min(1,(t-t0)/1400);setN(Math.round(to*(1-Math.pow(1-p,3))));if(p<1)requestAnimationFrame(tick)};requestAnimationFrame(tick)}},{threshold:.4});io.observe(el);return()=>io.disconnect()},[to]);
+ return <div ref={ref} className="rounded-xl bg-white/5 border border-white/10 px-3 py-3 text-center backdrop-blur"><dd className="font-display text-2xl font-bold text-[#42c6d8]">{n}</dd><dt className="text-[11px] uppercase tracking-wider text-[#a7b3cc]">{label}</dt></div>}
