@@ -18,6 +18,10 @@ export default async function Page({params}:{params:Promise<{slug:string[]}>}){
  const related=allPages.filter(p=>p.path!==path&&p.path.startsWith(parent+"/")).slice(0,6);
  const color=page.extra&&page.extra.startsWith("#")?page.extra:"#5265d8";
  const heroImg=page.article?page.article.image:imgFor(path,page.title); const art=page.article;
+ const tocSeen=new Map<string,number>();
+ const hid=(t:string)=>{const base=t.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"")||"section";const n=(tocSeen.get(base)||0)+1;tocSeen.set(base,n);return n===1?base:`${base}-${n}`};
+ const toc=art?art.sections.map(sec=>({id:hid(sec.heading),label:sec.heading,subs:(sec.sub||[]).map(sub=>({id:hid(sub.heading),label:sub.heading}))})):[];
+ const faqId=art?hid("Frequently asked questions"):"";const sourcesId=art?hid("Sources"):"";const relatedId=art?hid("Related reading"):"";
  return <div className="mx-auto max-w-7xl px-4 py-10">
  <JsonLd data={{"@context":"https://schema.org","@graph":[
   {"@type":page.type==="article"?"Article":page.type==="glossary"?"DefinedTerm":"WebPage",name:page.title,headline:page.title,description:page.summary,url:abs("/"+path+"/"),isPartOf:{"@type":"WebSite",name:site.name,url:site.url},...(art?{datePublished:art.date,dateModified:art.date,image:art.image.src,articleSection:art.cat,author:{"@type":"Organization",name:site.name},publisher:{"@type":"Organization",name:site.name}}:{})},
@@ -67,18 +71,29 @@ export default async function Page({params}:{params:Promise<{slug:string[]}>}){
   <article className="space-y-5 text-[17px] leading-relaxed text-[#dbe4f5]">
    {art?<>
    <p className="text-xl leading-relaxed text-white">{art.summary}</p>
+   <details className="toc-dropdown">
+    <summary>Table of Contents <span className="toc-arrow" aria-hidden="true">&#9662;</span></summary>
+    <nav aria-label="Table of contents"><ul>
+     {toc.map(item=><li key={item.id}><a href={`#${item.id}`}>{item.label}</a>
+      {item.subs.length>0&&<ul>{item.subs.map(sub=><li key={sub.id}><a href={`#${sub.id}`}>{sub.label}</a></li>)}</ul>}
+     </li>)}
+     <li><a href={`#${faqId}`}>Frequently asked questions</a></li>
+     <li><a href={`#${sourcesId}`}>Sources</a></li>
+     <li><a href={`#${relatedId}`}>Related reading</a></li>
+    </ul></nav>
+   </details>
    {art.sections.map((sec,i)=><section key={i} className="space-y-4">
-    <h2 className="text-2xl md:text-3xl font-bold text-white pt-4">{sec.heading}</h2>
+    <h2 id={toc[i].id} className="text-2xl md:text-3xl font-bold text-white pt-4">{sec.heading}</h2>
     {sec.body.map((para,j)=><p key={j}>{para}</p>)}
     {sec.bullets&&sec.bullets.length>0&&<ul className="list-disc pl-6 space-y-2">{sec.bullets.map((b,j)=><li key={j}>{b}</li>)}</ul>}
     {sec.table&&<div className="overflow-x-auto rounded-2xl border border-white/10"><table className="w-full text-sm"><thead><tr>{sec.table.head.map((h,j)=><th key={j} className="text-left px-4 py-3 bg-white/5 text-[#42c6d8]">{h}</th>)}</tr></thead><tbody>{sec.table.rows.map((r,j)=><tr key={j} className="border-t border-white/5">{r.map((c,k)=><td key={k} className="px-4 py-3 align-top">{c}</td>)}</tr>)}</tbody></table></div>}
-    {(sec.sub||[]).map((sub,j)=><div key={j} className="space-y-3"><h3 className="text-xl font-bold text-white pt-2">{sub.heading}</h3>{sub.body.map((para,k)=><p key={k}>{para}</p>)}</div>)}
+    {(sec.sub||[]).map((sub,j)=><div key={j} className="space-y-3"><h3 id={toc[i].subs[j].id} className="text-xl font-bold text-white pt-2">{sub.heading}</h3>{sub.body.map((para,k)=><p key={k}>{para}</p>)}</div>)}
    </section>)}
-   <h2 className="text-2xl font-bold text-white pt-4">Frequently asked questions</h2>
+   <h2 id={faqId} className="text-2xl font-bold text-white pt-4">Frequently asked questions</h2>
    {art.faqs.map((f,i)=><details key={i} className="card p-4"><summary className="font-semibold cursor-pointer">{f.q}</summary><p className="mt-2 text-[#a7b3cc]">{f.a}</p></details>)}
-   <h2 className="text-2xl font-bold text-white pt-4">Sources</h2>
+   <h2 id={sourcesId} className="text-2xl font-bold text-white pt-4">Sources</h2>
    <ul className="list-disc pl-6 space-y-2 text-[15px]">{art.sources.map((src,i)=><li key={i}><a className="text-[#42c6d8] hover:underline" href={src.url} target="_blank" rel="noopener noreferrer">{src.label}</a></li>)}</ul>
-   <h2 className="text-2xl font-bold text-white pt-4">Related reading</h2>
+   <h2 id={relatedId} className="text-2xl font-bold text-white pt-4">Related reading</h2>
    <ul className="list-disc pl-6 space-y-2">{art.related.map((r,i)=><li key={i}><Link className="text-[#42c6d8] hover:underline" href={r.href}>{r.label}</Link></li>)}</ul>
    <p className="mono text-xs text-[#8b98b5]">Published {art.date} · Space research desk, independent publication, not affiliated with NASA or ESA · Author names are never fabricated; bylines activate with the CMS.</p>
    </>:<>
