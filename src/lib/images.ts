@@ -1,5 +1,5 @@
 import raw from "./images.json";
-export type SpaceImage={src:string;title:string;credit:string;date:string;alt:string};
+export type SpaceImage={src:string;title:string;credit:string;date:string;alt:string;caption?:string};
 export const images=raw as Record<string,SpaceImage>;
 export const img=(key:string):SpaceImage=>images[key]||images.hero;
 const rules:[RegExp,string][]=[

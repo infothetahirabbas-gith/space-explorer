@@ -6,9 +6,10 @@ import {SolarExplorer,UniverseExplorer,Compare,SearchBox,AIDiscovery,Quiz,Missio
 export function generateStaticParams(){return allPages.map(p=>({slug:p.path.split("/")}))}
 export async function generateMetadata({params}:{params:Promise<{slug:string[]}>}):Promise<Metadata>{
  const {slug}=await params;const page=pageByPath(slug.join("/"));if(!page)return{};
+ const ogImg=page.article?{url:page.article.image.src,alt:page.article.image.alt}:{url:"/og-image.png",width:1200,height:630,alt:page.title};
  return{title:page.title,description:page.summary.slice(0,160),alternates:{canonical:"/"+page.path+"/"},
- openGraph:{type:page.type==="article"?"article":"website",title:`${page.title} | ${site.name}`,description:page.summary.slice(0,160),url:"/"+page.path+"/",images:[{url:"/og-image.png",width:1200,height:630,alt:page.title}]},
- twitter:{card:"summary_large_image",title:page.title,description:page.summary.slice(0,160),images:["/og-image.png"]},
+ openGraph:{type:page.type==="article"?"article":"website",title:`${page.title} | ${site.name}`,description:page.summary.slice(0,160),url:"/"+page.path+"/",images:[ogImg],...(page.article?{publishedTime:page.article.date,section:page.article.cat}:{})},
+ twitter:{card:"summary_large_image",title:page.title,description:page.summary.slice(0,160),images:[ogImg.url]},
  robots:page.path==="admin"?{index:false,follow:false}:{index:true,follow:true}}}
 const adminModules=["Dashboard","Articles","Planets","Moons","Galaxies","Stars","Black Holes","Exoplanets","Missions","Agencies","Astronauts","Spacecraft","Discoveries","Research Papers","Scientific Sources","Space News","Space Data","Images & Videos","Categories & Tags","Authors & Reviewers","SEO","AI Content Review","Users","Newsletter","Analytics","Settings"];
 export default async function Page({params}:{params:Promise<{slug:string[]}>}){
@@ -16,20 +17,22 @@ export default async function Page({params}:{params:Promise<{slug:string[]}>}){
  const kids=childrenOf(path);const parent=path.split("/")[0];
  const related=allPages.filter(p=>p.path!==path&&p.path.startsWith(parent+"/")).slice(0,6);
  const color=page.extra&&page.extra.startsWith("#")?page.extra:"#5265d8";
+ const heroImg=page.article?page.article.image:imgFor(path,page.title); const art=page.article;
  return <div className="mx-auto max-w-7xl px-4 py-10">
  <JsonLd data={{"@context":"https://schema.org","@graph":[
-  {"@type":page.type==="article"?"Article":page.type==="glossary"?"DefinedTerm":"WebPage",name:page.title,headline:page.title,description:page.summary,url:abs("/"+path+"/"),isPartOf:{"@type":"WebSite",name:site.name,url:site.url}},
+  {"@type":page.type==="article"?"Article":page.type==="glossary"?"DefinedTerm":"WebPage",name:page.title,headline:page.title,description:page.summary,url:abs("/"+path+"/"),isPartOf:{"@type":"WebSite",name:site.name,url:site.url},...(art?{datePublished:art.date,dateModified:art.date,image:art.image.src,articleSection:art.cat,author:{"@type":"Organization",name:site.name},publisher:{"@type":"Organization",name:site.name}}:{})},
   {"@type":"BreadcrumbList",itemListElement:[{"@type":"ListItem",position:1,name:"Home",item:site.url+"/"},{"@type":"ListItem",position:2,name:page.title,item:abs("/"+path+"/")}]}]}}/>
  <Breadcrumbs path={path} title={page.title}/>
  <section className="relative overflow-hidden rounded-3xl mt-4 p-7 md:p-12">
-  <img src={imgFor(path,page.title).src} alt={imgFor(path,page.title).alt} className="absolute inset-0 h-full w-full object-cover kenburns"/>
+  <img src={heroImg.src} alt={heroImg.alt} className="absolute inset-0 h-full w-full object-cover kenburns"/>
   <div className="absolute inset-0" style={{background:`linear-gradient(100deg,rgba(8,13,26,.95) 34%,rgba(17,27,53,.78) 68%,${color}44)`}}/>
-  <span className="absolute bottom-2.5 right-4 mono text-[10px] text-white/60">Credit: {imgFor(path,page.title).credit}</span>
+  <span className="absolute bottom-2.5 right-4 mono text-[10px] text-white/60">{heroImg.caption?heroImg.caption+" · ":""}Credit: {heroImg.credit}{heroImg.date?" · "+heroImg.date:""}</span>
   <div className="relative">
   <div className="flex flex-wrap items-start justify-between gap-6">
    <div className="max-w-3xl"><p className="chip !text-[#fbbf24]">{page.cat}</p>
    <h1 className="text-4xl md:text-6xl font-bold mt-4 leading-tight">{page.title}</h1>
    <p className="text-lg text-[#c9d4ec] mt-4 leading-relaxed">{page.summary}</p>
+   {art&&<p className="mono text-xs text-[#42c6d8] mt-3">Published {art.date} · {page.readingMins} min read · Space research desk</p>}
    <div className="flex flex-wrap gap-3 mt-6"><Bookmark path={"/"+path+"/"} title={page.title}/><Link className="btn btn-ghost text-sm" href="/ai-discovery/">Ask Space AI</Link><Link className="btn btn-ghost text-sm" href="/search/">Search</Link></div></div>
    {(page.type==="planet"||page.type==="hub")&&<div className="hidden md:block"><PlanetOrb color={color} size={150} label={page.title}/></div>}
   </div>
@@ -62,6 +65,23 @@ export default async function Page({params}:{params:Promise<{slug:string[]}>}){
 
  <section className="py-12 grid lg:grid-cols-[1fr_320px] gap-10 items-start">
   <article className="space-y-5 text-[17px] leading-relaxed text-[#dbe4f5]">
+   {art?<>
+   <p className="text-xl leading-relaxed text-white">{art.summary}</p>
+   {art.sections.map((sec,i)=><section key={i} className="space-y-4">
+    <h2 className="text-2xl md:text-3xl font-bold text-white pt-4">{sec.heading}</h2>
+    {sec.body.map((para,j)=><p key={j}>{para}</p>)}
+    {sec.bullets&&sec.bullets.length>0&&<ul className="list-disc pl-6 space-y-2">{sec.bullets.map((b,j)=><li key={j}>{b}</li>)}</ul>}
+    {sec.table&&<div className="overflow-x-auto rounded-2xl border border-white/10"><table className="w-full text-sm"><thead><tr>{sec.table.head.map((h,j)=><th key={j} className="text-left px-4 py-3 bg-white/5 text-[#42c6d8]">{h}</th>)}</tr></thead><tbody>{sec.table.rows.map((r,j)=><tr key={j} className="border-t border-white/5">{r.map((c,k)=><td key={k} className="px-4 py-3 align-top">{c}</td>)}</tr>)}</tbody></table></div>}
+    {(sec.sub||[]).map((sub,j)=><div key={j} className="space-y-3"><h3 className="text-xl font-bold text-white pt-2">{sub.heading}</h3>{sub.body.map((para,k)=><p key={k}>{para}</p>)}</div>)}
+   </section>)}
+   <h2 className="text-2xl font-bold text-white pt-4">Frequently asked questions</h2>
+   {art.faqs.map((f,i)=><details key={i} className="card p-4"><summary className="font-semibold cursor-pointer">{f.q}</summary><p className="mt-2 text-[#a7b3cc]">{f.a}</p></details>)}
+   <h2 className="text-2xl font-bold text-white pt-4">Sources</h2>
+   <ul className="list-disc pl-6 space-y-2 text-[15px]">{art.sources.map((src,i)=><li key={i}><a className="text-[#42c6d8] hover:underline" href={src.url} target="_blank" rel="noopener noreferrer">{src.label}</a></li>)}</ul>
+   <h2 className="text-2xl font-bold text-white pt-4">Related reading</h2>
+   <ul className="list-disc pl-6 space-y-2">{art.related.map((r,i)=><li key={i}><Link className="text-[#42c6d8] hover:underline" href={r.href}>{r.label}</Link></li>)}</ul>
+   <p className="mono text-xs text-[#8b98b5]">Published {art.date} · Space research desk, independent publication, not affiliated with NASA or ESA · Author names are never fabricated; bylines activate with the CMS.</p>
+   </>:<>
    <h2 className="text-3xl font-bold text-white">Understanding {page.title}</h2>
    {page.points.map((p,i)=><p key={i}>{p}</p>)}
    <h2 className="text-2xl font-bold text-white pt-3">Evidence and uncertainty</h2>
@@ -71,6 +91,7 @@ export default async function Page({params}:{params:Promise<{slug:string[]}>}){
    <details className="card p-4"><summary className="font-semibold cursor-pointer">What is {page.title} in one line?</summary><p className="mt-2 text-[#a7b3cc]">{page.summary}</p></details>
    <details className="card p-4"><summary className="font-semibold cursor-pointer">Where can I verify this?</summary><p className="mt-2 text-[#a7b3cc]">Primary references are agency mission and data pages (NASA, ESA, ISRO, JAXA), the NASA Exoplanet Archive, JPL Small-Body Database and peer-reviewed literature. Start from our Research Library and Resources pages.</p></details>
    <p className="mono text-xs text-[#8b98b5]">Last updated at publication build · Editorial: Space research desk, independent publication · Author and reviewer names are never fabricated; bylines activate with the CMS.</p>
+   </>}
   </article>
   <aside className="space-y-4">
    <div className="card p-5"><h3 className="mono text-xs uppercase tracking-[.2em] text-[#42c6d8]">Key facts</h3><dl className="mt-3 space-y-2.5 text-sm">{page.facts.map(([k,v])=><div key={k} className="flex justify-between gap-3 border-b border-white/5 pb-2"><dt className="text-[#a7b3cc]">{k}</dt><dd className="font-medium text-right">{v}</dd></div>)}</dl></div>
@@ -80,7 +101,7 @@ export default async function Page({params}:{params:Promise<{slug:string[]}>}){
  </section>
 
  {kids.length>0&&<section className="pb-14"><SectionHead kicker="Explore" title={`Inside ${page.title}`}/>
- <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">{kids.map((k,i)=><Reveal key={k.path} delay={i*50}><ImgCard href={"/"+k.path+"/"} title={k.title} desc={k.summary} meta={k.cat} image={imgFor(k.path,k.title)}/></Reveal>)}</div></section>}
+ <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">{kids.map((k,i)=><Reveal key={k.path} delay={i*50}><ImgCard href={"/"+k.path+"/"} title={k.title} desc={k.summary} meta={k.article?`${k.cat} · ${k.article.date}`:k.cat} image={k.article?k.article.image:imgFor(k.path,k.title)}/></Reveal>)}</div></section>}
  {kids.length===0&&related.length>0&&<section className="pb-14"><SectionHead kicker="Related" title="Continue exploring"/>
- <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">{related.map((k,i)=><Reveal key={k.path} delay={i*50}><ImgCard href={"/"+k.path+"/"} title={k.title} desc={k.summary} meta={k.cat} image={imgFor(k.path,k.title)}/></Reveal>)}</div></section>}
+ <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">{related.map((k,i)=><Reveal key={k.path} delay={i*50}><ImgCard href={"/"+k.path+"/"} title={k.title} desc={k.summary} meta={k.article?`${k.cat} · ${k.article.date}`:k.cat} image={k.article?k.article.image:imgFor(k.path,k.title)}/></Reveal>)}</div></section>}
  </div>}

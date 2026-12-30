@@ -1,0 +1,2057 @@
+[
+ {
+  "slug": "why-is-the-universe-expanding-faster-than-expected",
+  "title": "Why Is the Universe Expanding Faster Than Expected?",
+  "cat": "Universe",
+  "date": "2026-12-30",
+  "summary": "The universe appears to expand faster nearby than early-universe data predict. Here is the Hubble tension, both measurements, and what may explain it.",
+  "primaryKeyword": "why is the universe expanding faster",
+  "image": {
+   "src": "https://images-assets.nasa.gov/image/PIA15818/PIA15818~medium.jpg",
+   "title": "Climbing the Cosmic Distance Ladder Artist Concept",
+   "credit": "NASA/JPL-Caltech",
+   "date": "2012-10-03",
+   "alt": "Artist concept of stars at known distances forming a cosmic distance ladder used to measure the expansion rate of the universe",
+   "caption": "Artist concept of the cosmic distance ladder, the chain of distance measurements used to measure how fast the universe is expanding. Credit: NASA/JPL-Caltech."
+  },
+  "keyFacts": [
+   [
+    "Local expansion rate",
+    "About 73 km/s per megaparsec"
+   ],
+   [
+    "Early-universe prediction",
+    "67.4 km/s per megaparsec (Planck)"
+   ],
+   [
+    "Size of the gap",
+    "Roughly 8 to 9 percent"
+   ],
+   [
+    "Name of the puzzle",
+    "The Hubble tension"
+   ],
+   [
+    "Webb cross-check",
+    "72.6 km/s per megaparsec for its galaxy sample"
+   ],
+   [
+    "Status",
+    "Unresolved, no confirmed explanation"
+   ]
+  ],
+  "sections": [
+   {
+    "heading": "The short answer: two careful measurements disagree",
+    "body": [
+     "Nobody yet knows why the universe appears to be expanding faster than expected, and that honest uncertainty is the heart of the story. Measurements made in the nearby universe put today's expansion rate at about 73 kilometres per second per megaparsec. Predictions built from the early universe, using the standard model of cosmology, put it at about 67.4. Both sides have been checked repeatedly, the gap is larger than the stated uncertainties, and cosmologists call the disagreement the Hubble tension.",
+     "This is a different puzzle from the famous 1998 discovery that the expansion is accelerating. Acceleration means the expansion rate of distant galaxies grows over cosmic time, an effect attributed to dark energy. The Hubble tension is about the present-day rate itself: the nearby universe seems to be expanding roughly 8 to 9 percent faster than the early universe says it should be, if the standard model is complete."
+    ]
+   },
+   {
+    "heading": "What the expansion rate actually means",
+    "body": [
+     "The number in dispute is the Hubble constant, usually written H0. It describes how fast separations grow today: for every megaparsec of distance, about 3.26 million light-years, a galaxy recedes roughly 67 to 73 kilometres per second faster, depending on which measurement you trust. A galaxy 100 megaparsecs away would recede at about 6,700 kilometres per second under the lower value and about 7,300 under the higher one.",
+     "Despite the name, the Hubble constant is not constant over time. It was much larger in the early universe and has changed as matter and dark energy took turns dominating. H0 is simply its value now, which is why two methods that sample very different eras can be compared at all: one measures it directly today, the other predicts what it should be today from conditions long ago."
+    ],
+    "bullets": [
+     "Higher H0 means galaxies at a given distance recede faster.",
+     "The units are kilometres per second per megaparsec, written km/s/Mpc.",
+     "The dispute is about today's value, not about whether the universe expands."
+    ]
+   },
+   {
+    "heading": "Route one: measuring the nearby universe",
+    "body": [
+     "The local route builds a cosmic distance ladder. Astronomers first fix distances to a few nearby objects by geometry, including the galaxy NGC 4258. They then use Cepheid variable stars, whose pulsation period reveals their true brightness, to measure distances to galaxies that hosted Type Ia supernovae. Those supernovae, bright and fairly standard explosions, extend the scale to galaxies far enough away that cosmic expansion dominates their motion. Dividing recession speed by distance gives H0.",
+     "Teams using this ladder, notably the SH0ES team led by Adam Riess, have repeatedly found values near 73. A key worry was that crowded star fields might blur Cepheid measurements made by the Hubble Space Telescope. The James Webb Space Telescope checked this with sharper infrared views. In a large study reported in December 2024, Webb data for its galaxy sample gave 72.6 km/s/Mpc, almost identical to Hubble's 72.8 for the same galaxies, with differences under 2 percent. That makes a simple Hubble measurement error an unlikely explanation, though it does not rule out every possible systematic error in the ladder."
+    ],
+    "sub": [
+     {
+      "heading": "Why the ladder could still mislead",
+      "body": [
+       "Each rung of the ladder calibrates the next, so a small hidden error early in the chain, in dust corrections, star brightness or supernova calibration, could shift the final answer. Different teams also choose different supernova samples and calibrators, and some independent methods land between the two headline values. That spread is one reason scientists keep testing the ladder rather than declaring new physics."
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Route two: predicting today from the early universe",
+    "body": [
+     "The second route starts with the cosmic microwave background, the cooled afterglow of the hot early universe, mapped in detail by ESA's Planck satellite. Planck did not measure H0 directly. Instead, scientists fit the standard cosmological model, called Lambda CDM, to the pattern in that ancient light and run the model forward to today. That calculation predicts an expansion rate of 67.4 km/s/Mpc, with an uncertainty of only about 0.5.",
+     "Because the prediction depends on the model, it is only as reliable as the model's ingredients: ordinary matter, cold dark matter, dark energy in the form of a cosmological constant, and the physics of the early universe. If any ingredient is missing or behaves differently than assumed, the predicted value could shift even if the Planck data are perfect."
+    ],
+    "table": {
+     "head": [
+      "Route",
+      "What it uses",
+      "Result for H0"
+     ],
+     "rows": [
+      [
+       "Nearby universe",
+       "Geometric anchors, Cepheids, Type Ia supernovae",
+       "About 73 km/s/Mpc"
+      ],
+      [
+       "Early universe",
+       "Cosmic microwave background plus Lambda CDM model",
+       "67.4 km/s/Mpc"
+      ],
+      [
+       "Webb cross-check",
+       "Webb Cepheid distances for a Hubble galaxy sample",
+       "72.6 km/s/Mpc"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "What could explain the gap?",
+    "body": [
+     "There are two broad possibilities. The first is mundane: an unrecognised systematic error in one or both routes. The second is more exciting: the standard model is missing something. Proposed ideas include an extra burst of energy in the very early universe, sometimes called early dark energy, an unknown particle, or a change in how dark matter or gravity behaves. These are hypotheses, not findings, and each must also fit many other observations, which has ruled out the simplest versions.",
+     "It is also possible that the truth sits between the headlines. Some measurement approaches give intermediate values, so the tension may soften as samples grow and calibrations improve. What would settle it is convergence: several truly independent methods, with different instruments and assumptions, landing on the same number. Until then, the careful statement is that the universe expands, the expansion accelerates, and the exact present-day rate is disputed at a level that matters."
+    ]
+   },
+   {
+    "heading": "Why cosmologists take a small gap seriously",
+    "body": [
+     "An 8 percent difference sounds modest, but modern cosmology is a precision science. The expansion rate feeds into estimates of the universe's age, size and contents, and into how distances are calculated across astronomy. If the gap survives, it points to physics beyond the current model, in a universe where dark matter and dark energy already make up most of the contents and remain unexplained.",
+     "For readers, the practical takeaway is to ask which route a headline number came from. A value near 67 usually comes from the early universe and a model. A value near 73 usually comes from the nearby distance ladder. Neither is a guess, and the disagreement between them is exactly why the question in this article's title still has no settled answer."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Is the universe expanding faster than expected, or just accelerating?",
+    "a": "Both ideas are real but different. Acceleration, found in 1998, means the expansion has sped up over cosmic time. The Hubble tension means today's rate measured nearby, about 73 km/s/Mpc, is higher than the 67.4 predicted from the early universe."
+   },
+   {
+    "q": "What is the Hubble tension in simple terms?",
+    "a": "It is a persistent disagreement between two ways of measuring how fast the universe expands today. Nearby-universe measurements give a higher value than early-universe predictions, and the gap is bigger than the stated uncertainties."
+   },
+   {
+    "q": "Did the James Webb Space Telescope solve the Hubble tension?",
+    "a": "No. Webb confirmed Hubble's Cepheid distance measurements, giving 72.6 km/s/Mpc for its sample versus Hubble's 72.8 for the same galaxies. That rules out a large Hubble error but leaves the overall puzzle unresolved."
+   },
+   {
+    "q": "Does the Hubble tension mean the Big Bang theory is wrong?",
+    "a": "No. Both sides assume an expanding universe that began hot and dense about 13.8 billion years ago. The dispute is over the exact present-day expansion rate and whether the standard model is missing an ingredient."
+   },
+   {
+    "q": "What is a megaparsec?",
+    "a": "A megaparsec is a unit of cosmic distance equal to about 3.26 million light-years. The Hubble constant is expressed per megaparsec because recession speed grows with distance."
+   }
+  ],
+  "sources": [
+   {
+    "label": "NASA Science: Webb, Hubble Telescopes Affirm Universe's Expansion Rate",
+    "url": "https://science.nasa.gov/svs/webb-hubble-telescopes-affirm-universes-expansion-rate/"
+   },
+   {
+    "label": "ESA: From an almost perfect Universe to the best of both worlds (Planck results)",
+    "url": "https://www.esa.int/articles/about-us/meet-us/sites-and-establishments/esa-esac/from-an-almost-perfect-universe-to-the-best-of-both-worlds"
+   },
+   {
+    "label": "Johns Hopkins Hub: Webb telescope's largest study of universe expansion confirms challenge to cosmic theory",
+    "url": "https://hub.jhu.edu/2024/12/09/webb-telescope-hubble-tension-universe-expansion/"
+   },
+   {
+    "label": "NASA Science: Dark Energy Expansion",
+    "url": "https://science.nasa.gov/svs/dark-energy-expansion/"
+   }
+  ],
+  "related": [
+   {
+    "label": "Cosmic Expansion",
+    "href": "/universe/cosmic-expansion/"
+   },
+   {
+    "label": "How Big Is the Universe?",
+    "href": "/articles/how-big-is-the-universe/"
+   },
+   {
+    "label": "How Old Is the Universe?",
+    "href": "/articles/how-old-is-the-universe/"
+   },
+   {
+    "label": "What Is Dark Matter?",
+    "href": "/articles/what-is-dark-matter/"
+   },
+   {
+    "label": "The Universe",
+    "href": "/universe/"
+   }
+  ]
+ },
+ {
+  "slug": "where-does-the-solar-system-end-heliosphere",
+  "title": "Where Does the Solar System End? The Heliosphere Explained",
+  "cat": "Solar System",
+  "date": "2026-12-30",
+  "summary": "The solar system has several edges, not one. The heliopause ends the Sun's wind near 120 AU, while the Oort cloud may reach 100,000 AU under its gravity.",
+  "primaryKeyword": "where does the solar system end",
+  "image": {
+   "src": "https://images-assets.nasa.gov/image/PIA17460/PIA17460~orig.jpg",
+   "title": "Moving into Interstellar Space Artist Concept",
+   "credit": "NASA/JPL-Caltech",
+   "date": "2013-09-12",
+   "alt": "Artist concept showing the outer layers of the heliosphere, the Sun's bubble, and nearby interstellar space",
+   "caption": "Artist concept of the outer layers of the heliosphere and nearby interstellar space, the region Voyager 1 entered in 2012. Credit: NASA/JPL-Caltech."
+  },
+  "keyFacts": [
+   [
+    "Planets end",
+    "Neptune, about 30 AU from the Sun"
+   ],
+   [
+    "Sun's wind ends",
+    "Heliopause, about 119 to 122 AU in Voyager directions"
+   ],
+   [
+    "Voyager 1 crossing",
+    "25 August 2012, about 122 AU"
+   ],
+   [
+    "Voyager 2 crossing",
+    "5 November 2018, about 119 AU"
+   ],
+   [
+    "Gravity's reach",
+    "Oort cloud, possibly out to 100,000 AU"
+   ],
+   [
+    "One AU",
+    "Earth to Sun distance, about 150 million km"
+   ]
+  ],
+  "sections": [
+   {
+    "heading": "The short answer: it depends what you mean by end",
+    "body": [
+     "The solar system does not end at one clean line. If you mean the planets, it ends at Neptune, about 30 astronomical units from the Sun, with the icy Kuiper belt beyond. If you mean the Sun's wind and magnetic bubble, it ends at the heliopause, roughly 120 AU out in the directions the Voyager spacecraft crossed. If you mean everything still held by the Sun's gravity, it may extend to the Oort cloud, possibly as far as 100,000 AU. All three answers are used by scientists, which is why headlines can sound contradictory.",
+     "One astronomical unit, or AU, is the Earth to Sun distance, about 150 million kilometres. So the heliopause is about 120 times farther from the Sun than Earth is, while the outer Oort cloud could be about 100,000 times farther. That enormous range is the real answer: the solar system fades out in stages rather than stopping at a wall."
+    ]
+   },
+   {
+    "heading": "What the heliosphere is",
+    "body": [
+     "The Sun constantly sheds a stream of charged particles called the solar wind. It flows outward past every planet, carrying the Sun's magnetic field with it, and inflates a vast bubble in the thin gas between the stars. That bubble is the heliosphere. NASA describes it as a giant shield, because it deflects much of the galactic cosmic radiation that would otherwise reach the planets, though it does not block everything.",
+     "The bubble is not a fixed sphere. Its size and shape respond to the Sun's roughly 11-year activity cycle and to pressure from the interstellar medium outside, so the boundary moves over time and sits at different distances in different directions. Scientists are still debating its exact shape, including how long a tail it trails behind the Sun's motion through the galaxy."
+    ],
+    "bullets": [
+     "Inside the heliosphere, particles and magnetic fields mostly come from the Sun.",
+     "Outside it, the interstellar medium from the wider galaxy dominates.",
+     "The boundary moves with solar activity, so its distance is not a single fixed number."
+    ]
+   },
+   {
+    "heading": "The layers at the edge: termination shock, heliosheath, heliopause",
+    "body": [
+     "Far from the Sun, the solar wind first slows abruptly at the termination shock, dropping from supersonic speed to below the speed of sound in that thin plasma. Beyond it lies the heliosheath, a turbulent outer layer where the slowed wind is still dominated by the Sun's magnetic field. The outer limit is the heliopause, where the outward pressure of the solar wind balances the pressure of the interstellar medium and the Sun's plasma gives way to interstellar plasma.",
+     "Only two spacecraft have crossed these layers and reported back. Voyager 1 passed the termination shock in December 2004 at 94 AU and crossed the heliopause on 25 August 2012 at about 122 AU, becoming the first human-made object in interstellar space. Voyager 2 crossed the termination shock in August 2007 at 84 AU and the heliopause on 5 November 2018 at about 119 AU. The different distances show the bubble is neither perfectly round nor still."
+    ],
+    "sub": [
+     {
+      "heading": "How scientists knew the Voyagers had crossed",
+      "body": [
+       "There was no signpost. Instruments saw particles of solar origin drop away while galactic cosmic rays from outside increased. For Voyager 1, whose plasma instrument had stopped working years earlier, plasma oscillations detected in 2013 confirmed it was in denser interstellar plasma. Voyager 2 still had a working plasma instrument, so its 2018 crossing was confirmed more directly."
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Why the Oort cloud is a different, much larger edge",
+    "body": [
+     "Crossing the heliopause did not free either Voyager from the Sun. Gravity fades smoothly and reaches far beyond the wind bubble. Astronomers think a vast, theorised shell of icy bodies, the Oort cloud, surrounds the solar system and supplies long-period comets that fall in from all directions. NASA estimates its inner edge at 2,000 to 5,000 AU and its outer edge somewhere between 10,000 and 100,000 AU, a substantial fraction of the way to the nearest star.",
+     "The Oort cloud has never been imaged directly, and no object has been observed while sitting in it. Its existence is inferred from comet orbits and models of solar system formation, so its exact extent is uncertain. NASA calls it the most distant region of our solar system, which is why a spacecraft can be in interstellar space, beyond the heliosphere, yet still be deep inside the Sun's gravitational domain."
+    ],
+    "table": {
+     "head": [
+      "Edge",
+      "What ends there",
+      "Approximate distance"
+     ],
+     "rows": [
+      [
+       "Neptune and Kuiper belt",
+       "The planets, then a belt of icy bodies",
+       "30 AU, belt roughly 30 to 50 AU"
+      ],
+      [
+       "Heliopause",
+       "The Sun's wind and magnetic bubble",
+       "About 119 to 122 AU where Voyagers crossed"
+      ],
+      [
+       "Oort cloud",
+       "Icy bodies still bound by the Sun's gravity",
+       "Inner 2,000 to 5,000 AU, outer up to 100,000 AU"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "Mapping the bubble from inside: IBEX and IMAP",
+    "body": [
+     "Because only two spacecraft have sampled the boundary in place, scientists also map it from afar. NASA's IBEX mission has imaged the heliosphere's edge using energetic neutral atoms, particles created at the boundary that travel back inward in straight lines. NASA's IMAP mission, the Interstellar Mapping and Acceleration Probe, launched on 24 September 2025 and operates near the Sun-Earth L1 point, about one million miles from Earth toward the Sun, with 10 scientific instruments.",
+     "IMAP began its two-year primary science mission on 1 February 2026, according to NASA. Its job is to map the heliosphere's boundaries and study how the solar wind interacts with the local galactic neighbourhood. Better maps should sharpen our picture of the bubble's shape and how it changes, but they will not turn the edge into a single line, because the physics has several edges built in."
+    ]
+   },
+   {
+    "heading": "So, where does the solar system end?",
+    "body": [
+     "For most everyday purposes, the heliopause is the most useful answer: it is the measured boundary between the Sun's bubble and interstellar space, and two spacecraft have crossed it. For the full gravitational family of the Sun, the Oort cloud is the wider answer, with large uncertainty in its outer reach. The planets ending at Neptune is the smallest answer, and the least complete.",
+     "When you read that a spacecraft has left the solar system, check which edge the writer means. Voyager 1 and Voyager 2 have left the heliosphere. By the widest, gravitational definition, nothing humanity has built has left the solar system yet."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Where does the solar system end?",
+    "a": "It has several edges. The planets end at Neptune near 30 AU, the Sun's wind ends at the heliopause near 120 AU in the Voyager directions, and the Sun's gravity may hold the Oort cloud out to about 100,000 AU."
+   },
+   {
+    "q": "What is the heliosphere?",
+    "a": "The heliosphere is the giant bubble blown by the solar wind around the Sun and planets. Inside it, solar particles and magnetic fields dominate. Its outer boundary is the heliopause."
+   },
+   {
+    "q": "Have the Voyager spacecraft left the solar system?",
+    "a": "They have left the heliosphere and entered interstellar space, Voyager 1 in 2012 and Voyager 2 in 2018. They have not passed the Oort cloud, so by the widest gravitational definition they are still within the solar system."
+   },
+   {
+    "q": "What is the difference between the heliopause and the Oort cloud?",
+    "a": "The heliopause, near 120 AU, is where the Sun's wind gives way to interstellar plasma. The Oort cloud is a theorised shell of icy bodies held by gravity, possibly extending to 100,000 AU, far beyond the heliopause."
+   },
+   {
+    "q": "What is NASA's IMAP mission doing?",
+    "a": "IMAP launched on 24 September 2025 and maps the heliosphere's boundaries from near the Sun-Earth L1 point using 10 instruments. NASA says its two-year primary science mission began on 1 February 2026."
+   }
+  ],
+  "sources": [
+   {
+    "label": "NASA Science: Heliosphere",
+    "url": "https://science.nasa.gov/heliophysics/focus-areas/heliosphere/"
+   },
+   {
+    "label": "NASA Science: Voyager Interstellar Mission",
+    "url": "https://science.nasa.gov/mission/voyager/interstellar-mission/"
+   },
+   {
+    "label": "NASA Science: Oort Cloud Facts",
+    "url": "https://science.nasa.gov/solar-system/oort-cloud/facts/"
+   },
+   {
+    "label": "NASA Science: Interstellar Mapping and Acceleration Probe (IMAP)",
+    "url": "https://science.nasa.gov/mission/imap/"
+   },
+   {
+    "label": "NASA: Studying the Edge of the Sun's Magnetic Bubble",
+    "url": "https://www.nasa.gov/missions/ibex/studying-the-edge-of-the-suns-magnetic-bubble/"
+   }
+  ],
+  "related": [
+   {
+    "label": "The Solar System",
+    "href": "/solar-system/"
+   },
+   {
+    "label": "Oort Cloud",
+    "href": "/solar-system/oort-cloud/"
+   },
+   {
+    "label": "Kuiper Belt",
+    "href": "/solar-system/kuiper-belt/"
+   },
+   {
+    "label": "Space Missions",
+    "href": "/space-missions/"
+   },
+   {
+    "label": "Comets",
+    "href": "/comets/"
+   }
+  ]
+ },
+ {
+  "slug": "why-does-uranus-spin-on-its-side",
+  "title": "Why Does Uranus Spin on Its Side?",
+  "cat": "Planets",
+  "date": "2026-12-30",
+  "summary": "Uranus is tilted 97.77 degrees, so it rolls around the Sun on its side. A giant impact long ago is the leading explanation, but a lost moon and slow gravitational tipping remain possible, and no orbiter has yet tested the ideas up close.",
+  "primaryKeyword": "why does uranus spin on its side",
+  "image": {
+   "src": "https://images-assets.nasa.gov/image/PIA18182/PIA18182~medium.jpg",
+   "title": "Uranus as seen by NASA Voyager 2",
+   "credit": "NASA/JPL-Caltech",
+   "date": "1986-12-18",
+   "alt": "The pale blue green disc of Uranus photographed by Voyager 2",
+   "caption": "Uranus as seen by NASA Voyager 2 in 1986. The spacecraft remains the only one to have visited the planet up close. Credit: NASA/JPL-Caltech."
+  },
+  "keyFacts": [
+   [
+    "Axial tilt",
+    "97.77 degrees"
+   ],
+   [
+    "Year length",
+    "About 84 Earth years"
+   ],
+   [
+    "Day length",
+    "About 17 hours 14 minutes"
+   ],
+   [
+    "Season length",
+    "About 21 Earth years each"
+   ],
+   [
+    "Known rings",
+    "13"
+   ],
+   [
+    "Only close visit",
+    "Voyager 2 in 1986"
+   ]
+  ],
+  "sections": [
+   {
+    "heading": "The short answer: something probably knocked it over",
+    "body": [
+     "Uranus spins on its side because its rotation axis is tilted 97.77 degrees, almost a right angle to the plane of its orbit. NASA describes the result as a planet that appears to roll around the Sun like a ball, rather than spinning upright like Earth. The leading explanation is a giant impact early in the planet's history: a large body struck the young Uranus at an angle and tipped its spin axis over.",
+     "That answer is probable, not proven. No spacecraft has orbited Uranus, and the only close visit was the Voyager 2 flyby in 1986. Astronomers must reconstruct the event from the planet's present tilt, its rings and moons, its faint internal heat and computer simulations. Rival ideas, including a lost massive moon and slow gravitational tipping, have not been ruled out."
+    ],
+    "bullets": [],
+    "sub": [],
+    "table": {
+     "head": [],
+     "rows": []
+    }
+   },
+   {
+    "heading": "How sideways is Uranus, exactly?",
+    "body": [
+     "Earth's axis tilts about 23.5 degrees, which is why its hemispheres take turns leaning toward the Sun. Uranus goes far beyond that. Because its tilt is greater than 90 degrees, its rotation is technically retrograde, meaning it spins in the opposite sense to most planets, and its axis lies just eight degrees from the plane of its orbit, according to NASA and ESA Hubble reporting.",
+     "Uranus takes about 84 Earth years to orbit the Sun and spins once in about 17 hours 14 minutes. So the planet rotates quickly, but its sideways axis points in nearly the same direction in space while it travels around the Sun. That geometry, not the spin speed, creates the extreme seasons."
+    ],
+    "bullets": [],
+    "sub": [
+     {
+      "heading": "Why the tilt is quoted as about 98 degrees",
+      "body": [
+       "The precise figure NASA lists is 97.77 degrees. Rounding it to about 98 degrees is fine for a headline, but the extra 7.77 degrees past a right angle matters: it is why the spin counts as retrograde and why each pole can point almost, but not exactly, at the Sun."
+      ]
+     }
+    ],
+    "table": {
+     "head": [],
+     "rows": []
+    }
+   },
+   {
+    "heading": "The leading idea: a giant impact",
+    "body": [
+     "NASA's Uranus facts page says the tilt may be the result of a collision with an Earth-sized object long ago. Detailed simulations published by Jacob Kegerreis and colleagues in 2018 tested more than 50 impact scenarios and found that a grazing collision with an icy body of at least two Earth masses, roughly four billion years ago, could tip Uranus onto its side while letting it keep most of its atmosphere.",
+     "A grazing blow also helps with two other puzzles. Debris from the impactor could have settled into a disc around the tilted planet and later formed some of its moons. Material left inside Uranus could form a layer that slows heat escaping from the interior, which may help explain why Uranus is so cold compared with Neptune. These are model outcomes, not direct observations, so they support the impact idea without settling it."
+    ],
+    "bullets": [
+     "A head-on crash is not required; an off-centre, grazing impact delivers the turning force.",
+     "Simulations suggest an impactor of at least two Earth masses works best.",
+     "The event would have happened early, while the moon system was still forming."
+    ],
+    "sub": [],
+    "table": {
+     "head": [],
+     "rows": []
+    }
+   },
+   {
+    "heading": "The alternatives: a lost moon or a slow tip",
+    "body": [
+     "One rival idea involves a massive moon that Uranus no longer has. ESA and NASA Hubble reporting summarise a theory in which such a moon gravitationally destabilised the planet's tilt over time and then crashed into it. Space.com coverage of the 2022 work by Melaine Saillenfest and colleagues describes simulations in which a large former satellite gradually tilted Uranus before being lost.",
+     "Other models invoke resonant torques, slow gravitational rhythms between the giant planets that could push a spin axis over without one catastrophic blow. There is also a middle path: earlier simulation work led by Alessandro Morbidelli suggested at least two smaller impacts might explain the direction the moons orbit better than a single hit. The honest summary is that a violent early history is likely, but the exact sequence is still debated."
+    ],
+    "bullets": [],
+    "sub": [],
+    "table": {
+     "head": [
+      "Explanation",
+      "What happened",
+      "Main strength",
+      "Main weakness"
+     ],
+     "rows": [
+      [
+       "Single giant impact",
+       "One grazing collision tipped the planet",
+       "Simulations reproduce the tilt and cold interior",
+       "Moon orbit directions are hard to match"
+      ],
+      [
+       "Multiple impacts",
+       "Two or more smaller collisions added up",
+       "Fits the moon system better in some models",
+       "Requires several large early collisions"
+      ],
+      [
+       "Lost moon",
+       "A big moon slowly tilted Uranus, then was lost",
+       "Explains a gradual tilt",
+       "The moon itself is hypothetical"
+      ],
+      [
+       "Resonant tipping",
+       "Gravitational rhythms pushed the axis over",
+       "No catastrophe needed",
+       "Needs specific early conditions"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "What the tilt does: seasons, rings and moons",
+    "body": [
+     "For nearly a quarter of each 84 year orbit, the Sun shines over one pole while the other half of the planet sits in a dark winter lasting about 21 years. Parts of one hemisphere can go without sunlight for stretches of up to 42 years. NASA notes that Uranus's northern summer arrives in 2028, while Voyager 2 visited during southern summer in 1986, so telescopes have watched the seasons slowly reverse since then.",
+     "The rings and moons are the strongest clue about timing. Uranus has 13 known rings and more than two dozen moons, and they orbit around its tilted equator rather than around the plane of its path around the Sun. Whatever tipped the planet must have happened early enough for the ring and moon system to form, or reform, in the new equatorial plane. A late accident, after the moons were settled, would have left them orbiting at a steep angle to the equator."
+    ],
+    "bullets": [],
+    "sub": [],
+    "table": {
+     "head": [],
+     "rows": []
+    }
+   },
+   {
+    "heading": "What Voyager 2 saw, and what an orbiter could settle",
+    "body": [
+     "Voyager 2 flew past Uranus in January 1986 and remains the only spacecraft to visit. It found a nearly featureless blue green world in visible light, new moons and faint rings, and a magnetic field tilted strongly from the rotation axis. A single flyby, however, cannot map the deep interior or measure the gravity field well enough to test impact models directly.",
+     "A Uranus Orbiter and Probe has been proposed as the highest priority new flagship mission in the 2023 to 2032 planetary science decadal survey, and a 2026 concept update in The Planetary Science Journal continues to develop the idea. It is a proposed mission concept, not a launched or approved flight with a fixed launch date. If flown, an orbiter plus an atmospheric probe could measure the interior, magnetic field, rings and moons over years, which is the evidence needed to choose between the impact, lost moon and slow tipping stories."
+    ],
+    "bullets": [],
+    "sub": [],
+    "table": {
+     "head": [],
+     "rows": []
+    }
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Why does Uranus spin on its side?",
+    "a": "Its axis is tilted 97.77 degrees, most likely because a large body collided with the young planet billions of years ago and knocked its spin axis over. A lost moon or slow gravitational tipping are still possible, so the cause is not proven."
+   },
+   {
+    "q": "How long is a season on Uranus?",
+    "a": "About 21 Earth years. Uranus takes about 84 Earth years to orbit the Sun, and each season lasts roughly a quarter of that year, with one pole in sunlight while the other sits in darkness."
+   },
+   {
+    "q": "Do Uranus rings and moons share the tilt?",
+    "a": "Yes. The 13 known rings and the moons orbit around the tilted equator. That shared tilt is a key clue that the tipping happened early, while the moon system was forming or reforming."
+   },
+   {
+    "q": "Has any spacecraft visited Uranus?",
+    "a": "Only Voyager 2, which flew past in 1986. No spacecraft has orbited Uranus, which is why the cause of the tilt is still reconstructed from simulations and telescope observations."
+   },
+   {
+    "q": "Is a mission to Uranus planned?",
+    "a": "A Uranus Orbiter and Probe is a proposed flagship concept recommended by the planetary science decadal survey. It has not launched and does not yet have a fixed launch date, so treat any arrival year as a proposal, not a schedule."
+   }
+  ],
+  "sources": [
+   {
+    "label": "NASA Science: Uranus Facts",
+    "url": "https://science.nasa.gov/uranus/facts"
+   },
+   {
+    "label": "ESA: Hubble monitors changing weather and seasons on Jupiter and Uranus",
+    "url": "https://www.esa.int/articles/about-us/directorates/science/hubble-monitors-changing-weather-and-seasons-on-jupiter-and-uranus"
+   },
+   {
+    "label": "Space.com: Why is Uranus tilted on its side?",
+    "url": "https://www.space.com/astronomy/uranus/why-is-uranus-tilted-on-its-side"
+   },
+   {
+    "label": "Universe Today: Something twice the size of Earth slammed into Uranus",
+    "url": "https://www.universetoday.com/articles/something-twice-the-size-of-earth-slammed-into-uranus-and-knocked-it-over-on-its-side"
+   },
+   {
+    "label": "The Planetary Science Journal: Uranus Orbiter and Probe concept update (2026)",
+    "url": "https://iopscience.iop.org/article/10.3847/PSJ/ae680c"
+   }
+  ],
+  "related": [
+   {
+    "label": "Uranus planet guide",
+    "href": "/planets/uranus/"
+   },
+   {
+    "label": "All planets",
+    "href": "/planets/"
+   },
+   {
+    "label": "Solar System overview",
+    "href": "/solar-system/"
+   },
+   {
+    "label": "Compare the planets",
+    "href": "/compare/"
+   },
+   {
+    "label": "Why Venus is so hot",
+    "href": "/articles/why-venus-is-so-hot/"
+   },
+   {
+    "label": "Glossary",
+    "href": "/glossary/"
+   }
+  ]
+ },
+ {
+  "slug": "how-do-ocean-moons-stay-warm-tidal-heating",
+  "title": "How Do Ocean Moons Stay Warm? Tidal Heating Explained",
+  "cat": "Moons",
+  "date": "2026-12-30",
+  "summary": "Ocean moons stay warm mainly through tidal heating: a giant planet repeatedly squeezes and stretches the moon, and friction inside the ice and rock turns that flexing into heat. Orbital resonances keep the squeezing going on Europa and Enceladus, while Titan shows the picture is not settled everywhere.",
+  "primaryKeyword": "how do ocean moons stay warm",
+  "image": {
+   "src": "https://images-assets.nasa.gov/image/PIA14599/PIA14599~small.jpg",
+   "title": "Dark Moon, Dramatic Plume",
+   "credit": "NASA/JPL-Caltech/Space Science Institute",
+   "date": "2012-03-12",
+   "alt": "A backlit plume of water ice spraying from the dark limb of Enceladus",
+   "caption": "Below a darkened Enceladus, a plume of water ice is backlit in this Cassini view. The jets are fed by the moon's hidden ocean. Credit: NASA/JPL-Caltech/Space Science Institute."
+  },
+  "keyFacts": [
+   [
+    "Main heat source",
+    "Tidal flexing and friction"
+   ],
+   [
+    "Europa resonance",
+    "Io, Europa and Ganymede in a 4:2:1 rhythm"
+   ],
+   [
+    "Enceladus resonance",
+    "2 orbits for each orbit of Dione"
+   ],
+   [
+    "Europa ocean depth estimate",
+    "60 to 150 kilometres"
+   ],
+   [
+    "Enceladus jet speed",
+    "About 400 metres per second"
+   ],
+   [
+    "Titan status",
+    "Global ocean now questioned; slush pockets proposed"
+   ]
+  ],
+  "sections": [
+   {
+    "heading": "The short answer: gravity does the heating",
+    "body": [
+     "Ocean moons stay warm because their parent planet keeps deforming them. Jupiter and Saturn pull harder on the near side of a moon than on the far side, stretching it slightly. If the moon's orbit is not a perfect circle, that stretch grows and shrinks every orbit. Ice and rock resist the repeated flexing, and some of the mechanical energy is lost as heat. That process is tidal heating, and it works in complete darkness, far from useful sunlight.",
+     "Sunlight still matters for the surface, but it cannot explain a liquid ocean buried under kilometres of ice. The ice shell helps by insulating the interior, slowing how fast heat escapes to space. Tidal heating supplies fresh heat, insulation keeps it in, and the balance between the two decides whether an ocean survives or slowly freezes."
+    ],
+    "bullets": [],
+    "sub": [],
+    "table": {
+     "head": [],
+     "rows": []
+    }
+   },
+   {
+    "heading": "Why a slightly oval orbit is essential",
+    "body": [
+     "A moon on a perfectly circular orbit, always showing the same face to its planet, would settle into a fixed stretched shape. A fixed shape produces no repeated flexing and therefore little heating. The moons that stay active follow slightly eccentric, oval orbits, so their distance from the planet changes and the tidal squeeze rises and falls.",
+     "Tidal friction on its own tends to circularise an orbit, which would switch the heating off. Neighbouring moons prevent that ending. Their repeated gravitational nudges, locked into orbital resonances, keep a small eccentricity alive for very long periods. The energy ultimately comes from the orbital and rotational motion of the system, so tidal heating is a transfer of energy, not a free supply."
+    ],
+    "bullets": [
+     "Circular orbit: fixed stretch, little flexing, little heat.",
+     "Oval orbit: changing stretch, repeated flexing, friction becomes heat.",
+     "Resonance: neighbours keep the orbit oval so the heating continues."
+    ],
+    "sub": [],
+    "table": {
+     "head": [],
+     "rows": []
+    }
+   },
+   {
+    "heading": "Europa: heated by Jupiter and its neighbours",
+    "body": [
+     "Europa orbits Jupiter in about three and a half days, locked with Io and Ganymede in a 4:2:1 resonance: for every orbit Ganymede completes, Europa completes two and Io completes four. ESA describes how the resulting tides flex and relax Europa's surface, providing energy to its shell and possibly its interior. NASA estimates Europa's hidden ocean could be 60 to 150 kilometres deep, beneath an ice shell whose thickness is still uncertain.",
+     "Models suggest tidal flexing creates enough heat inside Europa to maintain that liquid ocean. Evidence for occasional water vapour plumes exists, but it is intermittent and far less certain than the Enceladus jets. NASA's Europa Clipper, launched on 14 October 2024, and ESA's Juice mission are designed to measure Europa ice, composition and interior in the 2030s, which should show where the heat is generated and how the ocean and shell exchange material."
+    ],
+    "bullets": [],
+    "sub": [],
+    "table": {
+     "head": [],
+     "rows": []
+    }
+   },
+   {
+    "heading": "Enceladus: a small moon with a sampled ocean",
+    "body": [
+     "Enceladus is only about 500 kilometres across, yet Cassini found it spraying water vapour and ice grains from fractures near its south pole, informally called tiger stripes, at about 400 metres per second. NASA explains the engine: Enceladus orbits Saturn twice for every orbit of the larger moon Dione, and Dione's gravity stretches Enceladus's orbit into an ellipse, causing tidal heating inside the moon.",
+     "Cassini gravity and wobble measurements pointed to a global ocean feeding the jets, and material in the plume included salts and silica grains that form where hot water interacts with rock. A 2017 study described by ESA modelled tidal friction in a porous rocky core generating up to about 30 gigawatts of heat, enough in principle to power hydrothermal activity for very long periods. That figure is a model result, and exactly how the heat is divided between the ice shell and the core remains an open question."
+    ],
+    "bullets": [],
+    "sub": [
+     {
+      "heading": "Why the south pole is the active spot",
+      "body": [
+       "The ice shell is thought to be thinner over the south polar region, so heat and ocean water can reach the fractures there more easily. The plumes are therefore both a symptom of tidal heating and a free sample of the ocean, delivered into space where a passing spacecraft can taste it."
+      ]
+     }
+    ],
+    "table": {
+     "head": [],
+     "rows": []
+    }
+   },
+   {
+    "heading": "Titan: the cautionary case",
+    "body": [
+     "Titan was long described as another ocean moon, because Cassini measurements showed it flexing strongly under Saturn tides, which was interpreted as a global subsurface ocean. A reanalysis published in Nature in December 2025 reached a different conclusion: the signature of energy being dissipated inside Titan fits layers of ice and slush with pockets of warm water better than a global ocean.",
+     "This does not make Titan cold or inactive. Tidal flexing still heats its interior, and meltwater pockets may still exist. It does show that flexing alone does not prove an ocean, and that the same measurement can support different interiors. Europa and Enceladus have stronger, converging evidence; Titan is now the uncertain case, and any article that lists it as a confirmed ocean moon is behind the research."
+    ],
+    "bullets": [],
+    "sub": [],
+    "table": {
+     "head": [
+      "Moon",
+      "Parent planet",
+      "Resonance partner",
+      "Ocean evidence",
+      "Heating picture"
+     ],
+     "rows": [
+      [
+       "Europa",
+       "Jupiter",
+       "Io and Ganymede, 4:2:1",
+       "Strong indirect evidence, plume evidence intermittent",
+       "Tidal flexing likely maintains the ocean"
+      ],
+      [
+       "Enceladus",
+       "Saturn",
+       "Dione, 2:1",
+       "Global ocean indicated, plumes sampled by Cassini",
+       "Tidal heating in shell and possibly porous core"
+      ],
+      [
+       "Titan",
+       "Saturn",
+       "No simple resonance pair",
+       "Global ocean questioned in 2025 reanalysis",
+       "Strong tidal dissipation in slushy layers proposed"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "What is still uncertain",
+    "body": [
+     "Scientists cannot yet measure directly how much heat each moon produces, where inside the moon it is generated, or how it has changed over time. Ice thickness, ocean depth, core structure and the exact response of warm ice to flexing are all model dependent. Radioactive decay in rocky cores adds some heat, especially in larger moons, but for Europa and Enceladus it is not enough on its own to explain the activity observed.",
+     "The practical test is measurement. Europa Clipper and Juice will probe the Jupiter moons, and any future Enceladus mission could sample the plume in far more detail than Cassini. Until then, the mechanism is well understood in outline: resonances keep orbits oval, oval orbits make tides flex the moon, and friction turns flexing into the heat that keeps oceans liquid."
+    ],
+    "bullets": [],
+    "sub": [],
+    "table": {
+     "head": [],
+     "rows": []
+    }
+   }
+  ],
+  "faqs": [
+   {
+    "q": "How do ocean moons stay warm without sunlight?",
+    "a": "Through tidal heating. The parent planet repeatedly squeezes and stretches the moon as it follows a slightly oval orbit, and friction inside the ice and rock converts that flexing into heat. The ice shell then insulates the ocean."
+   },
+   {
+    "q": "What is tidal heating in simple terms?",
+    "a": "It is heat made by repeated deformation. Like bending a paperclip back and forth until it warms, a moon flexed every orbit loses some mechanical energy as internal heat."
+   },
+   {
+    "q": "Why does the orbit need to be oval?",
+    "a": "On a circular orbit the tidal stretch stays constant, so there is little repeated flexing. An oval orbit changes the distance to the planet, so the squeeze grows and shrinks and heating continues. Resonances with neighbouring moons keep the orbit oval."
+   },
+   {
+    "q": "Which moons have the strongest ocean evidence?",
+    "a": "Enceladus, whose plumes Cassini sampled directly, and Europa, where magnetic and surface evidence strongly indicates a salty ocean. Titan's global ocean was questioned by a 2025 reanalysis favouring slush layers and meltwater pockets."
+   },
+   {
+    "q": "Does tidal heating prove there is life in these oceans?",
+    "a": "No. It shows liquid water and an energy source can persist, which are ingredients associated with habitability. No mission has detected life on Europa, Enceladus or Titan."
+   }
+  ],
+  "sources": [
+   {
+    "label": "NASA: Europa Clipper investigating an ocean world",
+    "url": "https://science.nasa.gov/blogs/europa-clipper/2024/10/14/nasas-europa-clipper-mission-investigating-an-ocean-world-2"
+   },
+   {
+    "label": "NASA Solar System Exploration: Enceladus in depth",
+    "url": "https://solarsystem.nasa.gov/moons/saturn-moons/enceladus/in-depth.amp"
+   },
+   {
+    "label": "ESA: Juice and Europa Clipper, dream team to Jupiter",
+    "url": "https://www.esa.int/articles/about-us/directorates/science/juice/juice-and-europa-clipper-dream-team-to-jupiter"
+   },
+   {
+    "label": "ESA: Heating ocean moon Enceladus for billions of years",
+    "url": "https://sci.esa.int/c/portal/jump.cfm?oid=59736"
+   },
+   {
+    "label": "NASA: Study suggests Titan may not have a global ocean",
+    "url": "https://www.nasa.gov/solar-system/planets/saturn/saturn-moons/titan/nasa-study-suggests-saturns-moon-titan-may-not-have-global-ocean"
+   }
+  ],
+  "related": [
+   {
+    "label": "Europa moon guide",
+    "href": "/moons/europa/"
+   },
+   {
+    "label": "Enceladus moon guide",
+    "href": "/moons/enceladus/"
+   },
+   {
+    "label": "Titan moon guide",
+    "href": "/moons/titan/"
+   },
+   {
+    "label": "All moons",
+    "href": "/moons/"
+   },
+   {
+    "label": "Could life exist on Europa?",
+    "href": "/articles/could-life-exist-on-europa/"
+   },
+   {
+    "label": "Glossary",
+    "href": "/glossary/"
+   }
+  ]
+ },
+ {
+  "slug": "what-happens-when-galaxies-collide-milky-way-andromeda",
+  "title": "What Happens When Galaxies Collide? Milky Way and Andromeda",
+  "cat": "Galaxies",
+  "date": "2026-12-30",
+  "summary": "When galaxies collide, gravity reshapes both systems over hundreds of millions of years: tidal tails form, gas can trigger new stars, and spiral discs may merge into an elliptical galaxy. Star collisions are rare, and a Milky Way and Andromeda merger is no longer certain.",
+  "primaryKeyword": "what happens when galaxies collide",
+  "image": {
+   "src": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001327/GSFC_20171208_Archive_e001327~orig.jpg",
+   "title": "NASA Hubble Sees Sparring Antennae Galaxies",
+   "credit": "NASA/ESA Hubble Space Telescope",
+   "date": "2017-12-08",
+   "alt": "Hubble image of the Antennae Galaxies, two spiral galaxies colliding with bright blue star-forming regions, pink gas clouds and tidal tails",
+   "caption": "The Antennae Galaxies (NGC 4038 and NGC 4039), two spirals in the middle of a collision and starburst. Credit: NASA/ESA Hubble Space Telescope."
+  },
+  "keyFacts": [
+   [
+    "Direct star collisions",
+    "Extremely rare, stars are tiny compared with the space between them"
+   ],
+   [
+    "What does collide",
+    "Gas and dust clouds, which can compress and form new stars"
+   ],
+   [
+    "Typical timescale",
+    "Hundreds of millions to billions of years"
+   ],
+   [
+    "Andromeda distance",
+    "About 2.5 million light-years, approaching at about 110 km/s"
+   ],
+   [
+    "Merger odds, 2025 study",
+    "About 50-50 within the next 10 billion years, not certain"
+   ],
+   [
+    "Likely remnant if they merge",
+    "A single large elliptical galaxy"
+   ]
+  ],
+  "sections": [
+   {
+    "heading": "The short answer: a slow merger, not a crash",
+    "body": [
+     "When two galaxies collide, they do not smash together like solid objects. A galaxy is mostly empty space, with stars separated by enormous distances, so the two stellar swarms can pass through each other while gravity steadily rearranges every orbit. NASA puts it plainly for the Milky Way and Andromeda: the stars inside each galaxy are so far apart that they will not collide with other stars during the encounter, but they will be thrown into different orbits around the new galactic centre.",
+     "What does change, dramatically, is the shape of both galaxies. Their spiral discs are stretched and distorted, streams of stars and gas are pulled into long tidal tails, and if the galaxies cannot escape each other they fall back together again and again until their cores merge. The whole process takes hundreds of millions of years, and a full merger can take billions."
+    ]
+   },
+   {
+    "heading": "Why stars almost never hit each other",
+    "body": [
+     "A star is about a million kilometres across, while neighbouring stars are typically light-years apart. Two galaxies passing through each other are like two swarms of bees crossing paths: the individuals almost never touch, even though the swarms interact strongly. That is why astronomers often call a galaxy collision a merger, because gravity, not impact, does the work.",
+     "Gas behaves very differently. Interstellar clouds are tens to hundreds of light-years across, far too large to slip past each other. When galaxies meet, those clouds collide, compress and heat up. That difference, stars passing through while gas crashes, explains almost everything spectacular about a galactic collision."
+    ]
+   },
+   {
+    "heading": "Tidal tails, starbursts and a reshaped galaxy",
+    "body": [
+     "As two galaxies approach, each pulls harder on the near side of the other than on the far side. This tidal stretching draws out bridges and long curved tails of stars, gas and dust. The Antennae Galaxies, shown in the image above, are the classic example: two former spirals whose tidal tails stretch far into space while bright blue clusters of young stars light up the wreckage.",
+     "Compressed gas can collapse and ignite a starburst, a rapid episode of star formation. In gas-rich mergers this can be intense, and dust heated by newborn stars can make the system glow strongly in infrared light. Gas spiralling into the centre may also feed the supermassive black holes in the two cores, depending on how much gas arrives.",
+     "The outcome depends on the sizes involved. If one galaxy is much smaller, the larger one absorbs it and may keep much of its shape. If the two are similar in size, as the Milky Way and Andromeda are, simulations show both spiral structures being destroyed and the stars settling into a single giant elliptical galaxy with randomised orbits."
+    ]
+   },
+   {
+    "heading": "Milky Way and Andromeda: the old prediction",
+    "body": [
+     "Andromeda, also called M31, is about 2.5 million light-years away and is approaching us at about 110 kilometres per second, pulled by the mutual gravity of the two galaxies and the dark matter around them. In 2012, Hubble Space Telescope measurements of Andromeda's sideways motion suggested it was heading almost straight for us. NASA reported the encounter would happen about four billion years from now, with the two galaxies fully merging into a single elliptical galaxy about two billion years after that.",
+     "In those simulations the Sun is likely flung into a new region of the galaxy, probably farther from the core, but Earth and the solar system are in no danger of being destroyed. Andromeda's companion, the Triangulum Galaxy (M33), was expected to join the encounter and perhaps merge later. For more than a decade, this was presented as the Milky Way's certain fate."
+    ]
+   },
+   {
+    "heading": "The 2025 revision: the merger is now a coin toss",
+    "body": [
+     "That certainty has been challenged. In June 2025, Till Sawala and colleagues published a study in Nature Astronomy that folded in all the observational uncertainties, plus the gravitational pull of the other large members of our Local Group. Their conclusion: there is only about a 50-50 chance that the Milky Way and Andromeda collide within the next 10 billion years, and only about a 2 percent chance of a head-on collision in the next four to five billion years.",
+     "Two neighbours pull the outcome in opposite directions. M33 tugs Andromeda slightly toward us, raising the merger odds. The Large Magellanic Cloud, a satellite galaxy of the Milky Way, pulls our galaxy off the orbital plane and away from Andromeda, lowering them. The biggest remaining uncertainty is Andromeda's transverse velocity, its sideways motion across the sky, which is tiny and hard to measure at a distance of 2.5 million light-years.",
+     "This does not mean the earlier work was wrong. Once measurement errors and the full Local Group are included, different futures remain possible, from the famous merger to the two galaxies passing each other largely unscathed. The fate of our galaxy is still an open question."
+    ],
+    "table": {
+     "head": [
+      "Scenario",
+      "What happens",
+      "Status"
+     ],
+     "rows": [
+      [
+       "2012 Hubble prediction",
+       "Encounter in about 4 billion years, full merger about 2 billion years later",
+       "Based on the best measurements then available"
+      ],
+      [
+       "2025 Nature Astronomy study",
+       "About 50-50 merger odds within 10 billion years, about 2 percent chance of a head-on collision in 4 to 5 billion years",
+       "Includes uncertainties plus M33 and the Large Magellanic Cloud"
+      ],
+      [
+       "If they pass by",
+       "Both spirals survive largely intact for a very long time",
+       "A real possibility in about half the simulations"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "What a merger would mean for the Local Group",
+    "body": [
+     "The Milky Way and Andromeda are the two largest members of the Local Group, a family of several dozen galaxies bound together by gravity. That local gravity is why a collision is possible at all: although the universe is expanding and distant galaxies rush away from us, nearby galaxies bound by dark matter can still fall together, and such encounters were more common when the universe was smaller.",
+     "If the merger does happen, its star formation may be modest compared with the Antennae, because much of the gas in both galaxies is expected to have been used up by then. The merged elliptical would be dominated by older stars, and the two central supermassive black holes would be expected to sink toward the centre and eventually pair up.",
+     "Either way, nothing here threatens Earth on any human timescale. Galaxy mergers built many large galaxies we see today, and better measurements of Andromeda's motion will gradually settle our own galaxy's future."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "What happens when galaxies collide?",
+    "a": "Gravity stretches both galaxies into tidal tails, gas clouds collide and can trigger new star formation, and if neither escapes, their cores merge into one larger galaxy over hundreds of millions to billions of years."
+   },
+   {
+    "q": "Do stars collide when galaxies merge?",
+    "a": "Almost never. Stars are tiny compared with the distances between them, so two galaxies can pass through each other with virtually no direct star collisions. Their orbits are rearranged by gravity instead."
+   },
+   {
+    "q": "Will the Milky Way collide with Andromeda?",
+    "a": "It is no longer certain. A 2025 Nature Astronomy study that included measurement uncertainties and the pull of M33 and the Large Magellanic Cloud found about a 50-50 chance of a merger within the next 10 billion years."
+   },
+   {
+    "q": "When would the Milky Way and Andromeda collide?",
+    "a": "The 2012 Hubble prediction put the encounter about four billion years from now. The 2025 study leaves only about a 2 percent chance of a head-on collision in the next four to five billion years."
+   },
+   {
+    "q": "What will the merged galaxy look like?",
+    "a": "Simulations of a Milky Way and Andromeda merger show both spiral discs being destroyed and the stars settling into a single giant elliptical galaxy. Smaller mergers are gentler: the larger galaxy absorbs the smaller one and can keep much of its shape."
+   }
+  ],
+  "sources": [
+   {
+    "label": "NASA Science: Hubble casts doubt on certainty of galactic collision (2025)",
+    "url": "https://science.nasa.gov/missions/hubble/apocalypse-when-hubble-casts-doubt-on-certainty-of-galactic-collision/"
+   },
+   {
+    "label": "NASA Science: Hubble shows Milky Way destined for head-on collision (2012 prediction)",
+    "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-shows-milky-way-is-destined-for-head-on-collision/"
+   },
+   {
+    "label": "Space.com: What Happens When Galaxies Collide?",
+    "url": "https://www.space.com/36990-what-happens-when-galaxies-collide.html"
+   },
+   {
+    "label": "Universe Today: What Happens When Galaxies Collide?",
+    "url": "https://www.universetoday.com/articles/galaxy-collision"
+   }
+  ],
+  "related": [
+   {
+    "label": "Galaxies hub",
+    "href": "/galaxies/"
+   },
+   {
+    "label": "The Milky Way",
+    "href": "/galaxies/milky-way/"
+   },
+   {
+    "label": "Andromeda Galaxy",
+    "href": "/galaxies/andromeda/"
+   },
+   {
+    "label": "How Many Stars Are in the Milky Way?",
+    "href": "/articles/how-many-stars-in-milky-way/"
+   },
+   {
+    "label": "Black Holes hub",
+    "href": "/black-holes/"
+   },
+   {
+    "label": "Glossary",
+    "href": "/glossary/"
+   }
+  ]
+ },
+ {
+  "slug": "what-is-a-magnetar",
+  "title": "What Is a Magnetar? The Most Magnetic Stars in the Universe",
+  "cat": "Stars",
+  "date": "2026-12-30",
+  "summary": "A magnetar is a neutron star with the strongest magnetic field known, up to about a quadrillion gauss. That field powers X-ray and gamma-ray flares, brakes the star's spin, and in 2020 linked magnetars to fast radio bursts.",
+  "primaryKeyword": "what is a magnetar",
+  "image": {
+   "src": "https://images-assets.nasa.gov/image/PIA26274/PIA26274~large.jpg",
+   "title": "A Magnetar Loses Mass (Artist's Concept)",
+   "credit": "NASA/JPL-Caltech",
+   "date": "2024-02-14",
+   "alt": "Artist's concept of the magnetar SGR 1935+2154 losing material into space, with twisted green magnetic field lines around the neutron star",
+   "caption": "Artist's concept of the magnetar SGR 1935+2154 losing material, with its twisted magnetic field lines shown in green. This is an illustration, not a photograph. Credit: NASA/JPL-Caltech."
+  },
+  "keyFacts": [
+   [
+    "What it is",
+    "A neutron star with an extreme magnetic field"
+   ],
+   [
+    "Size",
+    "About 20 kilometres across, city-sized"
+   ],
+   [
+    "Magnetic field",
+    "About 10^14 to 10^15 gauss, the strongest known"
+   ],
+   [
+    "Compared with Earth",
+    "Up to about a quadrillion times stronger than Earth's roughly 1 gauss field"
+   ],
+   [
+    "Known magnetars",
+    "Only a few tens have been found"
+   ],
+   [
+    "Famous events",
+    "SGR 1806-20 giant flare in 2004, SGR 1935+2154 radio burst in 2020"
+   ]
+  ],
+  "sections": [
+   {
+    "heading": "The short answer: a neutron star ruled by its magnetic field",
+    "body": [
+     "A magnetar is a type of neutron star, the crushed core left behind when a massive star explodes as a supernova, whose magnetic field is far stronger than that of an ordinary neutron star. NASA describes magnetars as the dense remains of dead stars that erupt sporadically with bursts of high-energy radiation, and among the most extreme objects known in the universe.",
+     "An ordinary neutron star is already extraordinary: more mass than the Sun packed into a ball roughly 20 kilometres across. What sets a magnetar apart is not its size or mass but its magnetism, and the fact that the decay of that magnetic field, rather than rotation, powers its most violent behaviour. If you want the broader picture first, our neutron star guide covers the family; this article is about its most magnetic members."
+    ]
+   },
+   {
+    "heading": "How strong is a magnetar's magnetic field?",
+    "body": [
+     "Magnetar fields are estimated at about 10^14 to 10^15 gauss. For scale, Earth's magnetic field, the one that turns a compass needle, is about 1 gauss, and the strongest fields sustainable in earthbound laboratories are about 100,000 gauss, according to NASA. A magnetar's field can therefore be around a quadrillion times stronger than Earth's, and ESA notes it is about a thousand times stronger than an ordinary neutron star's.",
+     "NASA's comparison is hard to beat: a magnet this strong, placed at about half the distance to the Moon, would easily erase your credit cards. These field strengths are usually inferred indirectly, from how fast the star spins and how quickly that spin slows down, because a stronger field brakes the rotation harder. That is also why magnetars are slow spinners compared with many pulsars, typically rotating once every few seconds."
+    ],
+    "table": {
+     "head": [
+      "Object",
+      "Typical magnetic field",
+      "Source"
+     ],
+     "rows": [
+      [
+       "Earth",
+       "About 1 gauss",
+       "NASA"
+      ],
+      [
+       "Strongest sustainable lab fields",
+       "About 100,000 gauss",
+       "NASA"
+      ],
+      [
+       "Ordinary neutron star",
+       "About a thousand times weaker than a magnetar",
+       "ESA"
+      ],
+      [
+       "Magnetar",
+       "About 10^14 to 10^15 gauss",
+       "NASA and ESA"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "Flares, starquakes and soft gamma repeaters",
+    "body": [
+     "A magnetar's field does not sit quietly. Stress builds up in the star's solid crust until it fractures, in what astronomers describe as a starquake, and the sudden rearrangement of the field releases bursts of X-rays and gamma rays. ESA notes that a subset of magnetars, called soft gamma repeaters or SGRs, sporadically release large bursts lasting about a tenth of a second.",
+     "Rarely, the release is enormous. On 27 December 2004, the magnetar SGR 1806-20, about 50,000 light-years away, produced a giant flare so powerful that it briefly disturbed Earth's ionosphere, the electrically charged upper layer of our atmosphere. NASA's NICER team called it among the brightest celestial explosions ever seen from Earth, from a star only about 25 kilometres across. Only a handful of such giant flares have ever been recorded, which is part of why magnetars remain so hard to study: they are quiet for years, then erupt without warning."
+    ]
+   },
+   {
+    "heading": "The 2020 radio burst: magnetars and fast radio bursts",
+    "body": [
+     "On 28 April 2020, the magnetar SGR 1935+2154, inside our own Milky Way, produced something never seen before: a fast radio burst, or FRB, arriving at the same time as an X-ray burst. The radio flash, detected by the CHIME telescope in Canada and the STARE2 array, lasted only about a thousandth of a second, while the X-ray burst lasted about half a second. NASA reported it as the first fast radio burst ever seen from within our galaxy, showing that magnetars can produce the kind of powerful radio blasts previously seen only in other galaxies.",
+     "That discovery does not prove every fast radio burst comes from a magnetar. It proves at least some can, and it gave astronomers a known source to study instead of a mystery flash from deep space. The artist's concept above shows the same object, SGR 1935+2154, during a later episode in 2022 when it suddenly slowed down, apparently by ejecting material along its twisted field lines, at the same time as another fast radio burst."
+    ]
+   },
+   {
+    "heading": "How do magnetars form? The honest answer is: not fully known",
+    "body": [
+     "Magnetars begin the same way other neutron stars do, in the core collapse of a massive star. The open question is why a small fraction end up with fields a thousand times stronger than the rest. One leading idea is a dynamo: if the newborn neutron star spins extremely fast and its hot interior churns violently in the first seconds after collapse, that motion can amplify a weak starting field enormously. Another idea, the fossil field model, holds that the field is inherited and compressed from the progenitor star itself.",
+     "Neither explanation is settled, and researchers describe the origin of magnetar fields as controversial. The evidence also refuses to be simple: NASA's Chandra campaign found a magnetar, SGR 0418+5729, whose surface field is similar to mainstream neutron stars, far weaker than other magnetars, suggesting a strong field hidden beneath the surface. Magnetars may be more diverse, and more common, than the classic picture allows. Only a few tens are known, so every new one can shift the theory."
+    ]
+   },
+   {
+    "heading": "Magnetar, pulsar or ordinary neutron star?",
+    "body": [
+     "All three are neutron stars; the labels describe what dominates their behaviour. A pulsar is defined by beams of radiation sweeping past Earth as it spins, like a lighthouse, and its emission is powered mainly by rotation. A magnetar is defined by magnetic activity: bursts and flares powered by its decaying field, with a comparatively slow spin. The categories can overlap, and a few objects show both pulsar-like and magnetar-like behaviour, which is one reason astronomers now treat these as points on a spectrum rather than rigid boxes.",
+     "For readers, the practical distinction is this: if the story is precision timing and sweeping beams, it is a pulsar; if the story is the strongest magnetism known, crust-cracking flares and radio bursts, it is a magnetar. Either way, these city-sized remnants are natural laboratories for physics that cannot be reproduced on Earth, which is why space observatories watch them so closely."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "What is a magnetar in simple terms?",
+    "a": "A magnetar is a neutron star, the city-sized crushed core of an exploded massive star, with the strongest magnetic field known in the universe, about 10^14 to 10^15 gauss."
+   },
+   {
+    "q": "How strong is a magnetar's magnetic field compared with Earth?",
+    "a": "Earth's field is about 1 gauss. A magnetar's can reach about a quadrillion gauss, roughly a quadrillion times stronger, and about a thousand times stronger than an ordinary neutron star's field."
+   },
+   {
+    "q": "What is the difference between a magnetar and a pulsar?",
+    "a": "Both are neutron stars. Pulsars are known for regular beams of radiation powered by their spin, while magnetars are known for bursts and flares powered by the decay of an extreme magnetic field. Some objects show both behaviours."
+   },
+   {
+    "q": "Can a magnetar affect Earth?",
+    "a": "A giant flare from SGR 1806-20 in 2004, about 50,000 light-years away, briefly disturbed Earth's ionosphere. That is a measurable effect, not a danger to people on the ground."
+   },
+   {
+    "q": "Do magnetars cause fast radio bursts?",
+    "a": "At least some of them can. In April 2020, the Milky Way magnetar SGR 1935+2154 produced a fast radio burst together with an X-ray burst, the first FRB seen inside our galaxy. Whether all FRBs come from magnetars is still an open question."
+   }
+  ],
+  "sources": [
+   {
+    "label": "NASA: Missions help pinpoint the source of a unique X-ray, radio burst (SGR 1935+2154)",
+    "url": "https://www.nasa.gov/universe/nasa-missions-help-pinpoint-the-source-of-a-unique-x-ray-radio-burst/"
+   },
+   {
+    "label": "NASA: A hidden population of exotic neutron stars (magnetars)",
+    "url": "https://www.nasa.gov/universe/a-hidden-population-of-exotic-neutron-stars/"
+   },
+   {
+    "label": "ESA: Neutron stars, pulsars and magnetars",
+    "url": "https://www.esa.int/articles/about-us/directorates/science/neutron-stars-pulsars-and-magnetars"
+   },
+   {
+    "label": "NASA Science APOD: Magnetars in the sky (field comparisons)",
+    "url": "https://science.nasa.gov/image-article/apod-2001-september-1-magnetars-in-the-sky"
+   },
+   {
+    "label": "NASA HEASARC NICER: SGR 1806-20 giant flare",
+    "url": "https://heasarc.gsfc.nasa.gov/docs/nicer/science_nuggets/20181019.html"
+   }
+  ],
+  "related": [
+   {
+    "label": "Stars hub",
+    "href": "/stars/"
+   },
+   {
+    "label": "Neutron Stars",
+    "href": "/stars/neutron-stars/"
+   },
+   {
+    "label": "What Is a Neutron Star?",
+    "href": "/articles/what-is-a-neutron-star/"
+   },
+   {
+    "label": "Pulsars",
+    "href": "/stars/pulsars/"
+   },
+   {
+    "label": "Black Holes hub",
+    "href": "/black-holes/"
+   },
+   {
+    "label": "Glossary",
+    "href": "/glossary/"
+   }
+  ]
+ },
+ {
+  "cat": "Black Holes",
+  "date": "2026-12-30",
+  "faqs": [
+   {
+    "a": "It means the black hole is swallowing little or no gas, usually because its companion star is too far away to feed it. Without infalling gas heating up, there is no bright X-ray glow, so the black hole is effectively invisible except through gravity.",
+    "q": "What does dormant mean for a black hole?"
+   },
+   {
+    "a": "They measure the wobble of the visible companion star. Gaia astrometry traces the star small orbital ellipse, and the orbit size and period reveal the mass of the unseen partner. If that mass is too large for a hidden star and no light is detected, it is a black hole.",
+    "q": "How do astronomers find a dormant black hole?"
+   },
+   {
+    "a": "As of Gaia Data Release 4 in December 2026, ESA identifies Gaia BH21, about 650 light-years away, as the closest known black hole. It weighs about 10 solar masses and orbits with a white dwarf companion.",
+    "q": "What is the closest black hole to Earth?"
+   },
+   {
+    "a": "ESA reports 26 dormant black holes in binary systems in total, 23 of them new in Data Release 4, on top of Gaia BH1, BH2 and BH3. A further 111 candidates were published but are not yet confirmed.",
+    "q": "How many dormant black holes has Gaia found?"
+   },
+   {
+    "a": "Not at these distances. Gaia BH21 is about 650 light-years away, and a black hole pulls on distant objects no more strongly than a star of the same mass. Dormant describes feeding behaviour, not a threat level.",
+    "q": "Is a dormant black hole dangerous?"
+   }
+  ],
+  "image": {
+   "alt": "Artist concept of a feeding black hole with an accretion disk and jet, shown for contrast with a dormant black hole",
+   "caption": "Artist concept, not a photograph: a feeding black hole with a glowing accretion disk and jet. A dormant black hole has no such glow, which is why astronomers must find it through gravity instead. Credit: NASA/JPL-Caltech.",
+   "credit": "NASA/JPL-Caltech",
+   "date": "2017-11-02",
+   "src": "https://images-assets.nasa.gov/image/PIA22085/PIA22085~medium.jpg",
+   "title": "Black Hole With Jet (Artist's Concept)"
+  },
+  "keyFacts": [
+   [
+    "What dormant means",
+    "Little or no gas is falling in, so there is no bright X-ray glow"
+   ],
+   [
+    "How they are found",
+    "The wobble of a visible companion star, measured by Gaia astrometry"
+   ],
+   [
+    "Gaia total, Dec 2026",
+    "26 dormant black holes in binaries, 23 of them new in Data Release 4"
+   ],
+   [
+    "Closest known",
+    "Gaia BH21, about 650 light-years away, with a white dwarf companion"
+   ],
+   [
+    "Heaviest in the Milky Way",
+    "Gaia BH15, 37.4 times the mass of the Sun, per ESA"
+   ],
+   [
+    "Still unconfirmed",
+    "111 further candidates in DR4 await confirmation"
+   ]
+  ],
+  "primaryKeyword": "what is a dormant black hole",
+  "related": [
+   {
+    "href": "/black-holes/",
+    "label": "Black Holes"
+   },
+   {
+    "href": "/black-holes/stellar/",
+    "label": "Stellar Black Holes"
+   },
+   {
+    "href": "/articles/what-is-a-black-hole/",
+    "label": "What Is a Black Hole?"
+   },
+   {
+    "href": "/glossary/",
+    "label": "Glossary"
+   }
+  ],
+  "sections": [
+   {
+    "body": [
+     "A dormant black hole is a black hole that is not currently pulling in much gas from its surroundings. Most stellar black holes astronomers found in the past were spotted because gas stripped from a nearby companion star heated up as it fell in and glowed brightly in X-rays. A dormant black hole has no such beacon. Its companion star is usually too far away for significant mass transfer, so the black hole stays dark against a dark sky.",
+     "Dormant does not mean switched off. The gravity is unchanged, and that is exactly how astronomers find these objects: they watch the visible star orbiting the black hole and measure the small, regular wobble its unseen partner causes. ESA describes Gaia BH21, the closest known black hole, in just these terms, with no sign of its existence except a tiny wobble in the position of its companion."
+    ],
+    "bullets": [],
+    "heading": "The short answer",
+    "sub": [],
+    "table": {
+     "head": [],
+     "rows": []
+    }
+   },
+   {
+    "body": [
+     "Stellar black holes form when the core of a star of 20 or more solar masses collapses, according to ESA. They are not the supermassive black holes at the centres of galaxies. For decades, almost every confirmed stellar black hole in the Milky Way was an X-ray binary, a tight system where the black hole feeds on its partner. That search method only finds the messy eaters.",
+     "A black hole in a wide, quiet binary gives off little or no radiation, so X-ray telescopes pass over it. ESA notes that dormant black holes were not detected at all before Gaia. The population was not rare, it was simply invisible to the tools being used, which is why a star-mapping mission, rather than an X-ray observatory, opened the field."
+    ],
+    "bullets": [],
+    "heading": "Why dormant black holes hid for so long",
+    "sub": [],
+    "table": {
+     "head": [],
+     "rows": []
+    }
+   },
+   {
+    "body": [
+     "Gaia measures the positions and motions of stars with extreme precision, again and again over years. A lone star drifts across the sky with a small yearly shift caused by Earth orbit around the Sun, called parallax. A star bound to a heavy companion does something extra: it traces a small ellipse as both objects orbit their shared centre of mass. The heavy partner barely moves, so the lighter visible star swings around in the bigger loop.",
+     "That loop is the discovery. Its size, combined with the star distance from parallax, gives the physical size of the orbit. The orbital period then gives the mass of the unseen companion through the law of gravitation. If the invisible partner weighs far more than any star that could hide there, and follow-up telescopes find no light from it, the remaining explanation is a black hole. Astronomers also check the star radial velocity, the Doppler shift of its light as it moves towards and away from us, and rule out impostors such as a hidden pair of ordinary stars."
+    ],
+    "bullets": [
+     "Astrometry: the companion star wobble on the sky reveals the orbit.",
+     "Parallax: the same data give the distance, turning angles into kilometres.",
+     "Spectroscopy: spectral lines shift as the star moves along the line of sight.",
+     "Follow-up: telescopes confirm that the massive companion emits no light."
+    ],
+    "heading": "How Gaia finds something that emits no light",
+    "sub": [],
+    "table": {
+     "head": [],
+     "rows": []
+    }
+   },
+   {
+    "body": [
+     "The first dormant black holes came from Gaia Data Release 3. ESA reported in March 2023 that Gaia BH1 sits about 1,560 light-years away in the direction of Ophiuchus and Gaia BH2 about 3,800 light-years away in Centaurus, both roughly ten times the mass of the Sun and both closer than any black hole known at the time. Their wide orbits were unlike the tight X-ray binaries found before, which hinted that many more quiet systems were waiting.",
+     "Gaia BH3 followed in April 2024, found while the team was validating preliminary Data Release 4 processing. ESA announced it at about 33 solar masses and roughly 1,926 light-years away, then the most massive stellar black hole known in the Milky Way, in a wide binary with an orbital period of about 11.6 years. DR4 later refined its mass to 31 solar masses, a normal example of measurements improving as more data are processed."
+    ],
+    "bullets": [],
+    "heading": "Gaia BH1, BH2 and BH3: the first three",
+    "sub": [],
+    "table": {
+     "head": [
+      "Black hole",
+      "Distance",
+      "Mass",
+      "Note"
+     ],
+     "rows": [
+      [
+       "Gaia BH1",
+       "About 1,560 light-years",
+       "About 10 Suns",
+       "First dormant black hole, Ophiuchus"
+      ],
+      [
+       "Gaia BH2",
+       "About 3,800 light-years",
+       "About 10 Suns",
+       "Found in Gaia DR3, Centaurus"
+      ],
+      [
+       "Gaia BH3",
+       "About 1,926 light-years",
+       "31 Suns after DR4 refinement",
+       "Announced 2024 at about 33 Suns"
+      ]
+     ]
+    }
+   },
+   {
+    "body": [
+     "On 2 December 2026 ESA published Gaia Data Release 4, based on 66 months of observations. The black hole catalogue jumped from three systems to 26, with 23 new dormant black holes and another 111 candidates that are not yet confirmed. That distinction matters: candidates are promising signals that still need validation, not discoveries.",
+     "Two records fell. Gaia BH21, about 650 light-years away and about 10 solar masses, is now the closest known black hole to Earth, and its companion is a white dwarf, the burnt-out core of a star. ESA says it is the first black hole and white dwarf pair confirmed unambiguously. Gaia BH15, at 37.4 solar masses and about 9,000 light-years away in Sagittarius, is now the heaviest stellar black hole known in the Milky Way, orbited by a red giant every 7.2 years. A third system, Gaia BH4, has a companion circling in just 1.88 days, and ESA notes one system in the sample seems to emit X-rays for reasons that are not yet understood, so even the dormant label has an open question attached.",
+     "The DR4 documentation suggests the Milky Way may host on the order of 100,000 dormant black hole binaries. That is a population estimate from a small sample, not a count, and it will be tested as more of the candidate list is confirmed or rejected."
+    ],
+    "bullets": [],
+    "heading": "December 2026: DR4 takes the total to 26",
+    "sub": [],
+    "table": {
+     "head": [],
+     "rows": []
+    }
+   },
+   {
+    "body": [
+     "A dormant black hole is not dead, sealed or harmless by definition, and it is not a different species of object. It is an ordinary stellar black hole in a quiet phase, with too little nearby gas to shine. If its companion expands late in life, as ESA expects for Gaia BH4 in a few billion years, feeding can begin and the system can light up in X-rays. Dormancy is a state, not a permanent identity.",
+     "It is also different from imaging a black hole. Event horizon images show glowing gas around supermassive black holes in other galaxies. Nobody has photographed a dormant stellar black hole, and the thumbnail concept art on this page shows a feeding system for contrast only. The evidence here is gravitational: a measured orbit that requires a heavy, dark companion."
+    ],
+    "bullets": [],
+    "heading": "What dormant does not mean",
+    "sub": [],
+    "table": {
+     "head": [],
+     "rows": []
+    }
+   }
+  ],
+  "slug": "what-is-a-dormant-black-hole",
+  "sources": [
+   {
+    "label": "ESA Gaia Cosmos: Gaia DR4 black holes",
+    "url": "https://www.cosmos.esa.int/web/gaia/dr4-black-holes"
+   },
+   {
+    "label": "ESA: Gaia discovers a new family of black holes",
+    "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-discovers-a-new-family-of-black-holes"
+   },
+   {
+    "label": "ESA Gaia Cosmos: Gaia BH3 announcement",
+    "url": "https://www.cosmos.esa.int/web/gaia/iow_20240416"
+   },
+   {
+    "label": "ESA Gaia DR4 documentation: dormant black hole catalogue",
+    "url": "https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_cu9pvp/sec_cu9pvp_dpacp225/"
+   },
+   {
+    "label": "NASA Image Library: PIA22085 concept image",
+    "url": "https://images-assets.nasa.gov/image/PIA22085/PIA22085~medium.jpg"
+   }
+  ],
+  "summary": "A dormant black hole is a stellar black hole that is barely feeding, so it gives off no bright X-ray glow. Astronomers find these dark objects by watching the visible star orbiting them wobble, a method the ESA Gaia mission turned into a catalogue of 26 systems in December 2026.",
+  "title": "What Is a Dormant Black Hole, and How Do Astronomers Find One?"
+ },
+ {
+  "cat": "Exoplanets",
+  "date": "2026-12-30",
+  "faqs": [
+   {
+    "a": "Most probably do not. The favoured picture is formation beyond the snow line, where solid cores grow more easily, followed by inward migration. In-situ formation close to the star remains possible for some systems but is harder to achieve in such a hot, violent environment.",
+    "q": "Do hot Jupiters form close to their stars?"
+   },
+   {
+    "a": "51 Pegasi b, announced in 1995, was the first planet found around a Sun-like star. It orbits in 4.23 days and has at least about half the mass of Jupiter, which forced astronomers to rethink how giant planets end up so close to their stars.",
+    "q": "What was the first hot Jupiter found?"
+   },
+   {
+    "a": "Disk migration happens early, while gas remains around the young star, and moves the planet inward gently. High-eccentricity migration happens later, after scattering or a companion stretches the planet orbit, and tides during close stellar passes shrink it. The first tends to leave aligned orbits, the second can leave tilted ones.",
+    "q": "What is the difference between disk migration and high-eccentricity migration?"
+   },
+   {
+    "a": "A December 2026 Nature Astronomy simulation study suggests it can help in wide binary systems, by slowly reshaping the companion star orbit over billions of years. The authors estimate 26 to 40 percent of hot Jupiters could arise this way under conservative assumptions, but it is a model result that future observations must test.",
+    "q": "Can the Milky Way really create hot Jupiters?"
+   },
+   {
+    "a": "Some may. Tidal interaction with the star can keep draining orbital energy after a hot Jupiter settles, causing a slow inward spiral over very long timescales. Others are stable for billions of years, and a few systems show evidence of ongoing orbital decay.",
+    "q": "Will a hot Jupiter eventually fall into its star?"
+   }
+  ],
+  "image": {
+   "alt": "Artist concept of the hot Jupiter WASP-12b orbiting close to its star",
+   "caption": "Artist concept, not a photograph: the hot Jupiter WASP-12b close to its star, based on NASA Spitzer observations. Credit: NASA/JPL-Caltech.",
+   "credit": "NASA/JPL-Caltech",
+   "date": "2010-12-08",
+   "src": "https://images-assets.nasa.gov/image/PIA13691/PIA13691~medium.jpg",
+   "title": "Hot, Carbon-Rich Planet Artist Concept"
+  },
+  "keyFacts": [
+   [
+    "Definition",
+    "A Jupiter-scale gas giant with an orbital period under about 10 days"
+   ],
+   [
+    "First found",
+    "51 Pegasi b in 1995, orbiting in 4.23 days"
+   ],
+   [
+    "Extreme example",
+    "WASP-12b, about 1.4 Jupiter masses, orbiting in 1.09 days"
+   ],
+   [
+    "Three classic routes",
+    "In-situ formation, disk migration, high-eccentricity migration"
+   ],
+   [
+    "Dec 2026 result",
+    "Milky Way gravity on wide binaries may explain 26 to 40 percent, in simulations"
+   ],
+   [
+    "Status",
+    "No single mechanism explains every hot Jupiter"
+   ]
+  ],
+  "primaryKeyword": "how do hot jupiters form",
+  "related": [
+   {
+    "href": "/exoplanets/",
+    "label": "Exoplanets"
+   },
+   {
+    "href": "/exoplanets/hot-jupiters/",
+    "label": "Hot Jupiters"
+   },
+   {
+    "href": "/exoplanets/confirmed/",
+    "label": "Confirmed Exoplanets"
+   },
+   {
+    "href": "/articles/how-exoplanets-are-found/",
+    "label": "How Exoplanets Are Found"
+   },
+   {
+    "href": "/glossary/",
+    "label": "Glossary"
+   }
+  ],
+  "sections": [
+   {
+    "body": [
+     "A hot Jupiter is a gas giant planet, comparable to Jupiter, that orbits its star in less than about 10 days. Our Jupiter takes almost 12 years to circle the Sun, so a giant planet completing an orbit in a few days, enduring temperatures in the thousands of degrees, was not expected. The leading answer is that most hot Jupiters did not form where we see them. They formed farther from their stars, where it was cold enough for a solid core to grow, and then migrated inward.",
+     "Astronomers debate the route and the timing, not whether the puzzle is real. NASA summarises three main hypotheses: the planet formed close in and stayed put, it migrated early through the disk of gas and dust around the young star, or it moved in later after the gravity of other planets or a companion star disturbed its orbit. Research published in December 2026 adds a slower fourth influence for some systems: the gravitational pull of the Milky Way itself."
+    ],
+    "bullets": [],
+    "heading": "The short answer",
+    "sub": [],
+    "table": {
+     "head": [],
+     "rows": []
+    }
+   },
+   {
+    "body": [
+     "Gas giants are thought to start with a solid core. Beyond the snow line, the boundary where it is cold enough for water and other volatiles to freeze, solid material is far more plentiful, so cores can grow large enough to pull in gas rapidly. Inside that line, close to a young star, heat vaporises much of the building material and stellar eruptions and winds can disperse what remains.",
+     "In-situ formation is not ruled out. Models in which a core is seeded close in and then accretes gas from a massive disk can produce some hot Jupiters, and systems where a hot Jupiter kept nearby smaller companions point to a quiet history. But for the population as a whole, most researchers favour birth farther out, followed by migration. NASA also notes gas giants appear to form early, within roughly the first 10 million years of a Sun-like star life, while disk gas is still available to capture."
+    ],
+    "bullets": [],
+    "heading": "Why forming in place is hard",
+    "sub": [],
+    "table": {
+     "head": [],
+     "rows": []
+    }
+   },
+   {
+    "body": [
+     "In disk migration, the planet forms beyond the snow line while the protoplanetary disk still surrounds the star. The planet gravity interacts with the gas, exchanging angular momentum with the disk, and the planet orbit gradually shrinks. A massive planet can open a gap in the disk and then move inward with the gas as the disk drains onto the star.",
+     "This route is early and relatively gentle. It tends to keep orbits circular and aligned with the star spin, and it can preserve smaller neighbouring planets. Its weakness is stopping: models must explain why the planet halts at a few days period instead of spiralling into the star, usually by invoking the inner edge of the disk."
+    ],
+    "bullets": [],
+    "heading": "Route one: migration through the young disk",
+    "sub": [],
+    "table": {
+     "head": [],
+     "rows": []
+    }
+   },
+   {
+    "body": [
+     "In high-eccentricity migration, the giant planet forms far out and stays there until something disturbs it. Planet-planet scattering, or Kozai-Lidov oscillations driven by a distant companion, can stretch its orbit into a long ellipse. Each close pass by the star raises tides inside the planet, draining orbital energy until the orbit shrinks and circularises into a hot Jupiter orbit.",
+     "This route can operate long after the disk is gone, which helps explain hot Jupiters around old stars. It also predicts scars: tilted orbits, few surviving close companions, and some planets still caught on elongated orbits. Observations show a mix of aligned and misaligned systems, one reason no single route is thought to explain the whole population."
+    ],
+    "bullets": [],
+    "heading": "Route two: a violent late arrival",
+    "sub": [],
+    "table": {
+     "head": [
+      "Route",
+      "When it happens",
+      "Expected clues"
+     ],
+     "rows": [
+      [
+       "In-situ formation",
+       "At the present orbit, early",
+       "Nearby companions can survive"
+      ],
+      [
+       "Disk migration",
+       "Early, while disk gas remains",
+       "Circular, aligned orbits"
+      ],
+      [
+       "High-eccentricity migration",
+       "Later, after a disturbance",
+       "Tilted orbits, companions often lost"
+      ]
+     ]
+    }
+   },
+   {
+    "body": [
+     "51 Pegasi b started the argument. Announced in 1995 as the first planet found around a Sun-like star, it orbits in 4.23 days with at least about half the mass of Jupiter, detected through the regular wobble it induces in its star. Nothing in the Solar System prepared astronomers for a giant planet that close, and migration theories were developed largely to explain it.",
+     "WASP-12b shows the end state at its most extreme. It orbits in 1.09 days at about 0.023 astronomical units from its star, with a mass of about 1.4 Jupiters, so close that stellar tides distort it. Whether it arrived by disk migration or a dynamical route is not settled for this individual planet, and that honesty applies widely: formation routes are usually inferred for populations, not proven planet by planet."
+    ],
+    "bullets": [],
+    "heading": "Two planets that frame the puzzle",
+    "sub": [],
+    "table": {
+     "head": [],
+     "rows": []
+    }
+   },
+   {
+    "body": [
+     "A study by Monash University and Macquarie University researchers, published in Nature Astronomy in December 2026, modelled 10,000 planetary systems in wide binary stars, pairs separated by thousands of times the Earth-Sun distance. Over billions of years, the Galaxy gravitational field gradually reshapes the distant companion star orbit. That in turn disturbs a giant planet around the other star, stretching its orbit until close stellar passes let tides shrink it into a hot Jupiter.",
+     "Including the Galaxy influence raised hot Jupiter production in the simulations by about 80 percent. The team estimates the mechanism could account for around 26 to 40 percent of observed hot Jupiters under conservative assumptions, and it reproduced the ages of older host stars: 30 percent of simulated hot Jupiters arrived more than 5 billion years in, versus 17 percent without the galactic effect. About 20 percent of systems instead became unstable, possibly ejecting the giant planet, which may relate to free-floating planets.",
+     "This is a simulation result, not a film of a planet migrating. Its percentages depend on assumptions about how many stars have wide companions and how common hot Jupiters truly are. The authors themselves stress that other processes also contribute and no single mechanism necessarily explains every system. What the work adds is a plausible late-arrival channel that older models were missing."
+    ],
+    "bullets": [],
+    "heading": "December 2026: the Milky Way as a slow driver",
+    "sub": [],
+    "table": {
+     "head": [],
+     "rows": []
+    }
+   }
+  ],
+  "slug": "how-do-hot-jupiters-form",
+  "sources": [
+   {
+    "label": "NASA Science: Gas Giant exoplanets",
+    "url": "https://science.nasa.gov/exoplanets/gas-giant"
+   },
+   {
+    "label": "Monash University: Milky Way hot Jupiter research, Dec 2026",
+    "url": "https://www.monash.edu/science/news-events/news/2026/old-stars,-new-arrivals-how-the-milky-way-sends-giant-planets-spiralling-towards-their-suns"
+   },
+   {
+    "label": "Phys.org: Nature Astronomy study summary with DOI",
+    "url": "https://phys.org/news/2026-12-milky-gravity-quietly-hot-jupiters.html"
+   },
+   {
+    "label": "Space.com: competitor coverage of the Dec 2026 study",
+    "url": "https://www.space.com/astronomy/exoplanets/james-webb-space-telescope-reveals-how-the-universes-most-hellish-worlds-are-made"
+   },
+   {
+    "label": "NASA Image Library: PIA13691 WASP-12b concept image",
+    "url": "https://images-assets.nasa.gov/image/PIA13691/PIA13691~medium.jpg"
+   }
+  ],
+  "summary": "Hot Jupiters are gas giants that orbit their stars in days, not years. Most probably formed far out, beyond the snow line, and migrated inward through the young disk or after a gravitational disturbance. A December 2026 simulation study adds the Milky Way itself as a slow driver for some of them.",
+  "title": "How Do Hot Jupiters Form So Close to Their Stars?"
+ },
+ {
+  "cat": "Asteroids and Comets",
+  "date": "2026-12-30",
+  "faqs": [
+   {
+    "a": "NASA says OSIRIS-REx delivered 121.6 grams of Bennu material on 24 September 2023, over twice the mission mass requirement.",
+    "q": "How much sample did OSIRIS-REx return from Bennu?"
+   },
+   {
+    "a": "JAXA reports a total of 5.4 grams from two surface locations, returned to Earth in December 2020.",
+    "q": "How much sample did Hayabusa2 return from Ryugu?"
+   },
+   {
+    "a": "No. They found organic building blocks such as amino acids and nucleobases. NASA states the Bennu detections do not indicate life is or was present on Bennu.",
+    "q": "Did scientists find life in the Bennu or Ryugu samples?"
+   },
+   {
+    "a": "Earth life uses almost only left-handed amino acids in proteins. Near-equal mixtures in Bennu and Ryugu are consistent with abiotic chemistry rather than biology.",
+    "q": "Why do left-handed and right-handed amino acids matter?"
+   },
+   {
+    "a": "Studies show similar chemistry and a shared type of origin in the outer early Solar System. That similarity alone does not prove they were fragments of one single parent body.",
+    "q": "Were Bennu and Ryugu once part of the same parent body?"
+   }
+  ],
+  "image": {
+   "alt": "A vial containing dark sample material from asteroid Bennu held up in a NASA laboratory",
+   "caption": "Part of the Bennu sample returned by NASA OSIRIS-REx in 2023, held by mission project scientist Jason Dworkin. Real NASA photograph, not concept art.",
+   "credit": "NASA Goddard Space Flight Center, James Tralie",
+   "date": "2025-01-28",
+   "src": "https://images-assets.nasa.gov/image/jason2/jason2~medium.jpg",
+   "title": "Vial with Asteroid Bennu Sample"
+  },
+  "keyFacts": [
+   [
+    "Bennu sample",
+    "121.6 grams returned to Earth on 24 September 2023"
+   ],
+   [
+    "Ryugu sample",
+    "5.4 grams returned to Earth on 6 December 2020"
+   ],
+   [
+    "Bennu organics",
+    "14 of the 20 amino acids used by Earth life, plus all five DNA and RNA nucleobases"
+   ],
+   [
+    "Ryugu organics",
+    "About 20,000 organic molecular compositions and 15 identified amino acids"
+   ],
+   [
+    "Water clue",
+    "Both samples contain minerals altered by liquid water on a larger parent body"
+   ],
+   [
+    "Life verdict",
+    "Building blocks were found. Evidence of life itself was not."
+   ]
+  ],
+  "primaryKeyword": "bennu and ryugu samples",
+  "related": [
+   {
+    "href": "/asteroids/",
+    "label": "Asteroids"
+   },
+   {
+    "href": "/comets/",
+    "label": "Comets"
+   },
+   {
+    "href": "/space-missions/",
+    "label": "Space Missions"
+   },
+   {
+    "href": "/articles/how-planetary-defence-works/",
+    "label": "How planetary defence works"
+   },
+   {
+    "href": "/glossary/",
+    "label": "Glossary"
+   }
+  ],
+  "sections": [
+   {
+    "body": [
+     "The Bennu and Ryugu samples revealed that some carbon-rich asteroids are chemical time capsules from the early Solar System. Material returned by NASA OSIRIS-REx from Bennu and by JAXA Hayabusa2 from Ryugu contains water-bearing clay minerals, carbon-rich organic matter, amino acids and other molecules linked to the ingredients of life.",
+     "That is not the same as finding life. NASA states plainly that the Bennu detections do not indicate that life itself is, or was, present on Bennu. The value of the samples is that they show which ingredients were available, how water changed them inside ancient parent bodies, and whether asteroids could have delivered useful chemistry to the young Earth."
+    ],
+    "bullets": [],
+    "heading": "The short answer",
+    "sub": []
+   },
+   {
+    "body": [
+     "Ryugu came first. Hayabusa2 touched down twice in 2019 and its capsule returned 5.4 grams to Australia on 6 December 2020. Bennu followed at larger scale: OSIRIS-REx collected material in October 2020 and delivered 121.6 grams to Earth on 24 September 2023, more than twice its 60 gram requirement and, according to NASA, the largest asteroid sample collected in space.",
+     "The size difference matters for laboratory work, not for bragging rights. A larger sample lets more teams run destructive tests while keeping pristine material for future instruments. Ryugu proved that a small, carefully protected sample could still transform the field."
+    ],
+    "bullets": [],
+    "heading": "Two sample-return missions, compared",
+    "sub": [],
+    "table": {
+     "head": [
+      "Feature",
+      "Bennu",
+      "Ryugu"
+     ],
+     "rows": [
+      [
+       "Mission and agency",
+       "OSIRIS-REx, NASA",
+       "Hayabusa2, JAXA"
+      ],
+      [
+       "Sample collected",
+       "20 October 2020",
+       "February and July 2019, two touchdowns"
+      ],
+      [
+       "Sample returned",
+       "24 September 2023",
+       "6 December 2020"
+      ],
+      [
+       "Mass returned",
+       "121.6 grams",
+       "5.4 grams"
+      ],
+      [
+       "Asteroid type",
+       "Carbon-rich B-type near-Earth asteroid",
+       "Carbonaceous C-type near-Earth asteroid"
+      ],
+      [
+       "Headline chemistry",
+       "14 protein amino acids, all five nucleobases, abundant ammonia",
+       "About 20,000 organic compositions, 15 amino acids"
+      ]
+     ]
+    }
+   },
+   {
+    "body": [
+     "Neither asteroid is a solid lump of untouched dust. Both are rubble piles linked to larger parent bodies that were broken apart. Inside those parents, ice melted, liquid water reacted with rock, and new minerals formed. NASA reports that Bennu material is dominated by clay minerals, particularly serpentine, and that about 80 percent of the sample consists of minerals that contain water. The water is locked in crystal structures, not sitting as liquid on the present-day asteroid.",
+     "Bennu also surprised researchers with magnesium-sodium phosphate that remote sensing had not detected. Phosphorus is essential to Earth life, so soluble phosphate minerals are chemically interesting. JAXA likewise describes Ryugu as primitive material rich in water and organic matter, with a composition close to the most hydrated carbonaceous meteorites.",
+     "A 2025 comparison using the same instrument on both collections found similar phyllosilicate-rich matrices, carbonates and water-rich and nitrogen-rich phases. The authors concluded that the two parent bodies shared similar formation and early evolution in the outer protoplanetary disk, while still showing real differences."
+    ],
+    "bullets": [
+     "Water clue: hydrated clays record liquid water inside the parent body.",
+     "Carbon clue: organic matter survived inside dark, carbon-rich grains.",
+     "Salt clue: Bennu phosphates and evaporite minerals point to briny fluids that later dried."
+    ],
+    "heading": "Carbon, water and a wet parent body",
+    "sub": []
+   },
+   {
+    "body": [
+     "Bennu contains 14 of the 20 amino acids that Earth life uses to build proteins, and all five nucleobases used in DNA and RNA. Scientists also found a surprisingly high abundance of nitrogen in the form of ammonia. Ammonia helps amino acids and nucleobases form, and its presence suggests some Bennu material formed in a cold region beyond Jupiter before being incorporated into the parent body.",
+     "Ryugu is comparably rich in variety. JAXA reports roughly 20,000 organic molecular compositions containing carbon, hydrogen, nitrogen, oxygen or sulfur, plus amino acids, carboxylic acids, amines and aromatic hydrocarbons. Fifteen amino acids were identified, including glycine and alanine.",
+     "In both collections, amino acids occur in near-equal left-handed and right-handed forms. Earth proteins use almost exclusively left-handed amino acids. A roughly equal mixture is what abiotic chemistry is expected to produce, so the handedness result supports a non-biological origin rather than contamination by living tissue."
+    ],
+    "bullets": [],
+    "heading": "The organic inventory: amino acids and nucleobases",
+    "sub": [
+     {
+      "body": [
+       "NASA reported in December 2026 that two Japan-led teams detected triphosphate and carbon-oxygen-phosphorus bonds in Bennu samples. Triphosphate is the three-phosphate chain at the heart of ATP, the energy currency of Earth cells. NASA says these are the first identifications of such phosphorus compounds and bonds in extraterrestrial samples, and repeats the caution: they do not show that life was present on Bennu."
+      ],
+      "heading": "A December 2026 phosphorus update"
+     }
+    ]
+   },
+   {
+    "body": [
+     "Together, the samples support a picture in which icy, carbon-rich material formed far from the Sun, gathered into parent bodies, warmed enough for water to flow, and cooked a complex organic chemistry at modest temperatures. NASA notes chemical and atomic similarities between Bennu, Ryugu and the most primitive meteorites, suggesting their parents may have formed in a similar distant region.",
+     "Some ingredients are even older than the Solar System. NASA describes Bennu as a mixture of Solar System dust, organic matter from interstellar space and presolar stardust, much of it later transformed by water and space exposure. That mixture is why returned samples beat meteorites for some questions: scientists know exactly which asteroid the grains came from, and the material was protected from Earth air and water during collection and return.",
+     "This is a different question from planetary defence. Knowing what Bennu is made of helps scientists understand asteroid structure and history, but sample chemistry alone does not tell us how to deflect a hazardous object. For that separate topic, see our guide to how planetary defence works."
+    ],
+    "bullets": [],
+    "heading": "What the samples say about the early Solar System",
+    "sub": []
+   },
+   {
+    "body": [
+     "The samples cannot prove that life began on Bennu or Ryugu, that asteroids seeded Earth with living organisms, or that Earth life definitely started with asteroid delivery. They show that key ingredients existed in space and could survive inside asteroids. Delivery to Earth, concentration in ponds or oceans, and the step from chemistry to cells remain separate problems.",
+     "They also cannot give a complete recipe for the early Earth. Two asteroids are not every asteroid, and laboratory extraction favours molecules that dissolve or survive the test. Absence of a molecule in one analysis is not proof it was never there. The honest claim is narrower and stronger: water, carbon, nitrogen, phosphorus chemistry and life-related building blocks were present together in ancient asteroid parent bodies."
+    ],
+    "bullets": [
+     "Proven: amino acids, nucleobases and water-altered minerals in returned samples.",
+     "Supported: asteroids could deliver organic ingredients to young planets.",
+     "Not proven: life on Bennu or Ryugu, or a definite asteroid origin for Earth life."
+    ],
+    "heading": "What the samples cannot prove",
+    "sub": []
+   }
+  ],
+  "slug": "what-bennu-and-ryugu-samples-revealed",
+  "sources": [
+   {
+    "label": "NASA Science: Bennu facts and sample findings",
+    "url": "https://science.nasa.gov/solar-system/asteroids/101955-bennu/facts/"
+   },
+   {
+    "label": "NASA Science: Bennu sample yields phosphorus critical for life, December 2026",
+    "url": "https://science.nasa.gov/missions/osiris-rex/nasa-asteroid-bennu-sample-yields-phosphorous-critical-for-life/"
+   },
+   {
+    "label": "NASA Science: Bennu samples reveal complex origins",
+    "url": "https://science.nasa.gov/missions/osiris-rex/nasas-bennu-samples-reveal-complex-origins-dramatic-transformation/"
+   },
+   {
+    "label": "JAXA ISAS: Ryugu sample rich in water and organic matter",
+    "url": "https://www.isas.jaxa.jp/en/topics/002893.html"
+   },
+   {
+    "label": "JAXA ISAS: Soluble organic molecules in Ryugu samples",
+    "url": "https://www.isas.jaxa.jp/en/topics/003331.html"
+   }
+  ],
+  "summary": "Bennu and Ryugu samples show carbon-rich asteroids carried water-bearing minerals, amino acids and other organic building blocks, but they do not show that life existed on either asteroid.",
+  "title": "What Bennu and Ryugu Samples Revealed About the Early Solar System"
+ },
+ {
+  "cat": "Space Missions",
+  "date": "2026-12-30",
+  "faqs": [
+   {
+    "a": "NASA reports a maximum distance of 252,756 miles from Earth, about 406,771 kilometres, reached on 6 April 2026.",
+    "q": "How far did Artemis II go from Earth?"
+   },
+   {
+    "a": "About 4,101 miles farther. Apollo 13 reached 248,655 miles from Earth in 1970.",
+    "q": "How much farther did Artemis II go than Apollo 13?"
+   },
+   {
+    "a": "No. Artemis II was a crewed flyby around the Moon. NASA plans the first Artemis lunar landing for Artemis IV in 2028, as of December 2026.",
+    "q": "Did Artemis II land on the Moon?"
+   },
+   {
+    "a": "NASA puts closest approach at about 4,067 miles above the lunar surface during the 6 April 2026 flyby.",
+    "q": "How close did Artemis II get to the Moon?"
+   },
+   {
+    "a": "NASA astronauts Reid Wiseman, Victor Glover and Christina Koch, plus Canadian Space Agency astronaut Jeremy Hansen.",
+    "q": "Who was on Artemis II?"
+   }
+  ],
+  "image": {
+   "alt": "NASA Space Launch System rocket carrying the Orion spacecraft lifting off on Artemis II",
+   "caption": "Artemis II lifts off from Launch Complex 39B at Kennedy Space Center on 1 April 2026. Real NASA photograph, not concept art.",
+   "credit": "NASA, Michael DeMocker",
+   "date": "2026-04-01",
+   "src": "https://images-assets.nasa.gov/image/SLS_MAF_20260401_ArtemisIILaunch_03/SLS_MAF_20260401_ArtemisIILaunch_03~large.jpg",
+   "title": "Artemis II launch"
+  },
+  "keyFacts": [
+   [
+    "Farthest from Earth",
+    "252,756 miles, about 406,771 kilometres, on 6 April 2026"
+   ],
+   [
+    "Previous record",
+    "Apollo 13, 248,655 miles in 1970"
+   ],
+   [
+    "Record margin",
+    "About 4,101 miles farther than Apollo 13"
+   ],
+   [
+    "Closest to the Moon",
+    "About 4,067 miles above the lunar surface"
+   ],
+   [
+    "Flight dates",
+    "Launched 1 April 2026, splashed down 10 April 2026"
+   ],
+   [
+    "Total journey",
+    "694,481 miles, according to NASA post-flight recap"
+   ]
+  ],
+  "primaryKeyword": "how far did artemis ii go",
+  "related": [
+   {
+    "href": "/space-missions/",
+    "label": "Space Missions"
+   },
+   {
+    "href": "/space-missions/artemis/",
+    "label": "Artemis missions"
+   },
+   {
+    "href": "/moons/earths-moon/",
+    "label": "Earth Moon guide"
+   },
+   {
+    "href": "/articles/how-long-to-reach-mars/",
+    "label": "How long to reach Mars"
+   },
+   {
+    "href": "/glossary/",
+    "label": "Glossary"
+   }
+  ],
+  "sections": [
+   {
+    "body": [
+     "Artemis II went 252,756 miles from Earth at its farthest point, about 406,771 kilometres. NASA confirms the four astronauts set a new record for the greatest distance humans have travelled in space during their lunar flyby on 6 April 2026.",
+     "The crew launched on 1 April 2026, flew around the Moon without landing, and splashed down in the Pacific Ocean off San Diego on 10 April. It was the first crewed flight of NASA's Orion spacecraft and the first human journey to the vicinity of the Moon since Apollo 17 in 1972."
+    ],
+    "bullets": [],
+    "heading": "The short answer",
+    "sub": []
+   },
+   {
+    "body": [
+     "Apollo 13 held the human distance record for 56 years. Its crew reached 248,655 miles from Earth in April 1970 while looping around the Moon to get home after an oxygen tank explosion crippled their spacecraft.",
+     "On 6 April 2026 the Artemis II crew passed that mark, then kept going. NASA flight updates put closest approach at about 4,067 miles above the lunar surface, with maximum distance from Earth reached about two minutes later. The margin over Apollo 13 was about 4,101 miles. That extra distance came from trajectory geometry and where the Moon was in its orbit, not from landing or from entering a low lunar orbit."
+    ],
+    "bullets": [],
+    "heading": "How Artemis II passed Apollo 13",
+    "sub": [],
+    "table": {
+     "head": [
+      "Mission",
+      "Farthest from Earth",
+      "Year",
+      "Flight type"
+     ],
+     "rows": [
+      [
+       "Artemis II",
+       "252,756 miles (about 406,771 km)",
+       "2026",
+       "Crewed lunar flyby, no landing"
+      ],
+      [
+       "Apollo 13",
+       "248,655 miles (about 400,171 km)",
+       "1970",
+       "Emergency lunar loop after spacecraft failure"
+      ],
+      [
+       "Difference",
+       "About 4,101 miles farther",
+       "56 years later",
+       "Record set on 6 April 2026"
+      ]
+     ]
+    }
+   },
+   {
+    "body": [
+     "Artemis II used a free-return style trajectory. After launch on the Space Launch System rocket from Kennedy Space Center and burns to leave Earth orbit, Orion travelled toward the Moon, swung around its far side, and let the Moon's gravity bend the path back toward Earth. NASA describes this kind of trajectory as using the Moon's gravity to turn the spacecraft around the far side and send it home.",
+     "Because Orion passed thousands of miles above the surface, the crew could see the whole lunar disk during the flyby rather than skimming low over craters. For about 40 minutes the Moon blocked radio contact, a planned blackout while Orion was behind the Moon. NASA says the crew observed parts of the far side with human eyes and witnessed a solar eclipse as the Moon passed in front of the Sun.",
+     "The total path was much longer than the record distance. NASA post-flight recap gives 694,481 miles covered from launch to splashdown. Farthest distance and total distance answer different questions: one is how far from home the crew got, the other is the length of the whole loop."
+    ],
+    "bullets": [
+     "Farthest point: 252,756 miles from Earth.",
+     "Closest lunar approach: about 4,067 miles above the surface.",
+     "Radio blackout behind the Moon: about 40 minutes, planned."
+    ],
+    "heading": "The trajectory: a free-return loop around the Moon",
+    "sub": []
+   },
+   {
+    "body": [
+     "The crew were NASA astronauts Reid Wiseman, Victor Glover and Christina Koch, with Canadian Space Agency astronaut Jeremy Hansen. NASA says the mission demonstrated deep-space crew operations, tested Orion systems with astronauts aboard, and set the stage for future lunar missions.",
+     "That test purpose is the point. Artemis II was not a landing mission and was never meant to be one. It proved that Orion life support, navigation, communications, crew procedures and heat shield could work with people aboard on a real deep-space loop, including a high-speed return through Earth atmosphere and splashdown off San Diego at 8:07 p.m. EDT on 10 April 2026."
+    ],
+    "bullets": [],
+    "heading": "Who flew, and what the test proved",
+    "sub": [
+     {
+      "body": [
+       "A crewed flyby checks the spacecraft that carries astronauts to lunar distance before adding a lander, surface suits and docking operations. Each added system brings its own failure modes. Artemis II retired Orion-specific risk first, so later missions can focus on rendezvous, docking and landing."
+      ],
+      "heading": "Why a flyby before a landing"
+     }
+    ]
+   },
+   {
+    "body": [
+     "Plans checked on NASA pages in December 2026 show a revised sequence. Artemis III is planned for 2027 as a demonstration mission in low Earth orbit, testing rendezvous and docking between Orion and test versions of commercial human landing systems from Blue Origin and SpaceX. NASA lists Randy Bresnik, Frank Rubio and Andre Douglas, plus ESA astronaut Luca Parmitano, for that flight.",
+     "Under the same plan, Artemis IV in 2028 is NASA's first crewed Moon landing of the Artemis programme, with crew transferring from Orion to a commercial lander for the trip to the surface. Artemis V, also planned for 2028, would be the second landing. These are planned dates as of December 2026, not completed events, and NASA schedules can change.",
+     "So Artemis II did not put boots on the Moon. It did something earlier crews also had to do first: prove people could go to lunar distance and come home in the new spacecraft. The record distance was the headline, but the test data is what the landing missions depend on."
+    ],
+    "bullets": [
+     "Artemis III: planned 2027, Earth-orbit docking test, no lunar landing.",
+     "Artemis IV: planned 2028, first Artemis crewed lunar landing.",
+     "Artemis V: planned 2028, second Artemis lunar landing."
+    ],
+    "heading": "What happens next: Artemis III and the planned landings",
+    "sub": []
+   },
+   {
+    "body": [
+     "Artemis II did not land, did not orbit the Moon for days, and did not travel 252,756 miles in total. It reached that distance from Earth at one point in a roughly 694,481 mile journey. It also did not break a speed record as its main claim; the verified record in NASA releases is distance from Earth.",
+     "Interest in the question stayed high through 2026. The exact wording how far did Artemis II go appeared in Google Year in Search related material seen in search snippets in December 2026, which is why the answer deserves a clear number first and the trajectory explanation second."
+    ],
+    "bullets": [],
+    "heading": "Common misunderstandings",
+    "sub": []
+   }
+  ],
+  "slug": "how-far-did-artemis-ii-go",
+  "sources": [
+   {
+    "label": "NASA: Artemis II mission milestones recap",
+    "url": "https://www.nasa.gov/centers-and-facilities/johnson/artemis-ii-mission-milestones-an-image-and-video-recap"
+   },
+   {
+    "label": "NASA: Artemis II crew eclipses record for farthest human spaceflight",
+    "url": "https://www.nasa.gov/news-release/nasas-artemis-ii-crew-eclipses-record-for-farthest-human-spaceflight"
+   },
+   {
+    "label": "NASA: Artemis II Flight Day 6 lunar flyby wrap",
+    "url": "https://www.nasa.gov/blogs/missions/2026/04/06/artemis-ii-flight-day-6-crew-wraps-historic-lunar-flyby"
+   },
+   {
+    "label": "NASA: Artemis programme missions and planned dates",
+    "url": "http://nasa.gov/artemis"
+   },
+   {
+    "label": "NASA: Artemis architecture update, Artemis III 2027 and landing 2028",
+    "url": "https://www.nasa.gov/news-release/nasa-adds-mission-to-artemis-lunar-program-updates-architecture/"
+   }
+  ],
+  "summary": "Artemis II reached 252,756 miles from Earth in April 2026, passing Apollo 13 by about 4,101 miles during a crewed flyby around the Moon.",
+  "title": "How Far Did Artemis II Go? The Record-Breaking Flight Explained"
+ }
+]

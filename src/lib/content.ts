@@ -1,9 +1,17 @@
 import topicsRaw from "./topics.json";
 import data2 from "./data2.json";
+import dailyRaw from "./daily-articles.json";
 import { planets } from "./data";
-export type Page={path:string;title:string;cat:string;summary:string;facts:[string,string][];points:string[];type:string;extra?:string};
+export type ArticleImage={src:string;title:string;credit:string;date:string;alt:string;caption?:string};
+export type RichArticle={slug:string;title:string;cat:string;date:string;summary:string;primaryKeyword?:string;image:ArticleImage;keyFacts:[string,string][];sections:{heading:string;body:string[];bullets?:string[];sub?:{heading:string;body:string[]}[];table?:{head:string[];rows:string[][]}}[];faqs:{q:string;a:string}[];sources:{label:string;url:string}[];related:{label:string;href:string}[]};
+export type Page={path:string;title:string;cat:string;summary:string;facts:[string,string][];points:string[];type:string;extra?:string;article?:RichArticle;readingMins?:number};
 export const missions=data2.missions; export const agencies=data2.agencies; export const glossary=data2.glossary;
-export const timeline=data2.timeline; export const learn=data2.learn; export const articles=data2.articles; export const discoveries=data2.discoveries;
+export const timeline=data2.timeline; export const learn=data2.learn; export const discoveries=data2.discoveries;
+export const richArticles=(dailyRaw as unknown as RichArticle[]).slice().sort((a,b)=>b.date.localeCompare(a.date));
+export const articleWords=(a:RichArticle)=>[a.summary,...a.sections.flatMap(x=>[...x.body,...(x.bullets||[]),...(x.sub||[]).flatMap(y=>y.body)]),...a.faqs.map(f=>f.q+" "+f.a)].join(" ").split(/\s+/).filter(Boolean).length;
+export const readingMins=(a:RichArticle)=>Math.max(1,Math.round(articleWords(a)/210));
+export type ArticleCard={slug:string;title:string;cat:string;summary:string;date?:string;image?:ArticleImage;readingMins:number};
+export const articles:ArticleCard[]=[...richArticles.map(a=>({slug:a.slug,title:a.title,cat:a.cat,summary:a.summary,date:a.date,image:a.image,readingMins:readingMins(a)})),...data2.articles.map(a=>({slug:a.slug,title:a.title,cat:a.cat,summary:a.summary,readingMins:5}))];
 export { planets };
 const topics=topicsRaw as unknown as {path:string;title:string;cat:string;summary:string;facts:[string,string][];points:string[]}[];
 export const hubDefs:{slug:string;name:string;color:string;tagline:string;intro:string}[]=[
@@ -55,7 +63,8 @@ for(const m of missions) pages.push({path:`space-missions/${m.slug}`,title:m.nam
 for(const a of agencies) pages.push({path:`space-agencies/${a.slug}`,title:a.name,cat:"Agency",summary:a.summary,facts:[["Country / region",a.country],["Type",a.kind],["Known for",a.knownFor]],points:[a.summary,`Known for: ${a.knownFor}`,"Space is an independent publication and is not affiliated with this organisation. Commercial and government roles differ; profiles state the type plainly."],type:"agency"});
 for(const g of glossary) pages.push({path:`glossary/${g.slug}`,title:`${g.term} (Glossary)`,cat:"Glossary",summary:g.def,facts:[["Term",g.term],["Category","Astronomy and space science"]],points:[g.def,"Defined in plain English for readers of Space. See related hubs and articles for the term in context."],type:"glossary"});
 for(const l of learn) pages.push({path:`learn/${l.slug}`,title:`${l.title} Learning Path`,cat:"Learning Path",summary:l.summary,facts:[["Level",l.level],["Suggested duration",l.duration],["Progress","Saved on your device as guest"]],points:[l.summary,"Objectives: build accurate mental models, learn the key vocabulary, and finish able to explain the topic and judge evidence quality. Lessons link into the relevant hubs, articles and glossary terms across Space, ending with a knowledge check in the quiz."],type:"learn"});
-for(const a of articles) pages.push({path:`articles/${a.slug}`,title:a.title,cat:a.cat,summary:a.summary,facts:[["Topic",a.cat],["Reading time","About 5 minutes"],["Standard","Evidence cited, uncertainty stated"]],points:[a.summary,"This article is part of the Space editorial library. Figures are drawn from agency and peer-reviewed sources cited in the references panel; where science is unsettled, the article says so rather than presenting speculation as fact.","Use the related links below to go deeper: hub pages give the structured overview, mission files give dates and status, and the glossary defines every technical term used."],type:"article"});
+for(const a of richArticles) pages.push({path:`articles/${a.slug}`,title:a.title,cat:a.cat,summary:a.summary,facts:a.keyFacts,points:[a.summary],type:"article",article:a,readingMins:readingMins(a)});
+for(const a of data2.articles) pages.push({path:`articles/${a.slug}`,title:a.title,cat:a.cat,summary:a.summary,facts:[["Topic",a.cat],["Reading time","About 5 minutes"],["Standard","Evidence cited, uncertainty stated"]],points:[a.summary,"This article is part of the Space editorial library. Figures are drawn from agency and peer-reviewed sources cited in the references panel; where science is unsettled, the article says so rather than presenting speculation as fact.","Use the related links below to go deeper: hub pages give the structured overview, mission files give dates and status, and the glossary defines every technical term used."],type:"article"});
 // legal + company
 const legal:[string,string,string][]=[
 ["about","About Space","Space is an independent space exploration and astronomy publication: a digital planetarium, research library, space museum and observatory in one. We are not affiliated with NASA, ESA or any agency."],
@@ -74,7 +83,7 @@ const legal:[string,string,string][]=[
 ];
 for(const [slug,title,summary] of legal) pages.push({path:slug,title,cat:"Company",summary,facts:[["Page",title],["Status","Live"]],points:[summary],type:"legal"});
 
-pages.push({path:"articles",title:"Articles",cat:"Hub",summary:"28 explainers across planets, black holes, exoplanets, missions and cosmology, each with evidence and uncertainty stated.",facts:[["Articles",String(articles.length)],["Standard","Evidence cited"]],points:["The Space editorial library."],type:"hub",extra:"#38c9d9"});
+pages.push({path:"articles",title:"Articles",cat:"Hub",summary:`${articles.length} explainers across planets, black holes, exoplanets, missions and cosmology, each with evidence and uncertainty stated. New articles publish daily across every category.`,facts:[["Articles",String(articles.length)],["Standard","Evidence cited"]],points:["The Space editorial library."],type:"hub",extra:"#38c9d9"});
 pages.push({path:"admin",title:"Admin Dashboard",cat:"CMS",summary:"25-module CMS architecture, honest read-only until DATABASE_URL and auth are connected.",facts:[["Modules","25"],["State","Read-only, pending credentials"]],points:["Structured content models with draft, review, publish, archive, RBAC, media, SEO fields and citation management are documented in the repository. Nothing here pretends to write to a database that is not connected."],type:"legal"});
 for(const a of agencies) pages.push({path:`space-missions/${a.slug}`,title:`${a.name} Missions`,cat:"Missions by Agency",summary:`Mission files flown or led by ${a.name}. ${a.summary}`,facts:[["Agency",a.name],["Type",a.kind]],points:[a.summary],type:"agency-missions"});
 export const allPages=pages;
