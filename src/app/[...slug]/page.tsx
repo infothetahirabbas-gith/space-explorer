@@ -4,13 +4,20 @@ import {site,abs} from "@/lib/site";import {Breadcrumbs,Card,JsonLd,PlanetOrb,Se
 import {imgFor} from "@/lib/images";
 import {SolarExplorer,UniverseExplorer,Compare,SearchBox,AIDiscovery,Quiz,MissionFilter,Tools,Apod,Bookmark,SavedList,HonestForm,Reveal} from "@/components/interactive";
 export function generateStaticParams(){return allPages.map(p=>({slug:p.path.split("/")}))}
+const metaDesc=(page:{title:string;cat:string;summary:string})=>{
+ let d=page.summary.trim();
+ if(d.length<110) d=`${d.replace(/\.*$/,"")}. Explore ${page.title} on Space: key facts, evidence, uncertainty and related ${page.cat.toLowerCase()} guides, missions and glossary terms.`;
+ if(d.length>160){const cut=d.slice(0,160);const dot=cut.lastIndexOf(". ");d=dot>90?cut.slice(0,dot+1):cut.slice(0,cut.lastIndexOf(" "));}
+ return d;};
 export async function generateMetadata({params}:{params:Promise<{slug:string[]}>}):Promise<Metadata>{
  const {slug}=await params;const page=pageByPath(slug.join("/"));if(!page)return{};
  const ogImg=page.article?{url:page.article.image.src,alt:page.article.image.alt}:{url:"/og-image.png",width:1200,height:630,alt:page.title};
- return{title:page.title,description:page.summary.slice(0,160),alternates:{canonical:"/"+page.path+"/"},
- openGraph:{type:page.type==="article"?"article":"website",title:`${page.title} | ${site.name}`,description:page.summary.slice(0,160),url:"/"+page.path+"/",images:[ogImg],...(page.article?{publishedTime:page.article.date,section:page.article.cat}:{})},
- twitter:{card:"summary_large_image",title:page.title,description:page.summary.slice(0,160),images:[ogImg.url]},
- robots:page.path==="admin"?{index:false,follow:false}:{index:true,follow:true}}}
+ const desc=metaDesc(page);
+ const utility=["account","search","quiz","saved"].includes(page.path);
+ return{title:page.title,description:desc,alternates:{canonical:"/"+page.path+"/"},
+ openGraph:{type:page.type==="article"?"article":"website",title:`${page.title} | ${site.name}`,description:desc,url:"/"+page.path+"/",images:[ogImg],...(page.article?{publishedTime:page.article.date,section:page.article.cat}:{})},
+ twitter:{card:"summary_large_image",title:page.title,description:desc,images:[ogImg.url]},
+ robots:page.path==="admin"||page.path==="account"||page.path==="saved"?{index:false,follow:false}:utility?{index:false,follow:true}:{index:true,follow:true}}}
 const adminModules=["Dashboard","Articles","Planets","Moons","Galaxies","Stars","Black Holes","Exoplanets","Missions","Agencies","Astronauts","Spacecraft","Discoveries","Research Papers","Scientific Sources","Space News","Space Data","Images & Videos","Categories & Tags","Authors & Reviewers","SEO","AI Content Review","Users","Newsletter","Analytics","Settings"];
 export default async function Page({params}:{params:Promise<{slug:string[]}>}){
  const {slug}=await params;const path=slug.join("/");const page=pageByPath(path);if(!page)notFound();
@@ -25,10 +32,11 @@ export default async function Page({params}:{params:Promise<{slug:string[]}>}){
  return <div className="mx-auto max-w-7xl px-4 py-10">
  <JsonLd data={{"@context":"https://schema.org","@graph":[
   {"@type":page.type==="article"?"Article":page.type==="glossary"?"DefinedTerm":"WebPage",name:page.title,headline:page.title,description:page.summary,url:abs("/"+path+"/"),isPartOf:{"@type":"WebSite",name:site.name,url:site.url},...(art?{datePublished:art.date,dateModified:art.date,image:art.image.src,articleSection:art.cat,author:{"@type":"Organization",name:site.name},publisher:{"@type":"Organization",name:site.name}}:{})},
-  {"@type":"BreadcrumbList",itemListElement:[{"@type":"ListItem",position:1,name:"Home",item:site.url+"/"},{"@type":"ListItem",position:2,name:page.title,item:abs("/"+path+"/")}]}]}}/>
+  {"@type":"BreadcrumbList",itemListElement:[{"@type":"ListItem",position:1,name:"Home",item:site.url+"/"},{"@type":"ListItem",position:2,name:page.title,item:abs("/"+path+"/")}]},
+  ...(art?[{"@type":"FAQPage",mainEntity:art.faqs.map(f=>({"@type":"Question",name:f.q,acceptedAnswer:{"@type":"Answer",text:f.a}}))}]:[{"@type":"FAQPage",mainEntity:[{"@type":"Question",name:`What is ${page.title} in one line?`,acceptedAnswer:{"@type":"Answer",text:page.summary}},{"@type":"Question",name:"Where can I verify this?",acceptedAnswer:{"@type":"Answer",text:"Primary references are agency mission and data pages (NASA, ESA, ISRO, JAXA), the NASA Exoplanet Archive, JPL Small-Body Database and peer-reviewed literature. Start from our Research Library and Resources pages."}}]}])]}}/>
  <Breadcrumbs path={path} title={page.title}/>
  <section className="relative overflow-hidden rounded-3xl mt-4 p-7 md:p-12">
-  <img src={heroImg.src} alt={heroImg.alt} className="absolute inset-0 h-full w-full object-cover kenburns"/>
+  <img src={heroImg.src} alt={heroImg.alt} fetchPriority="high" width={1600} height={900} className="absolute inset-0 h-full w-full object-cover kenburns"/>
   <div className="absolute inset-0" style={{background:`linear-gradient(100deg,rgba(8,13,26,.95) 34%,rgba(17,27,53,.78) 68%,${color}44)`}}/>
   <span className="absolute bottom-2.5 right-4 mono text-[10px] text-white/60">{heroImg.caption?heroImg.caption+" · ":""}Credit: {heroImg.credit}{heroImg.date?" · "+heroImg.date:""}</span>
   <div className="relative">
@@ -90,21 +98,29 @@ export default async function Page({params}:{params:Promise<{slug:string[]}>}){
     {(sec.sub||[]).map((sub,j)=><div key={j} className="space-y-3"><h3 id={toc[i].subs[j].id} className="text-xl font-bold text-white pt-2">{sub.heading}</h3>{sub.body.map((para,k)=><p key={k}>{para}</p>)}</div>)}
    </section>)}
    <h2 id={faqId} className="text-2xl font-bold text-white pt-4">Frequently asked questions</h2>
-   {art.faqs.map((f,i)=><details key={i} className="card p-4"><summary className="font-semibold cursor-pointer">{f.q}</summary><p className="mt-2 text-[#a7b3cc]">{f.a}</p></details>)}
+   {art.faqs.map((f,i)=><details key={i} className="faq card p-4"><summary className="font-semibold cursor-pointer">{f.q}</summary><p className="mt-2 text-[#a7b3cc]">{f.a}</p></details>)}
    <h2 id={sourcesId} className="text-2xl font-bold text-white pt-4">Sources</h2>
    <ul className="list-disc pl-6 space-y-2 text-[15px]">{art.sources.map((src,i)=><li key={i}><a className="text-[#42c6d8] hover:underline" href={src.url} target="_blank" rel="noopener noreferrer">{src.label}</a></li>)}</ul>
    <h2 id={relatedId} className="text-2xl font-bold text-white pt-4">Related reading</h2>
    <ul className="list-disc pl-6 space-y-2">{art.related.map((r,i)=><li key={i}><Link className="text-[#42c6d8] hover:underline" href={r.href}>{r.label}</Link></li>)}</ul>
    <p className="mono text-xs text-[#8b98b5]">Published {art.date} · Space research desk, independent publication, not affiliated with NASA or ESA · Author names are never fabricated; bylines activate with the CMS.</p>
    </>:<>
-   <h2 className="text-3xl font-bold text-white">Understanding {page.title}</h2>
+   <details className="toc-dropdown">
+    <summary>Table of Contents <span className="toc-arrow" aria-hidden="true">&#9662;</span></summary>
+    <nav aria-label="Table of contents"><ul>
+     <li><a href="#understanding">Understanding {page.title}</a></li>
+     <li><a href="#evidence-and-uncertainty">Evidence and uncertainty</a></li>
+     <li><a href="#frequently-asked">Frequently asked</a></li>
+    </ul></nav>
+   </details>
+   <h2 id="understanding" className="text-3xl font-bold text-white">Understanding {page.title}</h2>
    {page.points.map((p,i)=><p key={i}>{p}</p>)}
-   <h2 className="text-2xl font-bold text-white pt-3">Evidence and uncertainty</h2>
+   <h2 id="evidence-and-uncertainty" className="text-2xl font-bold text-white pt-3">Evidence and uncertainty</h2>
    <p>Space separates measured facts, estimates and open questions. Measurements on this page carry units and, where values change with new discoveries, such as moon counts and exoplanet totals, they are dated estimates rather than permanent truths. Planned missions are labelled planned; nothing future is written as completed.</p>
    <HeroImage image={imgFor(path+" gallery",page.title)} className="h-72 my-4"/>
-   <h2 className="text-2xl font-bold text-white pt-3">Frequently asked</h2>
-   <details className="card p-4"><summary className="font-semibold cursor-pointer">What is {page.title} in one line?</summary><p className="mt-2 text-[#a7b3cc]">{page.summary}</p></details>
-   <details className="card p-4"><summary className="font-semibold cursor-pointer">Where can I verify this?</summary><p className="mt-2 text-[#a7b3cc]">Primary references are agency mission and data pages (NASA, ESA, ISRO, JAXA), the NASA Exoplanet Archive, JPL Small-Body Database and peer-reviewed literature. Start from our Research Library and Resources pages.</p></details>
+   <h2 id="frequently-asked" className="text-2xl font-bold text-white pt-3">Frequently asked</h2>
+   <details className="faq card p-4"><summary className="font-semibold cursor-pointer">What is {page.title} in one line?</summary><p className="mt-2 text-[#a7b3cc]">{page.summary}</p></details>
+   <details className="faq card p-4"><summary className="font-semibold cursor-pointer">Where can I verify this?</summary><p className="mt-2 text-[#a7b3cc]">Primary references are agency mission and data pages (NASA, ESA, ISRO, JAXA), the NASA Exoplanet Archive, JPL Small-Body Database and peer-reviewed literature. Start from our Research Library and Resources pages.</p></details>
    <p className="mono text-xs text-[#8b98b5]">Last updated at publication build · Editorial: Space research desk, independent publication · Author and reviewer names are never fabricated; bylines activate with the CMS.</p>
    </>}
   </article>

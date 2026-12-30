@@ -10,7 +10,7 @@ export default function Home(){
  return <>
  {/* 1 Hero */}
  <section className="relative overflow-hidden">
-  <img src={img("hero").src} alt={img("hero").alt} className="absolute inset-0 h-full w-full object-cover kenburns"/>
+  <img src={img("hero").src} alt={img("hero").alt} fetchPriority="high" width={1600} height={900} className="absolute inset-0 h-full w-full object-cover kenburns"/>
   <div className="absolute inset-0" style={{background:"linear-gradient(100deg,rgba(8,13,26,.94) 30%,rgba(17,27,53,.72) 62%,rgba(59,42,110,.45)),linear-gradient(0deg,#080d1a,transparent 40%)"}}/>
   <span className="absolute bottom-3 right-4 z-10 mono text-[10px] text-white/60">Credit: {img("hero").credit}</span>
   <div className={`${wrap} py-20 md:py-28 grid lg:grid-cols-[1.15fr_.85fr] gap-12 items-center relative`}>

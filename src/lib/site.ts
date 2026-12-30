@@ -3,7 +3,7 @@ export const site = {
   name: "Space",
   shortName: "Space",
   tagline: "Explore the Universe. Understand Your Place in It.",
-  description: "A premium independent space publication: planets, missions, telescopes, astronauts, black holes, stars, galaxies and the science of the universe, explained clearly with real facts and working tools.",
+  description: "A premium independent space publication: planets, missions, telescopes, astronauts, black holes, stars and galaxies, explained clearly with real facts.",
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://space-explorer-eta-fawn.vercel.app",
   locale: "en_US",
 };
