@@ -14,7 +14,7 @@ Brand/domain, DATABASE_URL + auth, NASA_API_KEY (registered), AI provider key, n
 ## Hard rules held
 No fabricated facts/missions/dates/statistics/authors/citations. Independent, not NASA/ESA affiliated. Em dash count 0 target verified by QA.
 ## Launch record
-Live production: https://space-explorer-infothetahirabbas-2598s-projects.vercel.app (Vercel-assigned alias; space-explorer.vercel.app belongs to someone else and is never given). Project prj_hI7wVDoguDg6495JdSJHPcPhrAIl, protection OFF verified, deployment READY target production from main.
+Live production: https://space-explorer-eta-fawn.vercel.app (public alias; space-explorer.vercel.app belongs to someone else and is never given). Canonical/sitemap/robots host corrected to eta-fawn 2026-12-30. Project prj_hI7wVDoguDg6495JdSJHPcPhrAIl, protection OFF verified, deployment READY target production from main.
 QA: 281 static routes generated, 277 HTML pages, 276 unique titles (homepage/404 share default), em dash 0, alt missing 0, broken internal links 0, sitemap 275 URLs.
 Counts: 28 articles, 26 missions, 7 agencies, 13 planet/dwarf guides, 48 glossary, 11 learning paths, 18 timeline events, 8 dated discoveries.
 GitHub: 42 files on main (34 text incl gen-assets + 8 binary public assets; binaries regenerate correctly at build via scripts/gen-assets.mjs because GitHub MCP snapshot is text-only).
