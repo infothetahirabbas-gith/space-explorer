@@ -14,8 +14,9 @@ export async function generateMetadata({params}:{params:Promise<{slug:string[]}>
  const ogImg=page.article?{url:page.article.image.src,alt:page.article.image.alt}:{url:"/og-image.png",width:1200,height:630,alt:page.title};
  const desc=metaDesc(page);
  const utility=["account","search","quiz","saved"].includes(page.path);
- return{title:page.title,description:desc,alternates:{canonical:"/"+page.path+"/"},
- openGraph:{type:page.type==="article"?"article":"website",title:`${page.title} | ${site.name}`,description:desc,url:"/"+page.path+"/",images:[ogImg],...(page.article?{publishedTime:page.article.date,section:page.article.cat}:{})},
+ const seoTitle=page.type==="article"||page.title.length>=38?page.title:page.type==="glossary"?`${page.title.replace(" (Glossary)","")}: Definition, Examples and Context`:page.type==="hub"?`${page.title}: Key Facts, Evidence and Related Guides`:`${page.title}: Facts, Evidence and Exploration`;
+ return{title:seoTitle,description:desc,alternates:{canonical:"/"+page.path+"/"},
+ openGraph:{type:page.type==="article"?"article":"website",title:`${seoTitle} | ${site.name}`,description:desc,url:"/"+page.path+"/",images:[ogImg],...(page.article?{publishedTime:page.article.date,section:page.article.cat}:{})},
  twitter:{card:"summary_large_image",title:page.title,description:desc,images:[ogImg.url]},
  robots:page.path==="admin"||page.path==="account"||page.path==="saved"?{index:false,follow:false}:utility?{index:false,follow:true}:{index:true,follow:true}}}
 const adminModules=["Dashboard","Articles","Planets","Moons","Galaxies","Stars","Black Holes","Exoplanets","Missions","Agencies","Astronauts","Spacecraft","Discoveries","Research Papers","Scientific Sources","Space News","Space Data","Images & Videos","Categories & Tags","Authors & Reviewers","SEO","AI Content Review","Users","Newsletter","Analytics","Settings"];

@@ -2053,5 +2053,1641 @@
   ],
   "summary": "Artemis II reached 252,756 miles from Earth in April 2026, passing Apollo 13 by about 4,101 miles during a crewed flyby around the Moon.",
   "title": "How Far Did Artemis II Go? The Record-Breaking Flight Explained"
+ },
+ {
+  "slug": "how-big-is-the-universe",
+  "title": "How Big Is the Universe?",
+  "cat": "Universe",
+  "date": "2026-12-31",
+  "summary": "The observable universe is about 93 billion light-years across, roughly 46 billion light-years in every direction from Earth. That sounds impossible for a universe about 13.8 billion years old, until you remember that space itself expanded while the light travelled. The matter th",
+  "primaryKeyword": "how big is the universe",
+  "image": {
+   "src": "https://images-assets.nasa.gov/image/hubble-sees-a-legion-of-galaxies_25608651281_o/hubble-sees-a-legion-of-galaxies_25608651281_o~small.jpg",
+   "title": "Swimming in Sculptor",
+   "credit": "GSFC",
+   "date": "2016-03-07",
+   "alt": "Deep field view of distant galaxies across the observable universe",
+   "caption": "Distant galaxies in a deep field view, a reminder that the observable universe is a horizon, not a wall. Credit: GSFC."
+  },
+  "keyFacts": [
+   [
+    "Observable diameter",
+    "About 93 billion light-years"
+   ],
+   [
+    "Observable radius",
+    "About 46 billion light-years"
+   ],
+   [
+    "Age",
+    "About 13.8 billion years"
+   ],
+   [
+    "Whole universe",
+    "Unknown, possibly infinite"
+   ],
+   [
+    "Galaxies",
+    "Hundreds of billions, estimates vary"
+   ],
+   [
+    "Edge",
+    "A horizon in time, not a wall"
+   ]
+  ],
+  "sections": [
+   {
+    "heading": "The short answer: 93 billion light-years across, and that is only the part we can see",
+    "body": [
+     "The observable universe is about 93 billion light-years across, roughly 46 billion light-years in every direction from Earth. That sounds impossible for a universe about 13.8 billion years old, until you remember that space itself expanded while the light travelled. The matter that sent the oldest light we see has been carried far away since the light set out.",
+     "The whole universe is a different question. It may be far larger than the observable part, and it may be infinite. Nobody knows, and honest answers say so plainly."
+    ]
+   },
+   {
+    "heading": "Why the size beats the age",
+    "body": [
+     "Light travels at a fixed speed, about 300,000 kilometres per second (186,000 miles per second). In 13.8 billion years, light can cross 13.8 billion light-years of space as space was at each moment. But space stretched during the journey, so the source ended up much farther away than 13.8 billion light-years. That stretching is the whole trick, and it is measured, not guessed: distant galaxies recede in a pattern that matches expansion.",
+     "Think of an ant walking on a stretching rubber sheet. The ant walks at a steady speed, yet ends up far from where it started because the sheet grew under its feet."
+    ]
+   },
+   {
+    "heading": "Scale table: from Earth to the horizon",
+    "body": [
+     "Numbers this large stop meaning anything without steps. This table climbs by roughly a thousand times per row. Distances are rounded and labelled as estimates where they are estimates."
+    ],
+    "table": {
+     "head": [
+      "Object or distance",
+      "Size or scale",
+      "Note"
+     ],
+     "rows": [
+      [
+       "Earth diameter",
+       "About 12,742 km (7,918 miles)",
+       "Measured directly"
+      ],
+      [
+       "Earth to Sun",
+       "About 150 million km (93 million miles)",
+       "1 astronomical unit"
+      ],
+      [
+       "Nearest star, Proxima Centauri",
+       "About 4.24 light-years",
+       "Light takes over 4 years"
+      ],
+      [
+       "Milky Way diameter",
+       "About 100,000 light-years",
+       "Estimate, disk size debated"
+      ],
+      [
+       "Observable universe diameter",
+       "About 93 billion light-years",
+       "Horizon set by light travel time and expansion"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "What sits at the edge?",
+    "body": [
+     "There is no wall. The edge is the cosmic microwave background, the cooled glow of the early universe, released about 380,000 years after the Big Bang when atoms first formed and light could travel freely. Beyond that horizon, light has not had time to reach us. Every observer anywhere has their own observable universe centred on themselves, so Earth is not in a special place."
+    ]
+   },
+   {
+    "heading": "How many galaxies fit inside?",
+    "body": [
+     "Deep field images from Hubble and Webb show hundreds of billions of galaxies in the observable volume, and some model-based estimates reach around two trillion when the faintest dwarfs are counted. The range is honest uncertainty, not disagreement about whether the number is huge. Each galaxy holds billions of stars on average, so star counts run to hundreds of billions of trillions."
+    ]
+   },
+   {
+    "heading": "Worked example: shrinking the universe to a football field",
+    "body": [
+     "If the observable universe were shrunk to a 100-metre football field, the Milky Way would be about a tenth of a millimetre across, smaller than a grain of sand, and Earth would be far smaller than an atom. Scale models break down because the real ratios defeat intuition, which is why astronomers climb in powers of ten instead of picturing it all at once.",
+     "Locality check: the observable universe is centred on the observer. An astronomer in a galaxy 10 billion light-years away would see a different observable sphere, overlapping ours but shifted. There is no universal edge and no centre, a direct consequence of expansion happening everywhere."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "How big is the observable universe?",
+    "a": "About 93 billion light-years across, with a radius of about 46 billion light-years from Earth. Published values range roughly 92 to 94 billion light-years depending on the exact horizon definition used."
+   },
+   {
+    "q": "Why is the universe bigger than 13.8 billion light-years?",
+    "a": "Because space expanded while light travelled. The oldest light set out 13.8 billion years ago from matter that expansion has since carried to about 46 billion light-years away."
+   },
+   {
+    "q": "Is the universe infinite?",
+    "a": "Nobody knows. Measurements show space is very close to flat, which allows an infinite universe, but a finite universe far larger than the observable part also fits the data."
+   },
+   {
+    "q": "What is beyond the observable universe?",
+    "a": "Almost certainly more universe: more galaxies like ours. We cannot see it because its light has not reached us, and accelerating expansion means some of it never will."
+   },
+   {
+    "q": "How many galaxies are there?",
+    "a": "Hundreds of billions are seen in deep fields, with model estimates up to about two trillion including faint dwarfs. Treat any single exact figure with suspicion."
+   }
+  ],
+  "sources": [
+   {
+    "label": "ESA: Planck results on the early universe (official)",
+    "url": "https://www.esa.int/articles/about-us/meet-us/sites-and-establishments/esa-esac/from-an-almost-perfect-universe-to-the-best-of-both-worlds"
+   },
+   {
+    "label": "NASA Science: Webb and Hubble affirm universe expansion rate (official)",
+    "url": "https://science.nasa.gov/svs/webb-hubble-telescopes-affirm-universes-expansion-rate/"
+   },
+   {
+    "label": "NASA Science: Dark Energy Expansion (official)",
+    "url": "https://science.nasa.gov/svs/dark-energy-expansion/"
+   }
+  ],
+  "related": [
+   {
+    "label": "How Old Is the Universe?",
+    "href": "/articles/how-old-is-the-universe/"
+   },
+   {
+    "label": "What Is Dark Matter?",
+    "href": "/articles/what-is-dark-matter/"
+   },
+   {
+    "label": "Universe hub",
+    "href": "/universe/"
+   },
+   {
+    "label": "Cosmology hub",
+    "href": "/cosmology/"
+   },
+   {
+    "label": "Glossary",
+    "href": "/glossary/"
+   }
+  ]
+ },
+ {
+  "slug": "what-is-a-black-hole",
+  "title": "What Is a Black Hole?",
+  "cat": "Black Holes",
+  "date": "2026-12-31",
+  "summary": "A black hole is a region where so much mass is packed into so small a space that gravity prevents anything, including light, from escaping once it crosses the boundary called the event horizon. Black holes are not cosmic vacuum cleaners. From a safe distance, a black hole pulls o",
+  "primaryKeyword": "what is a black hole",
+  "image": {
+   "src": "https://images-assets.nasa.gov/image/behemoth-black-hole-found-in-an-unlikely-place_26209716511_o/behemoth-black-hole-found-in-an-unlikely-place_26209716511_o~medium.jpg",
+   "title": "Behemoth Black Hole Found in an Unlikely Place",
+   "credit": "GSFC",
+   "date": "2016-04-06",
+   "alt": "Artist concept of a black hole with a glowing accretion disk",
+   "caption": "A black hole feeds from a disk of hot gas. The black circle is the shadow of the event horizon. Credit: GSFC."
+  },
+  "keyFacts": [
+   [
+    "Definition",
+    "Gravity so strong light cannot escape"
+   ],
+   [
+    "Boundary",
+    "Event horizon"
+   ],
+   [
+    "Centre",
+    "Singularity, physics incomplete"
+   ],
+   [
+    "Milky Way centre",
+    "Sagittarius A*, about 4 million Suns"
+   ],
+   [
+    "First image",
+    "M87*, released 2019"
+   ],
+   [
+    "Danger at distance",
+    "None beyond its gravity"
+   ]
+  ],
+  "sections": [
+   {
+    "heading": "The short answer: a place where gravity wins completely",
+    "body": [
+     "A black hole is a region where so much mass is packed into so small a space that gravity prevents anything, including light, from escaping once it crosses the boundary called the event horizon. Black holes are not cosmic vacuum cleaners. From a safe distance, a black hole pulls on you exactly like any object of the same mass.",
+     "If the Sun were replaced by a black hole of the same mass, Earth would keep the same orbit. We would freeze in the dark, but we would not be sucked in."
+    ]
+   },
+   {
+    "heading": "How black holes form",
+    "body": [
+     "Most known black holes form when a massive star dies. When fusion can no longer hold the core up against gravity, the core collapses. If the remaining core is heavy enough, roughly above two to three times the mass of the Sun, nothing known can stop the collapse and a black hole forms, often with a supernova explosion around it.",
+     "Supermassive black holes, millions to billions of times the Sun's mass, sit at the centres of most large galaxies, including ours. How the first ones grew so large so early is an open research question."
+    ]
+   },
+   {
+    "heading": "Black hole types compared",
+    "body": [
+     "Astronomers group black holes by mass. The gaps between groups are real puzzles, not filing errors."
+    ],
+    "table": {
+     "head": [
+      "Type",
+      "Typical mass",
+      "Where found",
+      "Status"
+     ],
+     "rows": [
+      [
+       "Stellar",
+       "About 5 to 100 Suns",
+       "Where massive stars died",
+       "Many confirmed"
+      ],
+      [
+       "Intermediate",
+       "Hundreds to thousands of Suns",
+       "Star clusters, dwarf galaxies",
+       "Few strong candidates"
+      ],
+      [
+       "Supermassive",
+       "Millions to billions of Suns",
+       "Galaxy centres",
+       "Confirmed in many galaxies"
+      ],
+      [
+       "Primordial",
+       "Unknown, possibly tiny",
+       "Everywhere, if they exist",
+       "Hypothetical, none confirmed"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "What happens if you fall in?",
+    "body": [
+     "Crossing the event horizon of a supermassive black hole would feel like nothing special at first, because tides there are gentle. For a small stellar black hole, tides would stretch you apart before you reached the horizon, a process physicists call spaghettification. Inside, all paths lead to the centre, and current physics cannot describe the singularity where density and curvature run to extremes. That limit is stated honestly: general relativity and quantum theory do not yet agree there."
+    ]
+   },
+   {
+    "heading": "How we know they are real",
+    "body": [
+     "Stars orbit an invisible mass of about four million Suns at the centre of the Milky Way. Gravitational wave detectors have recorded black holes merging. In 2019 the Event Horizon Telescope released the first image of a black hole shadow, in galaxy M87, and later imaged Sagittarius A* in our own galaxy. Independent methods agreeing is what makes the case strong."
+    ]
+   },
+   {
+    "heading": "Decision guide: which black hole claims to trust",
+    "body": [
+     "Trust claims backed by orbits, gravitational waves or horizon images, the three independent methods that now agree. Treat claims about what happens inside the horizon as theory, however confident the headline sounds, because no signal from inside can reach us. That boundary between measured and modelled is the most important line in black hole reporting.",
+     "Units note: black hole masses are quoted in solar masses everywhere, in the USA, UK, Canada and Australia alike, because kilograms would need 30 zeros. Sizes follow from mass alone: double the mass, double the horizon diameter."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Can anything escape a black hole?",
+    "a": "Nothing that crosses the event horizon can escape, including light. Matter and radiation outside the horizon can still orbit, heat up and shine brightly before falling in."
+   },
+   {
+    "q": "What is inside a black hole?",
+    "a": "Current theory points to a singularity, a point of extreme density where known physics breaks down. Nobody can observe inside, so honest answers separate the mathematics from speculation."
+   },
+   {
+    "q": "Will a black hole swallow Earth?",
+    "a": "No. The nearest known black holes are over a thousand light-years away, and gravity at that distance is negligible. Black holes do not reach out and pull distant objects in."
+   },
+   {
+    "q": "How big is the black hole in the Milky Way?",
+    "a": "Sagittarius A* holds about four million times the mass of the Sun, packed into a region smaller than our solar system. It is quiet compared with active galactic centres."
+   },
+   {
+    "q": "Do black holes evaporate?",
+    "a": "Theory predicts Hawking radiation makes black holes lose mass extremely slowly. For stellar black holes the timescale dwarfs the current age of the universe, so none has been observed evaporating."
+   }
+  ],
+  "sources": [
+   {
+    "label": "ESA: Gaia discovers a new family of black holes (official)",
+    "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-discovers-a-new-family-of-black-holes"
+   },
+   {
+    "label": "ESA Gaia Cosmos: Gaia DR4 black holes (official)",
+    "url": "https://www.cosmos.esa.int/web/gaia/dr4-black-holes"
+   }
+  ],
+  "related": [
+   {
+    "label": "What Is a Dormant Black Hole?",
+    "href": "/articles/what-is-a-dormant-black-hole/"
+   },
+   {
+    "label": "Black Holes hub",
+    "href": "/black-holes/"
+   },
+   {
+    "label": "How Telescopes Image Black Holes",
+    "href": "/articles/how-telescopes-image-black-holes/"
+   },
+   {
+    "label": "Glossary",
+    "href": "/glossary/"
+   }
+  ]
+ },
+ {
+  "slug": "why-is-mars-red",
+  "title": "Why Is Mars Red?",
+  "cat": "Planets",
+  "date": "2026-12-31",
+  "summary": "Mars is red because its surface dust is rich in iron oxide, the same compound that makes rust red on Earth. Billions of years ago, iron in Martian volcanic rock reacted with oxygen and water, rusting the surface. Wind then spread the fine red dust across the whole planet, paintin",
+  "primaryKeyword": "why is mars red",
+  "image": {
+   "src": "https://images-assets.nasa.gov/image/PIA24346/PIA24346~medium.jpg",
+   "title": "Perseverance Rover on Mars (Gradient Illustration)",
+   "credit": "NASA/JPL-Caltech",
+   "date": "2020-12-21",
+   "alt": "Mars showing its rusty red surface and polar cap",
+   "caption": "Mars owes its colour to iron oxide dust, the same chemistry as rust on Earth. Credit: NASA/JPL-Caltech."
+  },
+  "keyFacts": [
+   [
+    "Cause",
+    "Iron oxide, rust, in surface dust"
+   ],
+   [
+    "Iron source",
+    "Volcanic rock rich in iron"
+   ],
+   [
+    "Dust spread",
+    "Global dust storms"
+   ],
+   [
+    "Sky colour",
+    "Butterscotch, pinkish tan"
+   ],
+   [
+    "Sunsets",
+    "Blue glow around the Sun"
+   ],
+   [
+    "Rock colour",
+    "Grey and brown under the dust"
+   ]
+  ],
+  "sections": [
+   {
+    "heading": "The short answer: Mars is covered in rust",
+    "body": [
+     "Mars is red because its surface dust is rich in iron oxide, the same compound that makes rust red on Earth. Billions of years ago, iron in Martian volcanic rock reacted with oxygen and water, rusting the surface. Wind then spread the fine red dust across the whole planet, painting rocks, soil and even the sky.",
+     "Scratch through the dust and many Martian rocks are grey or brown, much like volcanic rock on Earth. The red is a coating, not the planet's true rock colour."
+    ]
+   },
+   {
+    "heading": "Where the oxygen came from",
+    "body": [
+     "Early Mars was warmer and wetter, with rivers, lakes and possibly a northern ocean. Water and sunlight-driven chemistry oxidised iron at the surface. As Mars lost its magnetic field and much of its atmosphere, the surface dried out, but the rust stayed. Rovers have confirmed iron oxide minerals in soil and rock at every landing site, which is why the explanation is settled science rather than a guess."
+    ]
+   },
+   {
+    "heading": "Red planet, blue sunsets: colour table",
+    "body": [
+     "Mars does not look red in every direction. Fine dust scatters light differently from Earth's air, so colours flip in surprising ways."
+    ],
+    "table": {
+     "head": [
+      "What you look at",
+      "Colour on Mars",
+      "Why"
+     ],
+     "rows": [
+      [
+       "Ground and dust",
+       "Rusty red to orange",
+       "Iron oxide coating"
+      ],
+      [
+       "Daytime sky",
+       "Butterscotch or pinkish tan",
+       "Dust scattering sunlight"
+      ],
+      [
+       "Sunset around the Sun",
+       "Blue glow",
+       "Fine dust scatters blue light forward"
+      ],
+      [
+       "Fresh rock interiors",
+       "Grey, brown, olive",
+       "Unrusted volcanic minerals"
+      ],
+      [
+       "Polar caps",
+       "White",
+       "Water ice and frozen carbon dioxide"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "Dust storms keep repainting the planet",
+    "body": [
+     "Mars has the largest dust storms in the solar system. Regional storms can grow until they cover the planet for weeks, as happened in 2018 when a global storm ended the Opportunity rover mission by blocking sunlight from its solar panels. These storms lift red dust high into the thin atmosphere and settle it everywhere, renewing the red coating and burying rover tracks and landing hardware over time."
+    ]
+   },
+   {
+    "heading": "What the red colour tells us about habitability",
+    "body": [
+     "Rust is evidence that water and oxygen chemistry once acted on the surface. That is one reason Mars is a prime target in the search for past life: the same wet era that rusted the rocks could have hosted microbes in lakes and groundwater. NASA's Perseverance rover is caching rock samples from an ancient lakebed for possible return to Earth, where laboratories can test them far beyond rover instruments."
+    ]
+   },
+   {
+    "heading": "What rovers actually measured",
+    "body": [
+     "Curiosity drilled into Martian rock and found iron oxide minerals including hematite and magnetite, while Perseverance has imaged red dust coating every surface in Jezero Crater. Orbiters map the dust globally. The rust explanation is therefore measured at ground level, in orbit and from Earth, three independent checks.",
+     "Seasonal note: Martian dust storms peak near southern summer, when Mars is closest to the Sun and solar heating is strongest. Seasons on Mars last roughly twice as long as Earth's because its year is 687 Earth days."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Why is Mars called the Red Planet?",
+    "a": "Iron oxide dust, chemically the same as rust, coats the surface and fills the thin atmosphere, giving Mars its red-orange colour seen from Earth."
+   },
+   {
+    "q": "Is Mars red all the way through?",
+    "a": "No. The red layer is dust and weathered surface material. Fresh rock interiors drilled by rovers are grey, brown or olive coloured volcanic rock."
+   },
+   {
+    "q": "What colour is the sky on Mars?",
+    "a": "Butterscotch or pinkish tan in daytime, because suspended red dust scatters sunlight. Around the setting Sun the sky glows blue, the reverse of Earth."
+   },
+   {
+    "q": "Did Mars rust because of water?",
+    "a": "Yes, water and oxygen chemistry in its early wet era oxidised surface iron. The rust is one line of evidence that Mars was once warmer and wetter."
+   },
+   {
+    "q": "Can dust storms cover the whole planet?",
+    "a": "Yes. Global dust storms occur in some Martian years and can last weeks, dimming sunlight across the planet, as in 2018."
+   }
+  ],
+  "sources": [
+   {
+    "label": "NASA Science: Oort Cloud Facts (official)",
+    "url": "https://science.nasa.gov/solar-system/oort-cloud/facts/"
+   }
+  ],
+  "related": [
+   {
+    "label": "Planets hub",
+    "href": "/planets/"
+   },
+   {
+    "label": "How Long to Reach Mars?",
+    "href": "/articles/how-long-to-reach-mars/"
+   },
+   {
+    "label": "Solar System hub",
+    "href": "/solar-system/"
+   },
+   {
+    "label": "Glossary",
+    "href": "/glossary/"
+   }
+  ]
+ },
+ {
+  "slug": "how-do-stars-die",
+  "title": "How Do Stars Die?",
+  "cat": "Stars",
+  "date": "2026-12-31",
+  "summary": "Stars die the way their mass dictates. Small and medium stars like the Sun swell into red giants, shed their outer layers, and leave a dense white dwarf that cools for billions of years. Massive stars end in supernova explosions that leave a neutron star or a black hole. Every at",
+  "primaryKeyword": "how do stars die",
+  "image": {
+   "src": "https://images-assets.nasa.gov/image/PIA17563/PIA17563~medium.jpg",
+   "title": "Crab Nebula, as Seen by Herschel and Hubble",
+   "credit": "ESA/Herschel/PACS/MESS Key Programme Supernova Remnant Team; NASA, ESA and Allison Loll/Jeff Hester Arizona State University",
+   "date": "2013-12-12",
+   "alt": "Expanding remnant of an exploded star glowing in space",
+   "caption": "A supernova remnant: the expanding remains of a massive star that ended in explosion. Credit: ESA/Herschel/PACS/MESS Key Programme Supernova Remnant Team; NASA, ESA and Allison Loll/Jeff Hester Arizona State University."
+  },
+  "keyFacts": [
+   [
+    "Low mass stars",
+    "Become white dwarfs"
+   ],
+   [
+    "Sun's fate",
+    "Red giant, then white dwarf"
+   ],
+   [
+    "Massive stars",
+    "Supernova explosion"
+   ],
+   [
+    "Remnants",
+    "Neutron star or black hole"
+   ],
+   [
+    "Elements made",
+    "Carbon to iron in cores"
+   ],
+   [
+    "Heaviest elements",
+    "Forged in explosions and mergers"
+   ]
+  ],
+  "sections": [
+   {
+    "heading": "The short answer: mass decides the ending",
+    "body": [
+     "Stars die the way their mass dictates. Small and medium stars like the Sun swell into red giants, shed their outer layers, and leave a dense white dwarf that cools for billions of years. Massive stars end in supernova explosions that leave a neutron star or a black hole. Every atom of carbon, oxygen and iron in your body was made inside a star and scattered by one of these endings.",
+     "The Sun is about 4.6 billion years old and roughly halfway through its stable life. Its red giant phase lies about five billion years ahead, so this is deep future, not a near-term threat."
+    ]
+   },
+   {
+    "heading": "Death by mass: the comparison table",
+    "body": [
+     "Initial mass is the single best predictor of a star's fate. Boundaries are approximate and shift with composition."
+    ],
+    "table": {
+     "head": [
+      "Starting mass",
+      "Main sequence life",
+      "Death",
+      "Remnant"
+     ],
+     "rows": [
+      [
+       "Under 0.8 Suns",
+       "Tens of billions of years or more",
+       "Slow fade, no red giant drama",
+       "White dwarf, eventually black dwarf in theory"
+      ],
+      [
+       "About 1 Sun",
+       "About 10 billion years",
+       "Red giant, planetary nebula",
+       "White dwarf"
+      ],
+      [
+       "8 to 25 Suns",
+       "Millions of years",
+       "Core-collapse supernova",
+       "Neutron star"
+      ],
+      [
+       "Over about 25 Suns",
+       "A few million years",
+       "Supernova or direct collapse",
+       "Black hole"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "How the Sun will die",
+    "body": [
+     "When core hydrogen runs out, the Sun's core contracts and heats while its outer layers expand and cool, turning it into a red giant large enough to engulf Mercury and Venus, and possibly Earth. Later it will shed those layers as a glowing planetary nebula, a misleading name with nothing to do with planets, and leave a white dwarf about Earth's size holding roughly half the Sun's mass."
+    ]
+   },
+   {
+    "heading": "Supernovae: death that builds worlds",
+    "body": [
+     "A massive star fuses elements up to iron, then can go no further, because fusing iron absorbs energy instead of releasing it. The core collapses in under a second and rebounds in a supernova that can outshine a galaxy for weeks. The explosion and later neutron star mergers forge and scatter the heaviest elements, including gold and uranium. Without stellar death, rocky planets and life would have no raw materials."
+    ]
+   },
+   {
+    "heading": "What remains afterwards",
+    "body": [
+     "White dwarfs cool slowly and have not had time to become black dwarfs anywhere in the universe yet. Neutron stars pack more than the Sun's mass into a city-sized sphere and can spin hundreds of times per second as pulsars. Black holes mark the limit where collapse wins completely. Each remnant is a laboratory for physics at extremes no Earth experiment can reach."
+    ]
+   },
+   {
+    "heading": "Evidence: watching stars die in real time",
+    "body": [
+     "Astronomers catch supernovae within hours using sky surveys, then follow the fading light for years. The 1987 supernova in the Large Magellanic Cloud, the closest in centuries, sent a burst of neutrinos detected on Earth hours before the light arrived, confirming core-collapse theory in a single event.",
+     "The Sun's ending is not a supernova. It lacks the mass, so Earth faces a red giant in about five billion years, not an explosion. Popular claims that the Sun will explode are simply wrong."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "How will the Sun die?",
+    "a": "In about five billion years it becomes a red giant, sheds its outer layers as a planetary nebula, and leaves a white dwarf that cools over billions of years."
+   },
+   {
+    "q": "What is a supernova?",
+    "a": "The explosion of a massive star, or of a white dwarf pushed over its mass limit. It briefly outshines galaxies and scatters newly forged elements into space."
+   },
+   {
+    "q": "What is left after a star dies?",
+    "a": "A white dwarf for low and medium mass stars, a neutron star for heavier ones, and a black hole for the most massive cores."
+   },
+   {
+    "q": "Are we made of star material?",
+    "a": "Yes, in a literal sense. Carbon, oxygen, calcium and iron in our bodies were fused inside earlier stars and scattered when those stars died."
+   },
+   {
+    "q": "Can a dead star come back to life?",
+    "a": "A white dwarf stealing matter from a companion can ignite in a nova or explode entirely as a Type Ia supernova, so remnants can still produce dramatic events."
+   }
+  ],
+  "sources": [
+   {
+    "label": "ESA: Neutron stars, pulsars and magnetars (official)",
+    "url": "https://www.esa.int/articles/about-us/directorates/science/neutron-stars-pulsars-and-magnetars"
+   }
+  ],
+  "related": [
+   {
+    "label": "Stars hub",
+    "href": "/stars/"
+   },
+   {
+    "label": "What Is a Neutron Star?",
+    "href": "/articles/what-is-a-neutron-star/"
+   },
+   {
+    "label": "Supernovae hub",
+    "href": "/supernovae/"
+   },
+   {
+    "label": "Glossary",
+    "href": "/glossary/"
+   }
+  ]
+ },
+ {
+  "slug": "what-is-dark-matter",
+  "title": "What Is Dark Matter?",
+  "cat": "Cosmology",
+  "date": "2026-12-31",
+  "summary": "Dark matter is the name for mass that gravitates like ordinary matter but does not emit, absorb or reflect light, so telescopes cannot see it directly. It makes up about 27 percent of the universe, compared with about 5 percent for all ordinary matter, stars, gas, planets and peo",
+  "primaryKeyword": "what is dark matter",
+  "image": {
+   "src": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000158/GSFC_20171208_Archive_e000158~medium.jpg",
+   "title": "Hubble Spies Spiral Galaxy",
+   "credit": "GSFC",
+   "date": "2017-12-08",
+   "alt": "Spiral galaxy whose rotation reveals unseen mass",
+   "caption": "Galaxies rotate too fast for their visible matter. Dark matter is the leading explanation. Credit: GSFC."
+  },
+  "keyFacts": [
+   [
+    "Share of universe",
+    "About 27 percent"
+   ],
+   [
+    "Ordinary matter",
+    "About 5 percent"
+   ],
+   [
+    "Dark energy",
+    "About 68 percent"
+   ],
+   [
+    "Emits light",
+    "No, hence dark"
+   ],
+   [
+    "Evidence",
+    "Galaxy rotation, lensing, cosmic background"
+   ],
+   [
+    "Identity",
+    "Unknown particle, not yet detected"
+   ]
+  ],
+  "sections": [
+   {
+    "heading": "The short answer: matter we can weigh but cannot see",
+    "body": [
+     "Dark matter is the name for mass that gravitates like ordinary matter but does not emit, absorb or reflect light, so telescopes cannot see it directly. It makes up about 27 percent of the universe, compared with about 5 percent for all ordinary matter, stars, gas, planets and people included. We know it is there because galaxies and galaxy clusters move as if far more mass is present than we can see.",
+     "Dark does not mean black or shadowy. It means transparent to light and, so far, to every detector built to catch it."
+    ]
+   },
+   {
+    "heading": "The evidence, line by line",
+    "body": [
+     "One odd measurement could be an error. Dark matter rests on several independent lines that agree on roughly the same amount."
+    ],
+    "bullets": [
+     "Galaxy rotation: stars at galaxy edges orbit too fast for the visible mass, as if each galaxy sits in a huge unseen halo.",
+     "Gravitational lensing: galaxy clusters bend light more than their visible matter can explain, mapping the unseen mass directly.",
+     "Cosmic microwave background: the pattern of temperature ripples from the early universe matches a universe with about five times more dark matter than ordinary matter.",
+     "Structure growth: galaxies and clusters formed as fast as they did only if dark matter's gravity gathered matter early."
+    ]
+   },
+   {
+    "heading": "Cosmic budget table",
+    "body": [
+     "The standard cosmological model, built from Planck satellite and other measurements, divides the universe roughly as follows. Percentages are model estimates with small uncertainties, not exact constants."
+    ],
+    "table": {
+     "head": [
+      "Component",
+      "Share",
+      "What it does"
+     ],
+     "rows": [
+      [
+       "Dark energy",
+       "About 68 percent",
+       "Drives accelerating expansion"
+      ],
+      [
+       "Dark matter",
+       "About 27 percent",
+       "Provides gravity that builds structure"
+      ],
+      [
+       "Ordinary matter",
+       "About 5 percent",
+       "Stars, gas, planets, people"
+      ],
+      [
+       "Radiation",
+       "Far under 1 percent",
+       "Light and neutrinos today"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "What could it be?",
+    "body": [
+     "The leading candidates are undiscovered particles, often grouped under the name WIMPs, weakly interacting massive particles. Axions, far lighter particles proposed for other reasons, are another candidate. Underground detectors shielded from cosmic rays have searched for decades without a confirmed detection, which has ruled out the simplest versions and pushed searches to new designs. Primordial black holes have been constrained but not fully excluded for some masses."
+    ]
+   },
+   {
+    "heading": "Could gravity theory be wrong instead?",
+    "body": [
+     "Modified gravity ideas try to explain galaxy rotation without dark matter. They struggle to match lensing in colliding clusters and the cosmic microwave background pattern at the same time. That is why most cosmologists keep dark matter as the working explanation while treating its identity as an open problem. Honest status: the gravitational evidence is strong, the particle is unconfirmed."
+    ]
+   },
+   {
+    "heading": "How a detector search works",
+    "body": [
+     "Most direct searches sit deep underground, shielded by rock from cosmic rays, waiting for a dark matter particle to bump an atomic nucleus and deposit a tiny flash of heat or light. Years of silence have ruled out the easiest candidates, which is progress of a negative kind: the allowed space shrinks with every run.",
+     "If dark matter is never found as a particle, cosmology still keeps the gravitational evidence. The name would remain for whatever causes it, and modified gravity would need to match lensing and background data it currently cannot."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "What is dark matter made of?",
+    "a": "Nobody knows yet. The leading candidates are undiscovered particles such as WIMPs or axions. Detectors have ruled out many simple versions without a confirmed catch."
+   },
+   {
+    "q": "How do we know dark matter exists?",
+    "a": "Galaxy rotation, gravitational lensing, the cosmic microwave background and structure growth all require about five times more gravitating matter than we can see."
+   },
+   {
+    "q": "Is dark matter the same as dark energy?",
+    "a": "No. Dark matter pulls with gravity and builds structure. Dark energy drives the accelerating expansion of space. They are separate unknowns with similar names."
+   },
+   {
+    "q": "Does dark matter affect Earth?",
+    "a": "If it is particle dark matter, vast numbers of particles pass through Earth and through you constantly, interacting so weakly that detectors struggle to register even one."
+   },
+   {
+    "q": "Could dark matter be black holes?",
+    "a": "Primordial black holes are constrained by many observations across most masses, so they cannot easily account for all dark matter, though narrow mass windows remain debated."
+   }
+  ],
+  "sources": [
+   {
+    "label": "ESA: Planck results on the early universe (official)",
+    "url": "https://www.esa.int/articles/about-us/meet-us/sites-and-establishments/esa-esac/from-an-almost-perfect-universe-to-the-best-of-both-worlds"
+   },
+   {
+    "label": "NASA Science: Dark Energy Expansion (official)",
+    "url": "https://science.nasa.gov/svs/dark-energy-expansion/"
+   }
+  ],
+  "related": [
+   {
+    "label": "Cosmology hub",
+    "href": "/cosmology/"
+   },
+   {
+    "label": "How Big Is the Universe?",
+    "href": "/articles/how-big-is-the-universe/"
+   },
+   {
+    "label": "Why Is the Universe Expanding Faster Than Expected?",
+    "href": "/articles/why-is-the-universe-expanding-faster-than-expected/"
+   },
+   {
+    "label": "Glossary",
+    "href": "/glossary/"
+   }
+  ]
+ },
+ {
+  "slug": "how-long-to-reach-mars",
+  "title": "How Long to Reach Mars?",
+  "cat": "Planets",
+  "date": "2026-12-31",
+  "summary": "A spacecraft launched on an efficient trajectory takes about six to nine months to reach Mars. The distance varies enormously, from about 56 million kilometres (35 million miles) at closest approach to about 401 million kilometres (249 million miles) when the planets are on oppos",
+  "primaryKeyword": "how long to reach mars",
+  "image": {
+   "src": "https://images-assets.nasa.gov/image/PIA23239/PIA23239~medium.jpg",
+   "title": "Jezero Crater, Mars 2020's Landing Site",
+   "credit": "NASA/JPL-Caltech/MSSS/JHU-APL",
+   "date": "2019-05-15",
+   "alt": "Mars seen from orbit with surface features and thin atmosphere",
+   "caption": "Mars is close by cosmic standards and still a journey of many months. Credit: NASA/JPL-Caltech/MSSS/JHU-APL."
+  },
+  "keyFacts": [
+   [
+    "Typical cruise",
+    "About 6 to 9 months"
+   ],
+   [
+    "Distance range",
+    "56 to 401 million km"
+   ],
+   [
+    "Launch windows",
+    "About every 26 months"
+   ],
+   [
+    "Fastest flyby",
+    "About 5 to 6 months in favourable geometry"
+   ],
+   [
+    "Signal delay",
+    "3 to 22 minutes one way"
+   ],
+   [
+    "Crewed trip",
+    "Years round trip with surface stay"
+   ]
+  ],
+  "sections": [
+   {
+    "heading": "The short answer: six to nine months each way",
+    "body": [
+     "A spacecraft launched on an efficient trajectory takes about six to nine months to reach Mars. The distance varies enormously, from about 56 million kilometres (35 million miles) at closest approach to about 401 million kilometres (249 million miles) when the planets are on opposite sides of the Sun, so timing matters more than raw speed.",
+     "Missions launch in windows about every 26 months, when Earth and Mars line up for a fuel-efficient transfer. Miss the window and you wait over two years."
+    ]
+   },
+   {
+    "heading": "Why not just fly straight there?",
+    "body": [
+     "Spacecraft do not aim at where Mars is, but where it will be. The cheapest path is a long ellipse around the Sun that meets Mars months later, trading time for fuel. Flying faster costs dramatically more propellant, which is why cargo and robotic missions accept the slow road. Crewed missions face the same physics plus life support, radiation and the need to come home."
+    ]
+   },
+   {
+    "heading": "Journey times compared",
+    "body": [
+     "Real missions show the range. Cruise times depend on launch geometry, spacecraft mass and how much fuel the launcher can throw."
+    ],
+    "table": {
+     "head": [
+      "Mission type",
+      "Typical cruise",
+      "Note"
+     ],
+     "rows": [
+      [
+       "Robotic orbiter or lander",
+       "6 to 9 months",
+       "Standard transfer ellipse"
+      ],
+      [
+       "Fast flyby in a good window",
+       "About 5 to 6 months",
+       "Higher energy, no stopping"
+      ],
+      [
+       "Crewed mission, one way",
+       "About 6 to 9 months planned",
+       "Radiation and supplies drive design"
+      ],
+      [
+       "Crewed round trip",
+       "Roughly 2.5 to 3 years total",
+       "Includes long surface stay waiting for return window"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "The communication delay problem",
+    "body": [
+     "Radio signals travel at light speed, yet Mars is far enough that one-way delay ranges from about 3 minutes at closest approach to about 22 minutes at farthest. Rovers therefore drive semi-autonomously, and a crewed mission could never hold a live conversation with Earth. Mission control becomes email, not a phone call, which changes how emergencies must be handled."
+    ]
+   },
+   {
+    "heading": "Could we go faster?",
+    "body": [
+     "Nuclear thermal and nuclear electric propulsion, studied by NASA and others, could cut cruise times and widen launch windows, but no crewed system has flown. Chemical rockets remain the only proven option today. Any claim of a few weeks to Mars with current hardware should be treated as fiction until a vehicle demonstrates it."
+    ]
+   },
+   {
+    "heading": "Worked example: why the window matters",
+    "body": [
+     "Launch at the right moment and Earth and Mars geometry does most of the work: the spacecraft coasts outward on an ellipse and Mars arrives at the meeting point. Launch a few months late and the same spacecraft must chase a receding target, burning far more fuel for a longer trip. That is why agencies accept two-year waits rather than forcing a launch.",
+     "Units note: distances here are given in kilometres with miles in brackets, matching agency practice in Canada, the UK and Australia, and convertible for US readers. Signal delay, not distance, is what mission teams feel day to day."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "How long does it take to get to Mars?",
+    "a": "About six to nine months on an efficient trajectory. Faster transfers are possible at high fuel cost, and launch windows open roughly every 26 months."
+   },
+   {
+    "q": "How far is Mars from Earth?",
+    "a": "Between about 56 million and 401 million kilometres depending on orbital positions. The average separation is roughly 225 million kilometres."
+   },
+   {
+    "q": "Why do Mars missions launch every 26 months?",
+    "a": "Earth laps Mars on that cycle, creating windows where a fuel-efficient transfer ellipse meets Mars. Outside the window the fuel cost rises sharply."
+   },
+   {
+    "q": "How long would a crewed Mars trip take?",
+    "a": "Roughly six to nine months each way plus a long surface stay waiting for the return window, totalling about two and a half to three years."
+   },
+   {
+    "q": "Can we talk to astronauts on Mars in real time?",
+    "a": "No. One-way signal delay runs from about 3 to 22 minutes, so communication is recorded messages, never live conversation."
+   }
+  ],
+  "sources": [
+   {
+    "label": "NASA Science: Oort Cloud Facts (official)",
+    "url": "https://science.nasa.gov/solar-system/oort-cloud/facts/"
+   }
+  ],
+  "related": [
+   {
+    "label": "Why Is Mars Red?",
+    "href": "/articles/why-is-mars-red/"
+   },
+   {
+    "label": "Planets hub",
+    "href": "/planets/"
+   },
+   {
+    "label": "Space Missions hub",
+    "href": "/space-missions/"
+   },
+   {
+    "label": "Glossary",
+    "href": "/glossary/"
+   }
+  ]
+ },
+ {
+  "slug": "why-pluto-is-not-a-planet",
+  "title": "Why Pluto Is Not a Planet",
+  "cat": "Solar System",
+  "date": "2026-12-31",
+  "summary": "Pluto was reclassified in 2006 because astronomers kept finding other worlds like it. The International Astronomical Union set three tests for a planet: orbit the Sun, be round from its own gravity, and have cleared the neighbourhood around its orbit. Pluto passes the first two a",
+  "primaryKeyword": "why is pluto not a planet",
+  "image": {
+   "src": "https://images-assets.nasa.gov/image/PIA09234/PIA09234~small.jpg",
+   "title": "New Horizons Sees Pluto",
+   "credit": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest   Research Institute",
+   "date": "2007-04-02",
+   "alt": "Pluto with its heart-shaped glacier plain",
+   "caption": "Pluto, imaged by New Horizons in 2015, is a dwarf planet in the Kuiper Belt. Credit: NASA/Johns Hopkins University Applied Physics Laboratory/Southwest   Research Institute."
+  },
+  "keyFacts": [
+   [
+    "Reclassified",
+    "2006, International Astronomical Union"
+   ],
+   [
+    "New class",
+    "Dwarf planet"
+   ],
+   [
+    "Main reason",
+    "Has not cleared its orbit"
+   ],
+   [
+    "Size",
+    "Smaller than Earth's Moon"
+   ],
+   [
+    "Neighbours",
+    "Kuiper Belt objects, Eris similar"
+   ],
+   [
+    "Mission",
+    "New Horizons flyby, 2015"
+   ]
+  ],
+  "sections": [
+   {
+    "heading": "The short answer: Pluto did not change, our map did",
+    "body": [
+     "Pluto was reclassified in 2006 because astronomers kept finding other worlds like it. The International Astronomical Union set three tests for a planet: orbit the Sun, be round from its own gravity, and have cleared the neighbourhood around its orbit. Pluto passes the first two and fails the third, sharing its region with many Kuiper Belt objects. It became a dwarf planet, the largest known member of a whole population.",
+     "Nothing about Pluto itself changed. What changed was the discovery of Eris and other similar bodies, which forced a choice: dozens of planets, or a definition with a clearing test."
+    ]
+   },
+   {
+    "heading": "The three tests applied",
+    "body": [
+     "The table applies the 2006 definition to familiar bodies. The clearing test is about gravitational dominance, not tidiness."
+    ],
+    "table": {
+     "head": [
+      "Body",
+      "Orbits Sun",
+      "Round",
+      "Cleared neighbourhood",
+      "Class"
+     ],
+     "rows": [
+      [
+       "Earth",
+       "Yes",
+       "Yes",
+       "Yes",
+       "Planet"
+      ],
+      [
+       "Pluto",
+       "Yes",
+       "Yes",
+       "No, shares Kuiper Belt",
+       "Dwarf planet"
+      ],
+      [
+       "Eris",
+       "Yes",
+       "Yes",
+       "No",
+       "Dwarf planet"
+      ],
+      [
+       "Ceres",
+       "Yes",
+       "Yes",
+       "No, shares asteroid belt",
+       "Dwarf planet"
+      ],
+      [
+       "Earth's Moon",
+       "No, orbits Earth",
+       "Yes",
+       "Not applicable",
+       "Moon"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "Pluto is still a fascinating world",
+    "body": [
+     "New Horizons flew past Pluto in July 2015 and found nitrogen glaciers, water-ice mountains, a thin atmosphere and possible cryovolcanoes. Pluto is smaller than Earth's Moon, about 2,377 kilometres across (1,477 miles), yet geologically active. Dwarf planet is a description of its orbital situation, not a judgement on its interest, and planetary scientists study it as a world in its own right."
+    ]
+   },
+   {
+    "heading": "Why the debate continues",
+    "body": [
+     "Some planetary scientists prefer a geophysical definition, round and never a star, which would make Pluto and even Earth's Moon planets and count well over a hundred in the solar system. Others defend the dynamical definition because clearing an orbit marks a real physical difference. The 2006 vote is the current standard in textbooks and agencies, and this site follows it while noting the debate honestly."
+    ]
+   },
+   {
+    "heading": "The Kuiper Belt Pluto belongs to",
+    "body": [
+     "Pluto orbits in the Kuiper Belt, a ring of icy bodies beyond Neptune left over from planet formation. Thousands are catalogued and estimates run to hundreds of thousands large enough to matter. Pluto is among the largest and best studied, which makes it the flagship of its class rather than a failed planet.",
+     "New Horizons showed Pluto has glaciers of nitrogen ice flowing like slow rivers, a feature no other dwarf planet has yet shown in such detail. Classification debates should never bury that discovery."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Why was Pluto demoted in 2006?",
+    "a": "Discoveries of Eris and similar Kuiper Belt worlds forced a formal definition. Pluto fails the cleared-neighbourhood test, so it was classed as a dwarf planet."
+   },
+   {
+    "q": "Is Pluto bigger than Earth's Moon?",
+    "a": "No. Pluto is about 2,377 kilometres across, smaller than the Moon at about 3,474 kilometres, though Pluto is less dense and icier."
+   },
+   {
+    "q": "How many dwarf planets are there?",
+    "a": "Five are officially recognised, Pluto, Eris, Ceres, Makemake and Haumea, with many more candidates awaiting confirmation in the Kuiper Belt."
+   },
+   {
+    "q": "Did New Horizons change Pluto's status?",
+    "a": "No. The 2015 flyby revealed a complex active world, but classification depends on orbit, and Pluto still shares its region with many similar bodies."
+   },
+   {
+    "q": "Could Pluto become a planet again?",
+    "a": "Only if the definition changes. A geophysical definition proposed by some scientists would restore it, along with many other bodies. The 2006 definition remains the standard."
+   }
+  ],
+  "sources": [
+   {
+    "label": "NASA Science: Oort Cloud Facts (official)",
+    "url": "https://science.nasa.gov/solar-system/oort-cloud/facts/"
+   },
+   {
+    "label": "NASA Science: Voyager Interstellar Mission (official)",
+    "url": "https://science.nasa.gov/mission/voyager/interstellar-mission/"
+   }
+  ],
+  "related": [
+   {
+    "label": "Solar System hub",
+    "href": "/solar-system/"
+   },
+   {
+    "label": "Planets hub",
+    "href": "/planets/"
+   },
+   {
+    "label": "Glossary",
+    "href": "/glossary/"
+   }
+  ]
+ },
+ {
+  "slug": "is-there-water-on-the-moon",
+  "title": "Is There Water on the Moon?",
+  "cat": "Moons",
+  "date": "2026-12-31",
+  "summary": "Yes. Water ice exists on the Moon, concentrated in permanently shadowed craters near the poles where sunlight never reaches and temperatures stay cold enough to trap ice for billions of years. Missions including India's Chandrayaan-1 and NASA's LCROSS impactor confirmed it in 200",
+  "primaryKeyword": "is there water on the moon",
+  "image": {
+   "src": "https://images-assets.nasa.gov/image/as11-37-5545/as11-37-5545~medium.jpg",
+   "title": "Flag of the U.S. deployed on surface of the Moon",
+   "credit": "JSC",
+   "date": "1969-07-20",
+   "alt": "The Moon showing dark plains and bright highlands",
+   "caption": "Water ice hides in permanently shadowed craters near the lunar poles. Credit: JSC."
+  },
+  "keyFacts": [
+   [
+    "Surface water",
+    "Ice in shadowed polar craters"
+   ],
+   [
+    "Confirmed",
+    "Multiple missions since 2009"
+   ],
+   [
+    "Sunlit surface",
+    "Trace water in soil, very sparse"
+   ],
+   [
+    "Source ideas",
+    "Comets, asteroids, solar wind chemistry"
+   ],
+   [
+    "Use",
+    "Potential drinking water and propellant"
+   ],
+   [
+    "Access",
+    "Hard, extreme cold and darkness"
+   ]
+  ],
+  "sections": [
+   {
+    "heading": "The short answer: yes, mostly as polar ice",
+    "body": [
+     "Yes. Water ice exists on the Moon, concentrated in permanently shadowed craters near the poles where sunlight never reaches and temperatures stay cold enough to trap ice for billions of years. Missions including India's Chandrayaan-1 and NASA's LCROSS impactor confirmed it in 2009, and later orbiters mapped the deposits. The sunlit surface also holds trace water locked in soil and glass beads, but far too sparse to scoop up easily.",
+     "A glass of lunar water would take processing a lot of soil. Polar ice is the practical target, and it sits in some of the coldest, darkest places in the solar system."
+    ]
+   },
+   {
+    "heading": "Where the water is",
+    "body": [
+     "Location decides everything: abundance, access and usefulness differ completely between deposits."
+    ],
+    "table": {
+     "head": [
+      "Deposit",
+      "Form",
+      "Access",
+      "Usefulness"
+     ],
+     "rows": [
+      [
+       "Polar shadowed craters",
+       "Ice mixed with soil, possibly thick slabs",
+       "Very hard, darkness and extreme cold",
+       "Highest, if mining works"
+      ],
+      [
+       "Sunlit soil",
+       "Trace molecules bound in grains",
+       "Easy to reach",
+       "Very low yield per tonne"
+      ],
+      [
+       "Volcanic glass beads",
+       "Water trapped inside beads",
+       "Needs processing",
+       "Research interest, low yield"
+      ],
+      [
+       "Subsurface layers",
+       "Possible buried ice",
+       "Drilling required",
+       "Uncertain until sampled"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "Where did lunar water come from?",
+    "body": [
+     "Comets and water-rich asteroids delivered some over billions of years. Solar wind hydrogen striking oxygen in lunar soil can also make water molecule by molecule, a process still running today. Ancient lunar volcanism may have released water from the interior. The mix is debated, and isotope measurements from returned samples help separate the sources."
+    ]
+   },
+   {
+    "heading": "Why it matters for exploration",
+    "body": [
+     "Water is heavy to launch from Earth. Lunar ice could supply drinking water, oxygen and hydrogen-oxygen rocket propellant made on site, which is why NASA's Artemis programme targets the lunar south pole. Locality matters here in the truest sense: the useful water is at the poles, in permanent shadow, while the famous landing sites of Apollo sit in dry equatorial plains. Extracting it means mining in darkness at temperatures below minus 200 degrees Celsius, an engineering challenge no mission has yet demonstrated at scale."
+    ]
+   },
+   {
+    "heading": "How the ice was confirmed",
+    "body": [
+     "In 2009 NASA crashed the LCROSS upper stage into shadowed Cabeus crater and analysed the plume, finding water. Chandrayaan-1's instrument had already detected water signatures, and later orbiters mapped hydrogen at both poles. Impact, spectroscopy and neutron mapping agreeing is why the claim is settled.",
+     "Locality in the lunar sense: polar crater floors are colder than Pluto's surface in places, among the coldest measured spots in the solar system. That cold is the storage mechanism, and also the engineering obstacle."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Is there really water on the Moon?",
+    "a": "Yes. Ice in permanently shadowed polar craters was confirmed by multiple missions from 2009 onward, with trace water also present in sunlit soil."
+   },
+   {
+    "q": "Can astronauts drink lunar water?",
+    "a": "In principle after mining and purification, but no system has yet extracted lunar ice at scale. Artemis-era missions aim to prospect and test the process."
+   },
+   {
+    "q": "Where is most lunar water?",
+    "a": "Near the poles, in craters whose floors never see sunlight, where ice can survive for billions of years."
+   },
+   {
+    "q": "How did water get to the Moon?",
+    "a": "Comets and asteroids delivered some, solar wind chemistry makes some today, and ancient volcanism may have added more. The proportions are still researched."
+   },
+   {
+    "q": "Is there liquid water on the Moon's surface?",
+    "a": "No stable liquid water exists on the surface today. With almost no atmosphere, exposed water ice sublimates or freezes rather than pooling."
+   }
+  ],
+  "sources": [
+   {
+    "label": "NASA Science: Oort Cloud Facts (official)",
+    "url": "https://science.nasa.gov/solar-system/oort-cloud/facts/"
+   }
+  ],
+  "related": [
+   {
+    "label": "Moons hub",
+    "href": "/moons/"
+   },
+   {
+    "label": "How the Moon Formed",
+    "href": "/articles/how-the-moon-formed/"
+   },
+   {
+    "label": "Space Missions hub",
+    "href": "/space-missions/"
+   },
+   {
+    "label": "Glossary",
+    "href": "/glossary/"
+   }
+  ]
+ },
+ {
+  "slug": "how-old-is-the-universe",
+  "title": "How Old Is the Universe?",
+  "cat": "Cosmology",
+  "date": "2026-12-31",
+  "summary": "The universe is about 13.8 billion years old. The figure comes chiefly from the Planck satellite's map of the cosmic microwave background, the cooled afterglow of the early universe, combined with the measured expansion rate. Two very different methods, background radiation and t",
+  "primaryKeyword": "how old is the universe",
+  "image": {
+   "src": "https://images-assets.nasa.gov/image/PIA14039/PIA14039~medium.jpg",
+   "title": "Mapping the Infrared Universe: Part 1",
+   "credit": "NASA/JPL-Caltech/UCLA",
+   "date": "2011-04-14",
+   "alt": "Distant galaxies and stars across deep space",
+   "caption": "The age of the universe is measured from expansion and the cosmic microwave background. Credit: NASA/JPL-Caltech/UCLA."
+  },
+  "keyFacts": [
+   [
+    "Age",
+    "About 13.8 billion years"
+   ],
+   [
+    "Best measurement",
+    "Planck satellite, cosmic background"
+   ],
+   [
+    "Earth age",
+    "About 4.54 billion years"
+   ],
+   [
+    "Sun age",
+    "About 4.6 billion years"
+   ],
+   [
+    "Oldest stars",
+    "About 13 billion years, estimates vary"
+   ],
+   [
+    "Method",
+    "Expansion rate plus background radiation"
+   ]
+  ],
+  "sections": [
+   {
+    "heading": "The short answer: about 13.8 billion years",
+    "body": [
+     "The universe is about 13.8 billion years old. The figure comes chiefly from the Planck satellite's map of the cosmic microwave background, the cooled afterglow of the early universe, combined with the measured expansion rate. Two very different methods, background radiation and the ages of the oldest stars, land in the same neighbourhood, which is why the number is trusted.",
+     "Earth, by comparison, is about 4.54 billion years old. The universe was already about nine billion years old when our solar system formed."
+    ]
+   },
+   {
+    "heading": "How the age is measured",
+    "body": [
+     "Astronomers measure how fast space expands today and how the expansion rate changed over time, then run the film backwards to the hot dense beginning. The cosmic microwave background pins down the ingredients, ordinary matter, dark matter and dark energy, which set how expansion evolved. Change the ingredients and the calculated age shifts, so precise ingredient measurements give a precise age, currently 13.8 billion years with uncertainty of only a few tens of millions of years in the standard model."
+    ]
+   },
+   {
+    "heading": "Cosmic timeline table",
+    "body": [
+     "Key dates put the age in perspective. Early entries are model-based; later ones are dated from rocks and starlight."
+    ],
+    "table": {
+     "head": [
+      "Event",
+      "Time after Big Bang",
+      "Evidence"
+     ],
+     "rows": [
+      [
+       "Big Bang, hot dense start",
+       "0",
+       "Background radiation and expansion"
+      ],
+      [
+       "First atoms, background released",
+       "About 380,000 years",
+       "Cosmic microwave background"
+      ],
+      [
+       "First stars and galaxies",
+       "Hundreds of millions of years",
+       "Webb and Hubble deep fields"
+      ],
+      [
+       "Milky Way disk forms",
+       "About 4 billion years",
+       "Oldest disk stars"
+      ],
+      [
+       "Solar system and Earth",
+       "About 9.2 billion years",
+       "Radiometric dating of meteorites"
+      ],
+      [
+       "Today",
+       "13.8 billion years",
+       "Planck and expansion measurements"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "The tension worth knowing",
+    "body": [
+     "Local measurements of the expansion rate run slightly faster than the background-based value, the Hubble tension covered in our expansion article. If the local rate is right, the universe would be a little younger than 13.8 billion years. The difference is small, unresolved, and exactly the kind of open question honest reporting flags instead of hiding."
+    ]
+   },
+   {
+    "heading": "Cross-check: the oldest stars",
+    "body": [
+     "Globular clusters hold some of the oldest stars known, dated at roughly 13 billion years from how their stars evolve. If the universe were much younger than that, the clusters could not exist. Their ages agree with 13.8 billion years within uncertainties, an independent check using stellar physics instead of cosmology.",
+     "White dwarf cooling gives another clock: the faintest white dwarfs in old clusters have been cooling for most of cosmic history. Three clocks, background radiation, cluster stars and white dwarfs, tell the same story."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "How old is the universe exactly?",
+    "a": "About 13.8 billion years in the standard model, with uncertainty of a few tens of millions of years. The Hubble tension could shift it slightly."
+   },
+   {
+    "q": "How do scientists know the age of the universe?",
+    "a": "From the cosmic microwave background measured by Planck plus the expansion rate, checked against the ages of the oldest stars and star clusters."
+   },
+   {
+    "q": "Is the universe older than Earth?",
+    "a": "Yes, by about nine billion years. Earth formed about 4.54 billion years ago, long after the first stars and galaxies."
+   },
+   {
+    "q": "What happened before the Big Bang?",
+    "a": "Nobody knows. Current physics describes the universe from a fraction of a second after the hot dense beginning; before that is speculation, labelled as such."
+   },
+   {
+    "q": "Could the age estimate be wrong?",
+    "a": "Small revisions are possible, especially if the Hubble tension resolves against the standard model. A radically different age would contradict many independent measurements."
+   }
+  ],
+  "sources": [
+   {
+    "label": "ESA: Planck results on the early universe (official)",
+    "url": "https://www.esa.int/articles/about-us/meet-us/sites-and-establishments/esa-esac/from-an-almost-perfect-universe-to-the-best-of-both-worlds"
+   },
+   {
+    "label": "NASA Science: Webb and Hubble affirm universe expansion rate (official)",
+    "url": "https://science.nasa.gov/svs/webb-hubble-telescopes-affirm-universes-expansion-rate/"
+   }
+  ],
+  "related": [
+   {
+    "label": "How Big Is the Universe?",
+    "href": "/articles/how-big-is-the-universe/"
+   },
+   {
+    "label": "Cosmology hub",
+    "href": "/cosmology/"
+   },
+   {
+    "label": "Why Is the Universe Expanding Faster Than Expected?",
+    "href": "/articles/why-is-the-universe-expanding-faster-than-expected/"
+   },
+   {
+    "label": "Glossary",
+    "href": "/glossary/"
+   }
+  ]
+ },
+ {
+  "slug": "what-is-a-light-year",
+  "title": "What Is a Light-Year?",
+  "cat": "Astronomy",
+  "date": "2026-12-31",
+  "summary": "A light-year is the distance light travels in one year: about 9.46 trillion kilometres, or 5.88 trillion miles. Light moves at about 300,000 kilometres per second (186,000 miles per second), the fastest speed anything can travel, so even light needs years to cross between stars. ",
+  "primaryKeyword": "what is a light year",
+  "image": {
+   "src": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000191/GSFC_20171208_Archive_e000191~medium.jpg",
+   "title": "Hubble Admires a Youthful Globular Star Cluster",
+   "credit": "GSFC",
+   "date": "2017-12-08",
+   "alt": "Dense star field with stars at many distances",
+   "caption": "A light-year measures distance, the distance light travels in one year. Credit: GSFC."
+  },
+  "keyFacts": [
+   [
+    "Type",
+    "Unit of distance, not time"
+   ],
+   [
+    "Length",
+    "About 9.46 trillion kilometres"
+   ],
+   [
+    "In miles",
+    "About 5.88 trillion miles"
+   ],
+   [
+    "Light speed",
+    "About 300,000 km per second"
+   ],
+   [
+    "Nearest star",
+    "Proxima Centauri, 4.24 light-years"
+   ],
+   [
+    "Milky Way",
+    "About 100,000 light-years across"
+   ]
+  ],
+  "sections": [
+   {
+    "heading": "The short answer: a distance, not a time",
+    "body": [
+     "A light-year is the distance light travels in one year: about 9.46 trillion kilometres, or 5.88 trillion miles. Light moves at about 300,000 kilometres per second (186,000 miles per second), the fastest speed anything can travel, so even light needs years to cross between stars. When you look at a star 100 light-years away, you see it as it was 100 years ago.",
+     "The name misleads almost everyone once. Year is in the name, but the unit measures distance, like a marathon measures distance though it takes hours to run."
+    ]
+   },
+   {
+    "heading": "Distances in light-years, table",
+    "body": [
+     "Light-years shine at interstellar scales and fail inside the solar system, where astronomers use astronomical units and light-minutes instead."
+    ],
+    "table": {
+     "head": [
+      "Destination",
+      "Distance",
+      "Light travel time"
+     ],
+     "rows": [
+      [
+       "The Moon",
+       "About 384,400 km",
+       "About 1.3 seconds"
+      ],
+      [
+       "The Sun",
+       "About 150 million km",
+       "About 8 minutes 20 seconds"
+      ],
+      [
+       "Proxima Centauri, nearest star",
+       "4.24 light-years",
+       "4.24 years"
+      ],
+      [
+       "Centre of the Milky Way",
+       "About 26,000 light-years",
+       "26,000 years"
+      ],
+      [
+       "Andromeda Galaxy",
+       "About 2.5 million light-years",
+       "2.5 million years"
+      ],
+      [
+       "Edge of observable universe",
+       "About 46 billion light-years",
+       "Light set out 13.8 billion years ago, expansion stretched the distance"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "Why astronomers also use parsecs",
+    "body": [
+     "Professional astronomers often use the parsec, about 3.26 light-years, because it falls naturally out of parallax measurements, the apparent shift of a nearby star as Earth orbits the Sun. Light-years remain the clearer unit for general readers. Both measure the same thing, and converting is simple multiplication, so neither is more correct."
+    ]
+   },
+   {
+    "heading": "Looking back in time",
+    "body": [
+     "Every telescope is a time machine in this limited sense. Webb sees galaxies whose light left over 13 billion years ago, showing the early universe directly. That is why deep field images matter: they are not reconstructions, they are old light arriving now. Locality in space means locality in time, and there is no view of the universe as it is this instant, only as it was when light set out."
+    ]
+   },
+   {
+    "heading": "Worked example: a star 10 light-years away",
+    "body": [
+     "Light from a star 10 light-years away left a decade ago. If that star exploded today, we would not know for ten years, and no signal could warn us sooner. That delay is not a technology limit; it is the speed limit of the universe itself.",
+     "For nearby objects astronomers switch units: light-seconds to the Moon, light-minutes across the solar system, astronomical units for planets. Choosing the unit that keeps numbers human is part of clear science writing."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Is a light-year a measure of time?",
+    "a": "No. It is a distance: about 9.46 trillion kilometres, the distance light travels in one year at about 300,000 kilometres per second."
+   },
+   {
+    "q": "How far is one light-year in miles?",
+    "a": "About 5.88 trillion miles. In kilometres it is about 9.46 trillion, which is why astronomers use light-years instead of writing out zeros."
+   },
+   {
+    "q": "How long would it take to travel one light-year?",
+    "a": "At light speed, one year by definition, but nothing with mass can reach light speed. Our fastest probes would need tens of thousands of years for the nearest star."
+   },
+   {
+    "q": "What is the nearest star in light-years?",
+    "a": "Proxima Centauri, about 4.24 light-years away. Its light takes over four years to reach us, so we see it as it was four years ago."
+   },
+   {
+    "q": "Why not use kilometres for stars?",
+    "a": "The numbers become unwieldy: the nearest star is about 40 trillion kilometres away. Light-years keep interstellar distances readable and carry the time-delay meaning built in."
+   }
+  ],
+  "sources": [
+   {
+    "label": "NASA Science: Voyager Interstellar Mission (official)",
+    "url": "https://science.nasa.gov/mission/voyager/interstellar-mission/"
+   }
+  ],
+  "related": [
+   {
+    "label": "Astronomy hub",
+    "href": "/astronomy/"
+   },
+   {
+    "label": "How Big Is the Universe?",
+    "href": "/articles/how-big-is-the-universe/"
+   },
+   {
+    "label": "Glossary",
+    "href": "/glossary/"
+   }
+  ]
  }
 ]
