@@ -3689,5 +3689,1009 @@
     "href": "/glossary/"
    }
   ]
+ },
+ {
+  "slug": "could-we-live-on-titan",
+  "title": "Could We Live on Titan?",
+  "cat": "Moons",
+  "date": "2026-12-31",
+  "summary": "Titan has a thick nitrogen atmosphere, lakes of liquid methane and water ice as hard as rock, at about minus 179 degrees Celsius (minus 290 degrees Fahrenheit). People could not live there unprotected, and any base would need heated, sealed habitats, its own oxygen and power for decades. Titan is scientifically rich and humanly brutal, in that order.",
+  "primaryKeyword": "could we live on titan",
+  "image": {
+   "src": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000212/GSFC_20171208_Archive_e000212~medium.jpg",
+   "title": "Scientists find impossible cloud could be forming on Saturn's moon Titan",
+   "credit": "GSFC",
+   "date": "2017-12-08",
+   "alt": "Titan, Saturn's largest moon, seen through its thick orange nitrogen atmosphere",
+   "caption": "Titan's thick atmosphere hides its surface in visible light; radar and infrared instruments map the lakes and dunes below. Credit: GSFC."
+  },
+  "keyFacts": [
+   [
+    "Surface temperature",
+    "About -179 C (-290 F)"
+   ],
+   [
+    "Atmosphere",
+    "Nitrogen, about 1.5 times Earth surface pressure"
+   ],
+   [
+    "Surface liquid",
+    "Methane and ethane lakes and seas"
+   ],
+   [
+    "Gravity",
+    "About 14 percent of Earth's"
+   ],
+   [
+    "First landing",
+    "Huygens probe, 14 January 2005"
+   ],
+   [
+    "Next mission",
+    "Dragonfly rotorcraft, planned launch 2028"
+   ]
+  ],
+  "sections": [
+   {
+    "heading": "The short answer: only inside a sealed, heated habitat",
+    "body": [
+     "Titan is the only moon with a thick atmosphere, and its surface pressure, about one and a half times Earth's at sea level, is the friendliest number on this page. Everything else is hostile. At about minus 179 degrees Celsius, water ice behaves like rock, oxygen is essentially absent from the air, and the rain, rivers and lakes are liquid methane and ethane, not water.",
+     "A human base is not ruled out by physics. It is ruled out, for now, by distance, cold, energy and the absence of any tested life-support system that can run for years a billion kilometres from Earth. Space Explorer is an independent publication, not affiliated with NASA; mission facts here are checked against agency sources named below."
+    ]
+   },
+   {
+    "heading": "Titan compared with Earth and Mars",
+    "body": [
+     "Locality matters: Titan orbits Saturn, about 1.2 billion kilometres (about 750 million miles) from the Sun, so sunlight there is roughly one hundredth as strong as on Earth. Solar power alone cannot run a habitat; any base would need nuclear power or another dense energy source."
+    ],
+    "table": {
+     "head": [
+      "Property",
+      "Titan",
+      "Mars",
+      "Earth"
+     ],
+     "rows": [
+      [
+       "Surface temperature",
+       "About -179 C",
+       "About -65 C average",
+       "About 15 C average"
+      ],
+      [
+       "Surface pressure",
+       "About 1.5 bar",
+       "About 0.006 bar",
+       "1 bar"
+      ],
+      [
+       "Atmosphere",
+       "Nitrogen and methane",
+       "Mostly carbon dioxide",
+       "Nitrogen and oxygen"
+      ],
+      [
+       "Surface liquid",
+       "Methane lakes",
+       "None stable today",
+       "Water oceans"
+      ],
+      [
+       "Gravity",
+       "About 0.14 g",
+       "About 0.38 g",
+       "1 g"
+      ],
+      [
+       "Sunlight",
+       "About 1 percent of Earth's",
+       "About 43 percent of Earth's",
+       "100 percent"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "What Titan offers that Mars does not",
+    "body": [
+     "Pressure and shielding. Titan's thick atmosphere blocks much of the radiation that makes Mars surface life so hard, and a pressure suit there mainly needs insulation and breathing gas, not a full pressure vessel. The atmosphere is also a resource: nitrogen for habitat air, methane for fuel chemistry, and water ice below the surface that could be melted and split into oxygen and hydrogen, given enough energy."
+    ],
+    "bullets": [
+     "Atmospheric shielding against radiation and micrometeorites",
+     "Nitrogen and methane as industrial feedstocks",
+     "Water ice in the crust, a possible oxygen and hydrogen source",
+     "Low gravity and dense air would make flight easy, as the planned Dragonfly rotorcraft exploits"
+    ]
+   },
+   {
+    "heading": "What would kill an unprotected visitor first",
+    "body": [
+     "Cold and suffocation, in minutes. Breathing Titan air provides no oxygen, and exposed skin and lungs would freeze. The methane lakes are not a swimming option: at minus 179 degrees, liquid methane would cause catastrophic cold injury on contact. Every step outside would need a heated suit with its own oxygen, and every habitat seal would need to work for years without a repair shop.",
+     "Worked example, with assumptions labelled: heating a small habitat from minus 179 to plus 20 degrees is a 199-degree lift, roughly five times the lift a well-insulated building manages in a cold Earth winter. Even with excellent insulation, the power bill dominates the design, which is why mission studies assume nuclear power rather than solar arrays in Titan's dim sunlight."
+    ]
+   },
+   {
+    "heading": "What we know, and what Dragonfly will test",
+    "body": [
+     "The Cassini spacecraft orbited Saturn from 2004 to 2017 and mapped Titan by radar, and the Huygens probe landed on 14 January 2005, the farthest landing ever made. NASA's Dragonfly mission, a nuclear-powered rotorcraft, is planned to launch in 2028 and arrive in 2034 to sample surface chemistry at multiple sites. Until data like that exists, talk of living on Titan is engineering speculation, and honest articles label it that way."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Can humans breathe on Titan?",
+    "a": "No. Titan's air is mostly nitrogen with methane and almost no oxygen, at about minus 179 degrees Celsius. Any visitor needs a heated suit with its own oxygen supply."
+   },
+   {
+    "q": "Is there liquid water on Titan?",
+    "a": "Not on the surface, where lakes are liquid methane and ethane. Water exists as ice in the crust, and scientists think a liquid water ocean may lie deep below the surface."
+   },
+   {
+    "q": "Why is Titan interesting for life?",
+    "a": "It has complex organic chemistry, liquid on the surface and possibly water below it. That combination makes it a natural laboratory for how life's ingredients form, without claiming life exists there."
+   },
+   {
+    "q": "How long would a trip to Titan take?",
+    "a": "Years. Cassini took about seven years to reach Saturn. Crewed flight times would depend on propulsion not yet flown, so any specific number today is an estimate, not a schedule."
+   },
+   {
+    "q": "When does Dragonfly arrive at Titan?",
+    "a": "NASA plans a 2028 launch and 2034 arrival for the Dragonfly rotorcraft, which will fly between sites sampling Titan's surface chemistry. Dates are planned, not guaranteed."
+   }
+  ],
+  "sources": [
+   {
+    "label": "NASA Science: Titan",
+    "url": "https://science.nasa.gov/saturn/moons/titan/"
+   },
+   {
+    "label": "NASA Science: Dragonfly mission",
+    "url": "https://science.nasa.gov/mission/dragonfly/"
+   },
+   {
+    "label": "ESA: Huygens landing on Titan",
+    "url": "https://www.esa.int/Science_Exploration/Space_Science/Cassini-Huygens"
+   }
+  ],
+  "related": [
+   {
+    "label": "Moons hub",
+    "href": "/moons/"
+   },
+   {
+    "label": "Could Life Exist on Europa?",
+    "href": "/articles/could-life-exist-on-europa/"
+   },
+   {
+    "label": "Saturn",
+    "href": "/planets/saturn/"
+   }
+  ]
+ },
+ {
+  "slug": "how-webb-sees-first-galaxies",
+  "title": "How Webb Sees the First Galaxies",
+  "cat": "Telescopes",
+  "date": "2026-12-31",
+  "summary": "The James Webb Space Telescope sees the first galaxies because cosmic expansion has stretched their ancient ultraviolet and visible light into infrared, and Webb is a 6.5-metre infrared telescope parked 1.5 million kilometres from Earth, cold and shielded enough to detect that faint glow.",
+  "primaryKeyword": "how webb sees first galaxies",
+  "image": {
+   "src": "https://images-assets.nasa.gov/image/carina_nebula/carina_nebula~medium.jpg",
+   "title": "James Webb Space Telescope NIRCam Image of the Cosmic Cliffs in Carina Nebula",
+   "credit": "STScI (Webb)",
+   "date": "2022-07-12",
+   "alt": "Webb NIRCam image of the Cosmic Cliffs in the Carina Nebula, showing stars forming in gas and dust",
+   "caption": "Webb's infrared view of star formation in the Carina Nebula, released July 2022. The same infrared sensitivity lets it see galaxies whose light left over 13 billion years ago. Credit: STScI (Webb)."
+  },
+  "keyFacts": [
+   [
+    "Mirror",
+    "6.5 metres across, 18 segments"
+   ],
+   [
+    "Location",
+    "Sun-Earth L2, about 1.5 million km from Earth"
+   ],
+   [
+    "Launched",
+    "25 December 2021"
+   ],
+   [
+    "Light it detects",
+    "Infrared, stretched by cosmic expansion"
+   ],
+   [
+    "Lookback",
+    "Galaxies seen as they were over 13 billion years ago"
+   ],
+   [
+    "Partners",
+    "NASA, ESA and CSA"
+   ]
+  ],
+  "sections": [
+   {
+    "heading": "The short answer: expansion reddens the light, Webb is built for infrared",
+    "body": [
+     "The first galaxies shone in ultraviolet and visible light. During the more than 13 billion years that light travelled, the expansion of the universe stretched its wavelength, shifting it into the infrared. That stretching is called redshift. A telescope that only sees visible light, like Hubble at its best, runs out of road; Webb was designed from the mirror coating outward to catch the stretched light.",
+     "Locality note: Webb does not orbit Earth. It sits near the Sun-Earth L2 point, about 1.5 million kilometres (about 930,000 miles) from Earth on the side away from the Sun, where a tennis-court-sized sunshield keeps its instruments cold enough that their own heat does not drown the signal."
+    ]
+   },
+   {
+    "heading": "Webb and Hubble compared",
+    "body": [
+     "The two telescopes are complements, not replacements. Hubble sees ultraviolet and visible light from low Earth orbit; Webb sees infrared from deep space, which is exactly where the first galaxies' light now lives."
+    ],
+    "table": {
+     "head": [
+      "Property",
+      "Webb",
+      "Hubble"
+     ],
+     "rows": [
+      [
+       "Primary mirror",
+       "6.5 metres",
+       "2.4 metres"
+      ],
+      [
+       "Main wavelengths",
+       "Infrared",
+       "Ultraviolet, visible, some infrared"
+      ],
+      [
+       "Location",
+       "L2, 1.5 million km from Earth",
+       "Low Earth orbit, about 540 km up"
+      ],
+      [
+       "Operating temperature",
+       "About -233 C for instruments",
+       "Near room temperature"
+      ],
+      [
+       "Launched",
+       "25 December 2021",
+       "24 April 1990"
+      ],
+      [
+       "First galaxies",
+       "Direct infrared detection",
+       "Pushed to its redshift limit"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "How a first-galaxy observation actually works",
+    "body": [
+     "Astronomers first take deep images of a small patch of sky for many hours, stacking exposures until galaxies too faint for any single shot emerge. Candidate early galaxies are picked by their colours: bright in long infrared wavelengths, absent in shorter ones, the signature of extreme redshift. Then Webb's spectrographs split the light to measure the redshift precisely and read the chemical fingerprints of the gas, confirming distance and revealing what the young galaxy is made of."
+    ],
+    "bullets": [
+     "Deep imaging: hours of exposure on one field",
+     "Colour selection: infrared-bright, visible-absent candidates",
+     "Spectroscopy: exact redshift and chemistry",
+     "Gravitational lensing by foreground clusters sometimes magnifies the faintest targets"
+    ]
+   },
+   {
+    "heading": "A worked sense of scale",
+    "body": [
+     "Worked example, simplified: light that left a galaxy 13.4 billion years ago has been stretched by roughly a factor of fourteen by expansion, so ultraviolet light at 100 nanometres arrives near 1,400 nanometres, squarely in Webb's infrared range. That is why a bigger visible-light mirror alone could not do this job; the light itself changed colour on the way here."
+    ]
+   },
+   {
+    "heading": "What Webb has changed, honestly stated",
+    "body": [
+     "Webb has confirmed galaxies existing within a few hundred million years of the Big Bang and found more bright early galaxies than many pre-Webb models expected. That pressures galaxy-formation theory to form stars faster or more efficiently early on. It does not overturn the Big Bang model; it refines how quickly the first structures grew, and debate continues as samples grow. Space Explorer is independent and not affiliated with NASA, ESA or CSA; check the official mission pages below for current results."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Why can Hubble not see the first galaxies as well?",
+    "a": "Their light has been stretched into infrared wavelengths beyond Hubble's most sensitive range, and Webb's mirror is far larger and its instruments far colder, so it detects much fainter infrared glow."
+   },
+   {
+    "q": "How far away are the first galaxies Webb sees?",
+    "a": "Their light left over 13 billion years ago. Because space expanded meanwhile, those galaxies are now much farther than 13 billion light-years away; astronomers quote lookback time and redshift to avoid confusion."
+   },
+   {
+    "q": "What is redshift in plain words?",
+    "a": "The stretching of light to longer, redder wavelengths as the universe expands. The more distant the galaxy, the more its light is stretched, which is how astronomers estimate cosmic distances."
+   },
+   {
+    "q": "Where is Webb and can it be repaired?",
+    "a": "Near the Sun-Earth L2 point, about 1.5 million kilometres from Earth. Unlike Hubble, it was not designed for astronaut servicing visits."
+   },
+   {
+    "q": "Who operates Webb?",
+    "a": "NASA leads the mission with the European Space Agency and Canadian Space Agency as partners. Space Explorer reports on it independently and is not affiliated with any of them."
+   }
+  ],
+  "sources": [
+   {
+    "label": "NASA Science: James Webb Space Telescope",
+    "url": "https://science.nasa.gov/mission/webb/"
+   },
+   {
+    "label": "ESA: Webb overview",
+    "url": "https://www.esa.int/Science_Exploration/Space_Science/Webb"
+   }
+  ],
+  "related": [
+   {
+    "label": "Astronomy hub",
+    "href": "/astronomy/"
+   },
+   {
+    "label": "How Big Is the Universe?",
+    "href": "/articles/how-big-is-the-universe/"
+   },
+   {
+    "label": "Galaxies hub",
+    "href": "/galaxies/"
+   }
+  ]
+ },
+ {
+  "slug": "how-exoplanets-are-found",
+  "title": "How Exoplanets Are Found",
+  "cat": "Exoplanets",
+  "date": "2026-12-31",
+  "summary": "Astronomers have confirmed more than 5,500 exoplanets, almost none by photographing them. Most are found by the dip in starlight when a planet crosses its star, or by the wobble its gravity gives the star. Each method finds different planets and misses others, which is why the catalogue is biased and honest articles say so.",
+  "primaryKeyword": "how exoplanets are found",
+  "image": {
+   "src": "https://images-assets.nasa.gov/image/PIA26601/PIA26601~medium.jpg",
+   "title": "Young Exoplanet (Artist's Concept)",
+   "credit": "NASA/JPL-Caltech/R. Hurt, K. Miller (Caltech/IPAC)",
+   "date": "2025-04-24",
+   "alt": "Artist concept of a young exoplanet forming in a disc of gas and dust around its star",
+   "caption": "Artist's concept of a young exoplanet. Real exoplanets are almost never imaged this clearly; most are detected indirectly. Credit: NASA/JPL-Caltech."
+  },
+  "keyFacts": [
+   [
+    "Confirmed exoplanets",
+    "More than 5,500"
+   ],
+   [
+    "Most productive method",
+    "Transit: planet crosses its star"
+   ],
+   [
+    "Second method",
+    "Radial velocity: star wobbles"
+   ],
+   [
+    "First confirmed, 1995",
+    "51 Pegasi b, a hot Jupiter"
+   ],
+   [
+    "Direct imaging",
+    "Rare, mostly young giant planets"
+   ],
+   [
+    "Key bias",
+    "Big, close planets are easiest to find"
+   ]
+  ],
+  "sections": [
+   {
+    "heading": "The short answer: watch the star, not the planet",
+    "body": [
+     "A planet is billions of times fainter than its star and sits close to it in the sky, so direct photographs are the exception. Instead astronomers measure what the planet does to the star's light: blocking a sliver of it on each orbit, or tugging the star back and forth. Both effects are tiny and measurable, and together they built the modern exoplanet catalogue.",
+     "Locality note: every detection is made from Earth or Earth orbit, looking out. Distances are quoted in light-years, and the nearest known exoplanets are a few light-years away, far beyond any current spacecraft."
+    ]
+   },
+   {
+    "heading": "The main detection methods compared",
+    "body": [
+     "No single method sees everything. Surveys combine methods, and a planet found by one is often confirmed or weighed by another."
+    ],
+    "table": {
+     "head": [
+      "Method",
+      "What is measured",
+      "Finds best",
+      "Misses"
+     ],
+     "rows": [
+      [
+       "Transit",
+       "Dip in starlight as planet crosses",
+       "Small planets, precise sizes, atmospheres",
+       "Planets whose orbits never cross our view"
+      ],
+      [
+       "Radial velocity",
+       "Star wobbling toward and away",
+       "Masses, planets at varied distances",
+       "Low-mass planets around active stars"
+      ],
+      [
+       "Direct imaging",
+       "Planet's own light, star blocked out",
+       "Young, hot, wide-orbit giants",
+       "Old, cold, close-in planets like Earth"
+      ],
+      [
+       "Microlensing",
+       "Background star briefly magnified",
+       "Distant and free-floating planets",
+       "Events never repeat for follow-up"
+      ],
+      [
+       "Astrometry",
+       "Star's position shifting on the sky",
+       "Massive planets in wide orbits",
+       "Small planets; needs extreme precision"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "How a transit detection works, step by step",
+    "body": [
+     "A space telescope such as Kepler or TESS stares at many stars, recording brightness precisely. If a planet's orbit crosses our line of sight, the star dims by a fixed fraction for a few hours, repeating every orbit. The depth of the dip gives the planet's size relative to the star, and the time between dips gives the orbital period."
+    ],
+    "bullets": [
+     "Repeated, identical dips rule out most false alarms",
+     "Dip depth gives planet radius; period gives orbit size",
+     "Radial velocity follow-up adds mass, and mass plus radius gives density",
+     "Starlight filtering through the planet's atmosphere can reveal gases"
+    ]
+   },
+   {
+    "heading": "A worked sense of scale",
+    "body": [
+     "Worked example: Earth crossing the Sun would dim it by about 0.01 percent, one part in ten thousand, for roughly thirteen hours once a year. Detecting that from light-years away, and proving it is a planet and not starspots or noise, is why transit surveys needed space telescopes and years of data. Jupiter-sized planets cause dips about a hundred times deeper, which is why giants were found first."
+    ]
+   },
+   {
+    "heading": "What the catalogue does and does not prove",
+    "body": [
+     "More than 5,500 confirmed exoplanets prove planets are common and astonishingly varied: lava worlds, puffy giants, planets around two suns. They do not yet prove another Earth with life. The easiest planets to find are big and close to their stars, so the catalogue overrepresents them. Earth-sized planets in habitable zones are the hardest targets and the focus of current missions. Space Explorer is independent, not affiliated with NASA or ESA."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "How many exoplanets have been confirmed?",
+    "a": "More than 5,500, with thousands more candidates awaiting confirmation. The count grows as surveys such as TESS and follow-up telescopes verify new worlds."
+   },
+   {
+    "q": "What was the first exoplanet found around a Sun-like star?",
+    "a": "51 Pegasi b, announced in 1995 by Michel Mayor and Didier Queloz using the radial velocity method. It was a hot Jupiter, a giant planet in a four-day orbit, which surprised theorists."
+   },
+   {
+    "q": "Can we photograph exoplanets directly?",
+    "a": "Rarely. Direct imaging works mainly for young, hot, massive planets far from their stars, using instruments that block the starlight. Most exoplanets are detected indirectly."
+   },
+   {
+    "q": "How do scientists know an exoplanet's size and mass?",
+    "a": "Transits give radius, radial velocity gives mass. Together they give density, which hints at whether a planet is rocky, watery or gas-rich."
+   },
+   {
+    "q": "Have we found life on an exoplanet?",
+    "a": "No. Astronomers can study some exoplanet atmospheres for gases, but no confirmed biosignature exists. Claims beyond that are speculation, and this site labels them as such."
+   }
+  ],
+  "sources": [
+   {
+    "label": "NASA Exoplanet Archive",
+    "url": "https://exoplanetarchive.ipac.caltech.edu/"
+   },
+   {
+    "label": "NASA Science: Exoplanets",
+    "url": "https://science.nasa.gov/exoplanets/"
+   },
+   {
+    "label": "ESA: Exoplanets",
+    "url": "https://www.esa.int/Science_Exploration/Space_Science/Exoplanets"
+   }
+  ],
+  "related": [
+   {
+    "label": "Exoplanets hub",
+    "href": "/exoplanets/"
+   },
+   {
+    "label": "What Is the Habitable Zone?",
+    "href": "/articles/what-is-the-habitable-zone/"
+   },
+   {
+    "label": "Stars hub",
+    "href": "/stars/"
+   }
+  ]
+ },
+ {
+  "slug": "what-happens-inside-a-supernova",
+  "title": "What Happens Inside a Supernova?",
+  "cat": "Stars",
+  "date": "2026-12-31",
+  "summary": "Inside a core-collapse supernova, a massive star's iron core collapses in about a second, rebounds, and blows the rest of the star apart, forging heavy elements and leaving a neutron star or black hole. A second kind, Type Ia, is a white dwarf detonating. Both briefly outshine whole galaxies.",
+  "primaryKeyword": "what happens inside a supernova",
+  "image": {
+   "src": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001783/GSFC_20171208_Archive_e001783~small.jpg",
+   "title": "Preview of a Forthcoming Supernova",
+   "credit": "GSFC",
+   "date": "2017-12-08",
+   "alt": "A star system that astronomers expect to produce a future supernova",
+   "caption": "A preview of a forthcoming supernova: a massive star near the end of its life. Credit: GSFC."
+  },
+  "keyFacts": [
+   [
+    "Core collapse trigger",
+    "Iron core, about 1.4 solar masses"
+   ],
+   [
+    "Collapse time",
+    "About one second"
+   ],
+   [
+    "Type Ia trigger",
+    "White dwarf near the Chandrasekhar limit"
+   ],
+   [
+    "Remnant",
+    "Neutron star or black hole"
+   ],
+   [
+    "Elements made",
+    "Iron, gold, uranium and more, spread into space"
+   ],
+   [
+    "Brightness",
+    "Can outshine a galaxy for weeks"
+   ]
+  ],
+  "sections": [
+   {
+    "heading": "The short answer: the core falls in, the star blows out",
+    "body": [
+     "A massive star spends its life fusing lighter elements into heavier ones, ending with an iron core. Iron fusion consumes energy instead of releasing it, so the core loses its support and collapses under gravity in about a second, crushing to nuclear density. The infalling outer layers slam into that rebounding core, and a shock wave, revived by a flood of neutrinos, tears the star apart.",
+     "Locality note: supernovae are observed from Earth across the observable universe. A supernova in our own galaxy would be a naked-eye spectacle; the last confirmed Milky Way supernova seen clearly was in 1604, before telescopes."
+    ]
+   },
+   {
+    "heading": "The two main kinds of supernova",
+    "body": [
+     "The name covers two different deaths. Telling them apart is how astronomers use supernovae as distance markers and element factories."
+    ],
+    "table": {
+     "head": [
+      "Property",
+      "Core-collapse (Type II and kin)",
+      "Type Ia"
+     ],
+     "rows": [
+      [
+       "Star that dies",
+       "Massive star, over about 8 solar masses",
+       "White dwarf in a binary system"
+      ],
+      [
+       "Trigger",
+       "Iron core collapses",
+       "White dwarf reaches about 1.4 solar masses and detonates"
+      ],
+      [
+       "Hydrogen in spectrum",
+       "Yes for Type II",
+       "No"
+      ],
+      [
+       "Remnant",
+       "Neutron star or black hole",
+       "None, star destroyed"
+      ],
+      [
+       "Main products",
+       "Oxygen, silicon, iron, neutron-rich elements",
+       "Mostly iron-group elements"
+      ],
+      [
+       "Use in astronomy",
+       "Star death and element spread",
+       "Standard candles for cosmic distances"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "Inside the collapse, step by step",
+    "body": [
+     "As the core crushes, protons and electrons are forced together into neutrons, releasing an immense burst of neutrinos that carries away most of the energy. The core stiffens at nuclear density and rebounds. The shock initially stalls, then neutrino heating revives it, and the star's outer layers are expelled at thousands of kilometres per second, lit for weeks by radioactive decay of freshly made nickel and cobalt."
+    ],
+    "bullets": [
+     "Iron core collapses in about a second",
+     "Neutrino burst escapes, carrying most of the energy",
+     "Core rebounds as a proto-neutron star",
+     "Shock wave expels the outer layers",
+     "Radioactive decay powers the visible glow for weeks and months"
+    ]
+   },
+   {
+    "heading": "A worked sense of scale",
+    "body": [
+     "Worked example: a core-collapse supernova releases roughly 10 to the power 46 joules, mostly as neutrinos. For comparison, the Sun's total output over its entire ten-billion-year life is of a similar order. A supernova does in seconds what a star does in a lifetime, which is why one explosion can outshine its galaxy and seed space with heavy elements."
+    ]
+   },
+   {
+    "heading": "Why supernovae matter to you",
+    "body": [
+     "The iron in your blood, the calcium in your bones and the gold in electronics were forged in stellar deaths, supernovae among them, then scattered into gas that formed new stars and planets. Supernova shock waves also compress gas clouds and trigger new star formation. Space Explorer is independent and not affiliated with NASA or ESA; the sources below carry the current research."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "What is left after a supernova?",
+    "a": "Core-collapse supernovae leave a neutron star or, for the most massive cores, a black hole, surrounded by an expanding remnant. Type Ia supernovae destroy the white dwarf completely."
+   },
+   {
+    "q": "How often do supernovae happen in the Milky Way?",
+    "a": "Estimates suggest a few per century in a galaxy like ours, but dust hides many. The last clearly observed Milky Way supernova was Kepler's in 1604."
+   },
+   {
+    "q": "Would a nearby supernova endanger Earth?",
+    "a": "A supernova within a few dozen light-years could damage the ozone layer with radiation. No known star close enough is expected to explode soon, so this is a theoretical risk, not a forecast."
+   },
+   {
+    "q": "What is a kilonova?",
+    "a": "The explosion when two neutron stars merge, producing heavy elements such as gold and platinum. It is related to, but distinct from, a supernova."
+   },
+   {
+    "q": "How do astronomers use Type Ia supernovae?",
+    "a": "Their peak brightness is consistent enough to estimate distances across the universe, which is how the accelerating expansion of the universe was discovered."
+   }
+  ],
+  "sources": [
+   {
+    "label": "NASA Science: Supernovae",
+    "url": "https://science.nasa.gov/universe/supernovae/"
+   },
+   {
+    "label": "ESA: Supernovae",
+    "url": "https://www.esa.int/Science_Exploration/Space_Science/Supernovae"
+   }
+  ],
+  "related": [
+   {
+    "label": "Supernovae hub",
+    "href": "/supernovae/"
+   },
+   {
+    "label": "How Do Stars Die?",
+    "href": "/articles/how-do-stars-die/"
+   },
+   {
+    "label": "What Is a Neutron Star?",
+    "href": "/articles/what-is-a-neutron-star/"
+   }
+  ]
+ },
+ {
+  "slug": "how-gps-uses-relativity",
+  "title": "How GPS Uses Relativity",
+  "cat": "Astrophysics",
+  "date": "2026-12-31",
+  "summary": "GPS satellites orbit fast and high, so special relativity makes their clocks tick about 7 microseconds a day slow, while general relativity makes them tick about 45 microseconds a day fast. The net gain, about 38 microseconds a day, is corrected by design. Without it, positions would drift by roughly 10 kilometres a day.",
+  "primaryKeyword": "how gps uses relativity",
+  "image": {
+   "src": "https://images-assets.nasa.gov/image/PIA18156/PIA18156~small.jpg",
+   "title": "Aqua Satellite Orbiting Earth Artist Concept",
+   "credit": "NASA",
+   "date": "2002-05-08",
+   "alt": "Artist concept of a satellite orbiting Earth, of the kind whose clocks must correct for relativity",
+   "caption": "Artist's concept of an Earth-orbiting satellite. GPS satellites fly higher, about 20,200 kilometres up, where relativity shifts their clocks measurably. Credit: NASA."
+  },
+  "keyFacts": [
+   [
+    "Satellite altitude",
+    "About 20,200 km (12,550 miles)"
+   ],
+   [
+    "Special relativity effect",
+    "Clocks run about 7 microseconds a day slow"
+   ],
+   [
+    "General relativity effect",
+    "Clocks run about 45 microseconds a day fast"
+   ],
+   [
+    "Net effect",
+    "About 38 microseconds a day fast"
+   ],
+   [
+    "Error if uncorrected",
+    "Roughly 10 km of position drift per day"
+   ],
+   [
+    "Fix",
+    "Satellite clocks offset before launch, plus ground corrections"
+   ]
+  ],
+  "sections": [
+   {
+    "heading": "The short answer: two relativistic effects, one net correction",
+    "body": [
+     "GPS works by timing signals from satellites whose positions are known. Light travels about 300,000 kilometres per second, so a timing error of one microsecond is a position error of about 300 metres. Satellite clocks are atomic and precise, but relativity changes their rate compared with clocks on the ground, and the system is engineered around that fact.",
+     "Locality note: GPS is operated by the United States, but the physics is universal. Europe's Galileo, Russia's GLONASS and China's BeiDou all correct for the same relativistic effects, and receivers anywhere on Earth benefit."
+    ]
+   },
+   {
+    "heading": "The two effects side by side",
+    "body": [
+     "Motion slows the satellite clocks; weaker gravity speeds them up. The gravity effect wins, so GPS clocks would run fast if nobody corrected them."
+    ],
+    "table": {
+     "head": [
+      "Effect",
+      "Cause",
+      "Daily shift",
+      "Direction"
+     ],
+     "rows": [
+      [
+       "Special relativity",
+       "Satellites move at about 3.9 km per second",
+       "About 7 microseconds",
+       "Clocks run slow"
+      ],
+      [
+       "General relativity",
+       "Weaker gravity at 20,200 km altitude",
+       "About 45 microseconds",
+       "Clocks run fast"
+      ],
+      [
+       "Net",
+       "Both effects combined",
+       "About 38 microseconds",
+       "Clocks run fast overall"
+      ],
+      [
+       "Position error if ignored",
+       "Light-speed timing",
+       "Grows daily",
+       "Roughly 10 km per day of drift"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "How the correction is built in",
+    "body": [
+     "Engineers offset the satellite clock frequency slightly before launch so that, once in orbit, relativistic effects bring it to the correct rate as seen from the ground. Ground stations then monitor the constellation continuously and upload small corrections for remaining drift, orbital changes and signal delays through the atmosphere. Your receiver also solves for its own clock error using signals from at least four satellites."
+    ],
+    "bullets": [
+     "Clock frequency pre-offset for the net relativistic shift",
+     "Ground monitoring and uploaded corrections",
+     "Four or more satellites fix position and receiver clock error together",
+     "Atmospheric delay models refine the final position"
+    ]
+   },
+   {
+    "heading": "A worked example",
+    "body": [
+     "Worked example: 38 microseconds is 0.000038 seconds. Multiply by the speed of light, about 300,000 kilometres per second, and the range error is about 11.4 kilometres accumulated over a day. That is why relativity is not a theoretical garnish on GPS; uncorrected, navigation would degrade from metres to kilometres within a day."
+    ]
+   },
+   {
+    "heading": "What this proves, and what it does not",
+    "body": [
+     "GPS is a daily, practical confirmation that both special and general relativity describe real clock behaviour at engineering precision. It does not by itself prove every claim made about relativity in popular articles, and GPS accuracy also depends on orbits, atmosphere and receiver quality. Space Explorer is independent and not affiliated with NASA or the GPS programme; official sources are below."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Do GPS satellites really need relativity corrections?",
+    "a": "Yes. The net clock shift is about 38 microseconds a day, which maps to roughly 10 kilometres a day of position error if ignored. The correction is built into the satellite clocks and ground system."
+   },
+   {
+    "q": "Why do satellite clocks run fast overall?",
+    "a": "General relativity: clocks in weaker gravity tick faster, adding about 45 microseconds a day. Motion slows them by about 7 microseconds a day. The gravity effect is larger, so the net is fast."
+   },
+   {
+    "q": "How accurate is GPS for a phone?",
+    "a": "Typically a few metres in open sky, worse among tall buildings where signals reflect. That accuracy already includes relativistic corrections; without them it would collapse within hours."
+   },
+   {
+    "q": "Do other navigation systems correct for relativity too?",
+    "a": "Yes. Galileo, GLONASS and BeiDou all apply relativistic clock corrections, because the physics depends on orbit height and speed, not on the operator."
+   },
+   {
+    "q": "Is time really different in orbit?",
+    "a": "Yes, measurably. Atomic clocks flown in orbit and compared with ground clocks show the predicted shifts, and GPS depends on those shifts every day."
+   }
+  ],
+  "sources": [
+   {
+    "label": "GPS.gov: GPS accuracy and system information",
+    "url": "https://www.gps.gov/systems/gps/performance/accuracy/"
+   },
+   {
+    "label": "NASA Science: Relativity and GPS background",
+    "url": "https://science.nasa.gov/"
+   }
+  ],
+  "related": [
+   {
+    "label": "Astrophysics hub",
+    "href": "/astrophysics/"
+   },
+   {
+    "label": "What Is a Light-Year?",
+    "href": "/articles/what-is-a-light-year/"
+   },
+   {
+    "label": "Satellites hub",
+    "href": "/satellites/"
+   }
+  ]
+ },
+ {
+  "slug": "what-is-the-cosmic-web",
+  "title": "What Is the Cosmic Web?",
+  "cat": "Galaxies",
+  "date": "2026-12-31",
+  "summary": "The cosmic web is the largest structure in the universe: galaxies strung along filaments of dark matter and gas, meeting at dense nodes where clusters form, surrounding vast near-empty voids. It grew from tiny density ripples in the early universe, amplified by gravity over 13.8 billion years.",
+  "primaryKeyword": "what is the cosmic web",
+  "image": {
+   "src": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001326/GSFC_20171208_Archive_e001326~medium.jpg",
+   "title": "Tracing the growth of Milky Way-like galaxies",
+   "credit": "GSFC",
+   "date": "2017-12-08",
+   "alt": "Simulation-style view of galaxies tracing filamentary structure, as in the cosmic web",
+   "caption": "Galaxies trace an underlying web of dark matter filaments and voids. This image traces the growth of Milky Way-like galaxies in that structure. Credit: GSFC."
+  },
+  "keyFacts": [
+   [
+    "Structure",
+    "Filaments, nodes, sheets and voids"
+   ],
+   [
+    "Scaffolding",
+    "Dark matter, with gas and galaxies tracing it"
+   ],
+   [
+    "Typical void size",
+    "Tens of millions of light-years across"
+   ],
+   [
+    "Galaxy clusters",
+    "Sit at filament intersections (nodes)"
+   ],
+   [
+    "Origin",
+    "Early-universe density ripples plus gravity"
+   ],
+   [
+    "Mapping",
+    "Galaxy surveys such as SDSS and DESI"
+   ]
+  ],
+  "sections": [
+   {
+    "heading": "The short answer: galaxies are beads on dark-matter threads",
+    "body": [
+     "On the largest scales, matter is not spread evenly. Gravity pulled it into filaments, like threads in a web, with galaxies forming where gas collected along those threads and the richest clusters where threads cross. Between the filaments lie voids, regions tens of millions of light-years across with very few galaxies. That whole pattern is the cosmic web.",
+     "Locality note: our own Milky Way sits in a filament feeding the Virgo Cluster, in a region astronomers call the Local Sheet, on the edge of a large underdensity sometimes called the Local Void. Even our cosmic address is web-shaped."
+    ]
+   },
+   {
+    "heading": "Parts of the web compared",
+    "body": [
+     "Each part plays a different role in how galaxies form and evolve. Environment matters: a galaxy in a dense cluster lives a different life from one alone in a void."
+    ],
+    "table": {
+     "head": [
+      "Part",
+      "What it is",
+      "Typical scale",
+      "Galaxy life there"
+     ],
+     "rows": [
+      [
+       "Filament",
+       "Thread of dark matter and gas",
+       "Tens to hundreds of millions of light-years long",
+       "Galaxies form along it, gas flows inward"
+      ],
+      [
+       "Node",
+       "Filament intersection",
+       "Cluster scale, millions of light-years",
+       "Dense clusters, frequent mergers"
+      ],
+      [
+       "Sheet or wall",
+       "Flattened region between voids",
+       "Tens of millions of light-years",
+       "Groups and spirals, moderate density"
+      ],
+      [
+       "Void",
+       "Near-empty region",
+       "Tens of millions of light-years across",
+       "Few, isolated, slowly evolving galaxies"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "How the web grew",
+    "body": [
+     "The early universe was almost perfectly smooth, with density ripples of about one part in one hundred thousand, measured in the cosmic microwave background. Slightly denser regions pulled in more matter, grew denser still, and collapsed first along sheets, then filaments, then nodes. Computer simulations starting from those ripples reproduce a web that looks like the one surveys observe, which is strong evidence the model is broadly right."
+    ],
+    "bullets": [
+     "Tiny early ripples, measured in the microwave background",
+     "Gravity amplifies overdensities over billions of years",
+     "Collapse proceeds sheet, then filament, then node",
+     "Gas falls into dark-matter filaments and forms galaxies"
+    ]
+   },
+   {
+    "heading": "A worked sense of scale",
+    "body": [
+     "Worked example: a typical void 50 million light-years across is about 500 times wider than the Milky Way's disc. Light crossing it left before the dinosaurs went extinct. The web's pattern repeats at these scales across the observable universe, with a characteristic spacing imprinted by sound waves in the early universe, a ruler astronomers use to measure cosmic expansion."
+    ]
+   },
+   {
+    "heading": "How astronomers map something mostly invisible",
+    "body": [
+     "Dark matter does not shine, so surveys map the web by its visible tracers: millions of galaxy positions measured by projects such as the Sloan Digital Sky Survey and DESI, plus gravitational lensing that bends light around mass concentrations. The maps agree with simulations in broad structure while leaving open questions about dark matter's exact nature. Space Explorer is independent and not affiliated with NASA or ESA."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "What is the cosmic web made of?",
+    "a": "Mostly dark matter, with ordinary gas flowing along the same filaments and galaxies forming where gas collects. The visible galaxies are tracers of a mostly invisible structure."
+   },
+   {
+    "q": "How big are cosmic voids?",
+    "a": "Typically tens of millions of light-years across, containing very few galaxies. They are not completely empty, just far emptier than filaments and clusters."
+   },
+   {
+    "q": "Where is the Milky Way in the cosmic web?",
+    "a": "In a filament associated with the Local Sheet, falling toward the Virgo Cluster region, near the edge of an underdense area called the Local Void."
+   },
+   {
+    "q": "How do scientists map dark matter filaments?",
+    "a": "By plotting millions of galaxy positions from surveys and measuring gravitational lensing, the bending of light by mass. Both trace the underlying web."
+   },
+   {
+    "q": "Did the cosmic web form all at once?",
+    "a": "No. It grew gradually as gravity amplified tiny early-universe ripples over 13.8 billion years, and it is still evolving as dark energy accelerates expansion."
+   }
+  ],
+  "sources": [
+   {
+    "label": "NASA Science: Universe",
+    "url": "https://science.nasa.gov/universe/"
+   },
+   {
+    "label": "ESA: Cosmic web and galaxy surveys",
+    "url": "https://www.esa.int/Science_Exploration/Space_Science"
+   }
+  ],
+  "related": [
+   {
+    "label": "Galaxies hub",
+    "href": "/galaxies/"
+   },
+   {
+    "label": "What Is Dark Matter?",
+    "href": "/articles/what-is-dark-matter/"
+   },
+   {
+    "label": "How Big Is the Universe?",
+    "href": "/articles/how-big-is-the-universe/"
+   }
+  ]
  }
 ]
