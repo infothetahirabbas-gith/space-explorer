@@ -1,5 +1,2252 @@
 [
  {
+  "slug": "nasa-vs-esa-vs-isro-space-agencies-compared",
+  "title": "NASA vs ESA vs ISRO: How Space Agencies Compare",
+  "cat": "Space Agencies",
+  "date": "2026-12-31",
+  "summary": "NASA, ESA and ISRO compared by country: founding, headquarters, budgets with years, flagship missions and who can launch astronauts today.",
+  "primaryKeyword": "nasa vs esa vs isro",
+  "image": {
+   "src": "https://images-assets.nasa.gov/image/iss073e0249461/iss073e0249461~large.jpg",
+   "title": "Axiom Mission 4 and Expedition 73 crews aboard the ISS",
+   "credit": "NASA Johnson Space Center",
+   "date": "2025-06-26",
+   "alt": "Axiom Mission 4 and Expedition 73 crew members posing together inside the Harmony module of the International Space Station",
+   "caption": "The Axiom Mission 4 and Expedition 73 crews pose inside the Harmony module on 26 June 2025. The group includes Shubhanshu Shukla of India and Sławosz Uznański-Wiśniewski of ESA. Credit: NASA Johnson Space Center."
+  },
+  "keyFacts": [
+   [
+    "NASA, United States",
+    "Founded 1958, headquarters Washington, D.C., budget $24.4 billion in fiscal year 2026"
+   ],
+   [
+    "ESA, Europe",
+    "Founded 1975, headquarters Paris, France, 23 member states, budget 7.68 billion euros in 2025"
+   ],
+   [
+    "ISRO, India",
+    "Founded 1969, headquarters Bengaluru, Karnataka, Department of Space allocation 13,705.63 crore rupees in 2026-27"
+   ],
+   [
+    "Oldest of the three",
+    "NASA, created in 1958, eleven years before ISRO and seventeen years before ESA"
+   ],
+   [
+    "Own crewed spacecraft today",
+    "NASA only, through Orion and commercial Crew Dragon flights. ESA and ISRO do not yet launch their own crews"
+   ],
+   [
+    "First near the lunar south pole",
+    "ISRO, with Chandrayaan-3 on 23 August 2023"
+   ]
+  ],
+  "sections": [
+   {
+    "heading": "Quick answer: three agencies, three different shapes",
+    "body": [
+     "NASA is the space agency of one country, the United States. ESA is the shared agency of 23 European member states. ISRO is the national agency of India. That difference explains most of the contrast in size, budget and style.",
+     "NASA is the oldest and by far the best funded of the three. ESA pools money and industry from across Europe and runs strong science and Earth observation programmes. ISRO works with a much smaller budget and has built a record of careful, cost-conscious missions. Only NASA can launch its own astronauts today, although ESA and ISRO both fly people through partners and are building toward more independence.",
+     "This comparison is organised by locality, with each agency labelled by its country or region. Budgets stay in their own currencies with the year named, because converting them without a stated exchange rate would mislead. Facts were checked against NASA, ESA and ISRO sources and budget reporting on 31 December 2026."
+    ]
+   },
+   {
+    "heading": "NASA vs ESA vs ISRO at a glance",
+    "body": [
+     "The table below puts the headline facts side by side. Read the budget row with care. Each figure covers a different scope, currency and year, so it shows scale, not a precise league table."
+    ],
+    "table": {
+     "head": [
+      "Feature",
+      "NASA (United States)",
+      "ESA (Europe)",
+      "ISRO (India)"
+     ],
+     "rows": [
+      [
+       "Founded",
+       "1958",
+       "1975",
+       "1969"
+      ],
+      [
+       "Headquarters",
+       "Washington, D.C., United States",
+       "Paris, France",
+       "Bengaluru, Karnataka, India"
+      ],
+      [
+       "Type",
+       "Independent agency of the United States federal government",
+       "Intergovernmental organisation of 23 member states",
+       "National agency under India's Department of Space"
+      ],
+      [
+       "Latest budget checked",
+       "$24.4 billion, fiscal year 2026",
+       "7.68 billion euros, 2025",
+       "13,705.63 crore rupees, 2026-27, Department of Space allocation"
+      ],
+      [
+       "Flagship work",
+       "Apollo Moon landings, James Webb Space Telescope, Artemis programme",
+       "Ariane rockets, Rosetta, JUICE, Orion service module",
+       "Chandrayaan-3 Moon landing, Mars Orbiter Mission, Aditya-L1"
+      ],
+      [
+       "Launches its own astronauts",
+       "Yes",
+       "No, flies on partner spacecraft",
+       "Not yet, Gaganyaan in testing"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "NASA: the United States agency",
+    "body": [
+     "President Dwight D. Eisenhower signed the National Aeronautics and Space Act into law on 29 July 1958, creating NASA as a civilian agency. NASA opened for business on 1 October 1958, with headquarters in Washington, D.C. It replaced the National Advisory Committee for Aeronautics and gave the programme a civilian direction, separate from the military.",
+     "NASA runs the full range of space activity from one national budget. Its work covers human spaceflight, robotic science, Earth observation, aeronautics research and space technology. The Planetary Society, which tracks the agency budget from congressional appropriations, puts NASA funding at $24.4 billion for fiscal year 2026, down from $24.8 billion in 2025. That is the largest published budget of any space agency in this comparison.",
+     "The flagship record is deep. NASA landed astronauts on the Moon during Apollo. It operates great space telescopes with partners and leads Artemis, the programme to return crews to the Moon. Artemis II flew four astronauts around the Moon in April 2026. NASA astronauts reach the International Space Station on commercial Crew Dragon flights and on Russian Soyuz seats, while Orion carries crews beyond low Earth orbit."
+    ],
+    "bullets": [
+     "Locality: United States, headquarters in Washington, D.C., with field centres across the country.",
+     "Strength: human spaceflight, deep-space science and large missions flown end to end.",
+     "Watch point: funding is set each year by Congress, so big programmes face annual political risk."
+    ]
+   },
+   {
+    "heading": "ESA: Europe's shared agency",
+    "body": [
+     "The European Space Agency was created in 1975, when ten founding countries signed the ESA Convention in Paris on 30 May that year. Its headquarters sit in Paris, France, and its technical centres are spread across member states. Membership has since grown to 23 states, with Slovenia becoming the 23rd member on 1 January 2025.",
+     "ESA is not a national agency and it is not part of the European Union, although the two work closely together. Member states fund mandatory science together, then choose optional programmes such as launchers or human exploration. ESA put its 2025 budget at 7.68 billion euros. In November 2025, ministers in Bremen committed a record 22.3 billion euros for the following three years. As a simple worked example, 22.3 billion euros divided by three years gives an average of about 7.43 billion euros per year, although real spending will vary by year and programme.",
+     "Europe's flagship strength is launchers and science. Ariane 6, Europe's heavy-lift rocket, made its first flight from Kourou in French Guiana on 9 July 2024 and restored independent European access to space. Earlier Ariane rockets launched the Rosetta comet mission in 2004, the James Webb Space Telescope in 2021 and JUICE toward Jupiter's moons in 2023. ESA also builds the European Service Module that powers NASA's Orion spacecraft, so European hardware flies on every Artemis mission.",
+     "The clear gap is crew transport. ESA has trained astronauts for decades, but they have always ridden on American or Russian spacecraft, today mainly SpaceX Crew Dragon. In December 2026, ESA member states voted in Rome to fund preparatory work on a European crew vehicle. Reporting of the decision puts a first crewed flight in 2036. That is a plan, not a flying capability."
+    ]
+   },
+   {
+    "heading": "ISRO: India's national agency",
+    "body": [
+     "The Indian Space Research Organisation was formed in 1969 and is headquartered in Bengaluru, in the state of Karnataka. ISRO works under India's Department of Space, which reports to the Prime Minister. Its founding vision tied space technology to national development, including communications, weather forecasting and remote sensing.",
+     "India's space budget is far smaller than NASA's. The Department of Space, which funds ISRO and related centres, was allocated 13,705.63 crore rupees for 2026-27 in the Union Budget. One crore equals ten million rupees, so the allocation equals about 137.06 billion rupees. ISRO's reputation rests on doing difficult missions within tight budgets, using its PSLV and LVM3 rockets from Sriharikota on India's southeast coast.",
+     "Three missions show the pattern. The Mars Orbiter Mission, known as Mangalyaan, entered Mars orbit on 24 September 2014. It made India the first country to reach Mars on its first attempt. Chandrayaan-3 soft-landed near the Moon's south pole on 23 August 2023, a first for any country. India became the fourth nation to land on the Moon. Aditya-L1, launched on 2 September 2023, watches the Sun from a halo orbit about 1.5 million kilometres from Earth, roughly 930,000 miles.",
+     "Human spaceflight is the next step. Group Captain Shubhanshu Shukla became the first Indian to enter the International Space Station in June 2025. He flew as pilot of Axiom Mission 4 on a SpaceX Dragon. India's own Gaganyaan programme is still in testing. The government told Parliament in December 2026 that the first uncrewed Gaganyaan flight is targeted for January to March 2027. The first crewed flight is targeted for 2028. Treat those dates as targets, because the programme has slipped before."
+    ]
+   },
+   {
+    "heading": "Who leads at what, and what to watch next",
+    "body": [
+     "NASA leads on scale and on human spaceflight beyond Earth orbit. No other agency in this comparison runs a crewed lunar programme or funds science at the same level. ESA leads as a model of shared capability. It turns 23 national contributions into launchers, science missions and Earth observation. ISRO leads on value for money, with first-attempt success at Mars and a south pole Moon landing achieved on a fraction of NASA's budget.",
+     "The honest summary is that these agencies are not three versions of the same thing. NASA is a national agency with global reach. ESA is a partnership that trades some speed for shared strength. ISRO is a development-focused national programme now reaching for human spaceflight. They also cooperate constantly, from the space station to the Orion service module.",
+     "For a next step, read our agency guides for NASA, ESA and ISRO. Then follow two dates: the first uncrewed Gaganyaan flight in early 2027, and ESA's 2028 crew vehicle decision."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Which is bigger, NASA, ESA or ISRO?",
+    "a": "NASA is the biggest by budget, at $24.4 billion for fiscal year 2026. ESA follows with 7.68 billion euros in 2025, while India's Department of Space was allocated 13,705.63 crore rupees for 2026-27. The figures use different currencies, years and scopes, so compare scale rather than exact rank."
+   },
+   {
+    "q": "When were NASA, ESA and ISRO founded?",
+    "a": "NASA was created in the United States in 1958. ISRO was formed in India in 1969. ESA was created in 1975 by ten founding European countries. NASA is the oldest of the three."
+   },
+   {
+    "q": "Where are NASA, ESA and ISRO headquartered?",
+    "a": "NASA is headquartered in Washington, D.C., in the United States. ESA is headquartered in Paris, France. ISRO is headquartered in Bengaluru, Karnataka, in India."
+   },
+   {
+    "q": "Can ESA launch its own astronauts?",
+    "a": "No. ESA astronauts fly on partner spacecraft, today mainly SpaceX Crew Dragon and previously Russian Soyuz. In December 2026, member states voted to prepare a European crew vehicle. Reporting puts a first crewed flight in 2036."
+   },
+   {
+    "q": "Has ISRO sent astronauts to space on its own rocket?",
+    "a": "Not yet. Shubhanshu Shukla reached the International Space Station in June 2025 on a SpaceX Dragon as part of Axiom Mission 4. India's own Gaganyaan crew programme is in testing, with an uncrewed flight targeted for early 2027 and a crewed flight targeted for 2028."
+   },
+   {
+    "q": "What are the flagship missions of each agency?",
+    "a": "NASA is known for the Apollo Moon landings, the James Webb Space Telescope and Artemis. ESA is known for Ariane rockets, Rosetta, JUICE and the Orion service module. ISRO is known for Chandrayaan-3 near the lunar south pole, the Mars Orbiter Mission and Aditya-L1."
+   }
+  ],
+  "sources": [
+   {
+    "label": "NASA, 65 Years Ago: The National Aeronautics and Space Act of 1958 Creates NASA",
+    "url": "https://www.nasa.gov/history/65-years-ago-the-national-aeronautics-and-space-act-of-1958-creates-nasa/"
+   },
+   {
+    "label": "The Planetary Society, Your Guide to NASA's Budget",
+    "url": "https://www.planetary.org/space-policy/nasa-budget"
+   },
+   {
+    "label": "ESA, Europe's new Ariane 6 rocket powers into space",
+    "url": "https://www.esa.int/media-advisories/news-media/media/media-advisories/n-36-2024-europe-s-new-ariane-6-rocket-powers-into-space"
+   },
+   {
+    "label": "ESA, new Paris Headquarters media advisory, agency background",
+    "url": "https://www.esa.int/media-advisories/news-media/media/media-advisories/n-9-2023-come-and-visit-the-european-space-agency-s-new-paris-headquarters-on-21-march"
+   },
+   {
+    "label": "ISRO, Successful Launch of Axiom Mission 4 with Shubhanshu Shukla",
+    "url": "https://www.isro.gov.in/media_isro/pdf/Successful_Launch_of_Axiom_Mission.pdf"
+   },
+   {
+    "label": "Indian Express, Chandrayaan-3 first to land near Moon's south pole",
+    "url": "https://indianexpress.com/article/india/chandrayaan-3-first-to-land-near-moons-south-pole-all-eyes-on-rover-isro-says-craft-healthy-8906522/"
+   },
+   {
+    "label": "Government of India PIB, India's Space Odyssey (Mangalyaan and Aditya-L1)",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026621898801.pdf"
+   },
+   {
+    "label": "Arab News, India's human spaceflight programme tests for 2027 mission",
+    "url": "https://www.arabnews.pk/world/indias-human-spaceflight-program-clears-key-tests-for-2027-experimental-mission-3011375"
+   }
+  ],
+  "related": [
+   {
+    "label": "Space Agencies hub",
+    "href": "/space-agencies/"
+   },
+   {
+    "label": "NASA guide",
+    "href": "/space-agencies/nasa/"
+   },
+   {
+    "label": "ESA guide",
+    "href": "/space-agencies/esa/"
+   },
+   {
+    "label": "ISRO guide",
+    "href": "/space-agencies/isro/"
+   },
+   {
+    "label": "Artemis missions",
+    "href": "/space-missions/artemis/"
+   }
+  ]
+ },
+ {
+  "slug": "how-long-can-astronauts-stay-in-space",
+  "title": "How Long Can Astronauts Stay in Space? Records Explained",
+  "cat": "Astronauts",
+  "date": "2026-12-31",
+  "summary": "The longest single spaceflight lasted 437 days. See the single, cumulative, United States and women's records, and why crews rotate at six months.",
+  "primaryKeyword": "how long can astronauts stay in space",
+  "image": {
+   "src": "https://images-assets.nasa.gov/image/iss068e017867/iss068e017867~large.jpg",
+   "title": "Frank Rubio in the cupola of the International Space Station",
+   "credit": "NASA, Frank Rubio",
+   "date": "2022-10-01",
+   "alt": "NASA astronaut Frank Rubio pictured inside the cupola window of the International Space Station above Earth",
+   "caption": "NASA astronaut Frank Rubio inside the cupola on 1 October 2022, early in the 371-day mission that set the United States single-flight record. The station was about 263 miles, roughly 423 kilometres, above southeastern England. Credit: NASA, Frank Rubio."
+  },
+  "keyFacts": [
+   [
+    "Longest single flight",
+    "Valeri Polyakov, Russia, 437 days aboard Mir, 8 January 1994 to 22 March 1995"
+   ],
+   [
+    "Most time in space overall",
+    "Oleg Kononenko, Russia, 1,111 days across five missions, completed 23 September 2024"
+   ],
+   [
+    "Longest United States single flight",
+    "Frank Rubio, 371 days aboard the International Space Station, 2022 to 2023"
+   ],
+   [
+    "Longest single flight by a woman",
+    "Christina Koch, United States, 328 days, 14 March 2019 to 6 February 2020"
+   ],
+   [
+    "Typical station rotation",
+    "About six months, roughly 180 days"
+   ],
+   [
+    "Sunrises per day on the station",
+    "About 16, because the station orbits Earth roughly every 90 minutes"
+   ]
+  ],
+  "sections": [
+   {
+    "heading": "Quick answer: 437 days is the proven limit so far",
+    "body": [
+     "The longest anyone has stayed in space on one flight is 437 days. Russian doctor and cosmonaut Valeri Polyakov spent that time aboard the Mir station. He flew from 8 January 1994 to 22 March 1995, and nobody has beaten it since. That is the honest answer to how long astronauts can stay in space, because it is the longest stay actually demonstrated.",
+     "Most astronauts stay far less. A typical mission to the International Space Station lasts about six months, roughly 180 days, whether the astronaut is American, European, Japanese, Canadian or Russian. Longer stays happen for research or when plans change, and they teach doctors what a Mars crew would face.",
+     "Records in this article are labelled by country, and distances use both kilometres and miles. Record figures were checked against NASA, Guinness World Records and spaceflight reporting on 31 December 2026."
+    ]
+   },
+   {
+    "heading": "The records at a glance",
+    "body": [
+     "Two different clocks cause most confusion. A single-flight record counts one unbroken trip. A cumulative record adds up every trip in a career. The table keeps them separate."
+    ],
+    "table": {
+     "head": [
+      "Record",
+      "Holder and country",
+      "Time in space",
+      "When and where"
+     ],
+     "rows": [
+      [
+       "Longest single flight",
+       "Valeri Polyakov, Russia",
+       "437 days",
+       "1994 to 1995, Mir station"
+      ],
+      [
+       "Most time overall",
+       "Oleg Kononenko, Russia",
+       "1,111 days over five flights",
+       "2008 to 2024, International Space Station"
+      ],
+      [
+       "Longest single stay on the ISS",
+       "Oleg Kononenko and Nikolai Chub, Russia",
+       "374 days",
+       "2023 to 2024"
+      ],
+      [
+       "Longest United States single flight",
+       "Frank Rubio, United States",
+       "371 days",
+       "2022 to 2023, International Space Station"
+      ],
+      [
+       "Longest single flight by a woman",
+       "Christina Koch, United States",
+       "328 days",
+       "2019 to 2020, International Space Station"
+      ],
+      [
+       "Typical rotation",
+       "Station crews, all partner countries",
+       "About 180 days",
+       "Standard expedition planning"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "Valeri Polyakov and the 437-day flight",
+    "body": [
+     "Polyakov was a physician who volunteered to test his own body. He wanted to learn whether a person could stay healthy and effective for the length of a Mars mission. He launched on Soyuz TM-18 on 8 January 1994 and lived aboard Mir through three visiting crews. He landed in Kazakhstan on 22 March 1995. Guinness World Records gives the flight as 437 days, 17 hours and 58 minutes.",
+     "The scale is hard to picture, so here is a worked example. The International Space Station orbits Earth about 16 times a day, and Mir flew a similar low orbit. Using 16 orbits per day as the stated assumption, 437 days multiplied by 16 gives about 6,992 orbits. Reported counts put Polyakov at just over 7,000 circuits of Earth, which matches the estimate once the exact orbit rate is used. He also saw roughly 16 sunrises a day, or close to 7,000 sunrises in one trip.",
+     "Polyakov proved that a trained person can live and work in weightlessness for well over a year. He did not prove that anyone can stay forever. His flight was planned, supplied from Earth and flown inside Earth's magnetic shield, which a Mars crew would leave behind."
+    ]
+   },
+   {
+    "heading": "Cumulative records: Kononenko's 1,111 days",
+    "body": [
+     "Oleg Kononenko of Russia holds the career record. He returned to Earth on 23 September 2024 with 1,111 days in space across five long missions to the International Space Station. He passed Gennady Padalka's previous record of 878 days on 4 February 2024. He then became the first person to reach 900, 1,000 and 1,100 cumulative days.",
+     "His final mission also set the station record. Kononenko and Nikolai Chub stayed 374 days on that one flight, the longest single stay aboard the International Space Station. Even that is 63 days short of Polyakov's Mir record, which shows how far ahead the 1994 to 1995 flight still sits."
+    ]
+   },
+   {
+    "heading": "United States and women's records: Rubio and Koch",
+    "body": [
+     "Frank Rubio holds the United States single-flight record at 371 days. He launched on 21 September 2022 expecting a six-month mission. A coolant leak disabled the Soyuz spacecraft meant to bring his crew home, so the stay stretched past a year. NASA reports that Rubio completed about 5,936 orbits and travelled more than 157 million miles, about 253 million kilometres, before landing on 27 September 2023.",
+     "Christina Koch holds the women's single-flight record at 328 days. She launched on 14 March 2019 and landed on 6 February 2020, after NASA extended her mission to gather long-duration health data on a woman. NASA counts 5,248 orbits for Koch, a journey of 139 million miles, roughly 224 million kilometres. Dividing 5,248 orbits by 328 days gives exactly 16 orbits per day, which confirms the worked example above. Koch later flew around the Moon on Artemis II in April 2026, taking her career total to 338 days.",
+     "Scott Kelly's 340-day mission in 2015 to 2016 remains famous for the twin study. It compared Scott in orbit with his identical twin Mark on Earth. It is no longer the United States record, but it still shapes how doctors judge year-long flight."
+    ]
+   },
+   {
+    "heading": "Why crews rotate at about six months",
+    "body": [
+     "Six months is a balance, not a wall. It is long enough to do serious science and short enough to limit harm, cost and risk. The body changes quickly without gravity, and every extra month adds to the load.",
+     "Bones lose mineral because they no longer carry weight. NASA research commonly cited in medical reporting puts the loss at about 1 to 1.5 percent of bone density per month in weight-bearing bones. As a rough worked example, six months at that rate gives about 6 to 9 percent before exercise and medicine slow it down. Muscles weaken in the same way, especially in the legs and back, so station crews exercise for hours each day.",
+     "Fluids shift toward the head in the first days, causing puffy faces and pressure changes that can affect vision. Some long-duration astronauts develop eye changes that doctors monitor closely. The heart and blood pressure reflexes adapt to weightlessness, which is why returning crews can feel faint when they stand. Radiation exposure also builds with time, and the station's 90-minute orbit scrambles sleep with about 16 sunrises and sunsets a day.",
+     "Planning matters as much as medicine. Crew vehicles, food, water recycling, spare parts and rescue options are all sized around rotations. A six-month rhythm keeps fresh crews arriving, spreads flight opportunities across partner countries and limits how long any one person absorbs risk. Year-long missions are flown deliberately, for research, not as the default."
+    ],
+    "bullets": [
+     "Bone and muscle loss grow with time, even with daily exercise.",
+     "Vision, heart and immune changes need monitoring on long flights.",
+     "Radiation dose and sleep disruption add up month by month.",
+     "Spacecraft, supplies and rescue planning favour regular rotation."
+    ]
+   },
+   {
+    "heading": "Could someone stay longer than 437 days?",
+    "body": [
+     "Probably, but nobody has shown it yet, and the science is not settled. Polyakov showed that 14 and a half months in low Earth orbit is survivable and productive. A Mars round trip would keep a crew away from Earth far longer than a station rotation, with no quick return and no resupply. That is why agencies keep flying year-long station missions and studying the results before committing people to deep space.",
+     "The fair conclusion is simple. Humans have proven they can stay in space for 437 days in one flight and 1,111 days across a career. Six months remains the working standard because it protects health while the evidence for longer stays is gathered. For daily life aboard the station, read our guide to how astronauts live in space. Then explore the Astronauts hub for the people behind these records."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "How long can astronauts stay in space?",
+    "a": "The longest proven stay is 437 days on one flight, by Valeri Polyakov aboard Mir in 1994 to 1995. Typical station missions last about six months. Longer stays are possible in principle, but health effects and logistics keep rotations shorter."
+   },
+   {
+    "q": "Who has spent the most time in space overall?",
+    "a": "Oleg Kononenko of Russia, with 1,111 days across five missions. He completed that total on 23 September 2024 and is the first person to pass 1,000 cumulative days in space."
+   },
+   {
+    "q": "What is the longest single spaceflight by an American?",
+    "a": "Frank Rubio spent 371 days aboard the International Space Station from September 2022 to September 2023. His planned six-month mission was extended after a coolant leak disabled his return spacecraft."
+   },
+   {
+    "q": "What is the longest single spaceflight by a woman?",
+    "a": "Christina Koch spent 328 days in space from 14 March 2019 to 6 February 2020. NASA extended her mission to study long-duration effects, and she completed 5,248 orbits of Earth."
+   },
+   {
+    "q": "Why do astronauts usually stay only six months?",
+    "a": "Six months balances science against health and logistics. Bone and muscle loss, vision changes, radiation dose and sleep disruption all grow with time, and spacecraft and supplies are planned around regular crew rotation."
+   },
+   {
+    "q": "What happens to the body during a long stay in space?",
+    "a": "Bones lose about 1 to 1.5 percent of density per month without countermeasures, muscles weaken, fluids shift toward the head and vision can change. Daily exercise, medical monitoring and a careful return to gravity reduce the harm."
+   }
+  ],
+  "sources": [
+   {
+    "label": "Guinness World Records, Longest manned spaceflight (Valeri Polyakov)",
+    "url": "https://www.guinnessworldrecords.com/world-records/66119-longest-manned-spaceflight"
+   },
+   {
+    "label": "NASA, Record-Setting NASA Astronaut, Crewmates Return from Space Mission (Frank Rubio)",
+    "url": "https://www.nasa.gov/news-release/record-setting-nasa-astronaut-crewmates-return-from-space-mission/"
+   },
+   {
+    "label": "NASA, Christina Koch Completes 328-Day Mission in Space",
+    "url": "https://www.nasa.gov/blogs/spacestation/2020/02/06/christina-koch-completes-328-day-mission-in-space/"
+   },
+   {
+    "label": "Spaceflight Now, Soyuz brings two cosmonauts, NASA astronaut back after record-setting mission (Kononenko)",
+    "url": "https://spaceflightnow.com/2024/09/23/soyuz-brings-two-cosmonauts-nasa-astronaut-back-to-earth-after-record-setting-mission/"
+   },
+   {
+    "label": "NASA, The International Space Station Marks 25 Years of Continuous Human Presence",
+    "url": "https://www.nasa.gov/centers-and-facilities/johnson/the-international-space-station-marks-25-years-of-continuous-human-presence"
+   },
+   {
+    "label": "Discover Magazine, How Long-Term Space Travel Wears Down an Astronaut's Mind and Body",
+    "url": "https://www.discovermagazine.com/how-long-term-space-travel-wears-down-an-astronauts-mind-and-body-47192"
+   },
+   {
+    "label": "Space.com, Boeing Starliner astronauts and spaceflight duration records",
+    "url": "https://www.space.com/boeing-starliner-astronauts-will-spend-at-least-240-days-stuck-in-space-is-that-a-new-record?fwa"
+   }
+  ],
+  "related": [
+   {
+    "label": "Astronauts hub",
+    "href": "/astronauts/"
+   },
+   {
+    "label": "How astronauts live in space",
+    "href": "/articles/how-astronauts-live-in-space/"
+   },
+   {
+    "label": "International Space Station",
+    "href": "/space-missions/iss/"
+   },
+   {
+    "label": "Space stations",
+    "href": "/space-stations/"
+   },
+   {
+    "label": "Glossary",
+    "href": "/glossary/"
+   }
+  ]
+ },
+ {
+  "slug": "starship-vs-saturn-v",
+  "title": "Starship vs Saturn V: Size, Thrust and Payload Compared",
+  "cat": "Spacecraft and Rockets",
+  "date": "2026-12-31",
+  "summary": "Starship is taller and far more powerful than Saturn V, but Saturn V still holds the proven payload record. Compare size, thrust and reuse.",
+  "primaryKeyword": "starship vs saturn v",
+  "image": {
+   "src": "https://images-assets.nasa.gov/image/6900540/6900540~medium.jpg",
+   "title": "Apollo 11 Saturn V launch, 16 July 1969",
+   "credit": "NASA Marshall Space Flight Center (MSFC), NASA Image Library 6900540",
+   "date": "1969-07-16",
+   "alt": "Apollo 11 Saturn V rocket lifting off from Kennedy Space Center in Florida on 16 July 1969",
+   "caption": "The Saturn V that launched Apollo 11 lifts off from Launch Complex 39 in Florida on 16 July 1969. Credit: NASA MSFC, NASA Image Library 6900540."
+  },
+  "keyFacts": [
+   [
+    "Taller rocket",
+    "Starship, 124 m (407 ft) vs 111 m (363 ft)"
+   ],
+   [
+    "More liftoff thrust",
+    "Starship, 18.1 million lbf vs 7.6 million lbf"
+   ],
+   [
+    "Proven LEO payload",
+    "Saturn V, about 118,000 kg flown"
+   ],
+   [
+    "Starship LEO payload",
+    "100+ tonnes, a design target"
+   ],
+   [
+    "Reuse",
+    "Starship designed for full reuse; Saturn V expendable"
+   ],
+   [
+    "First flights",
+    "Saturn V 1967; Starship full stack 2023"
+   ]
+  ],
+  "sections": [
+   {
+    "heading": "Quick answer: which rocket is bigger and stronger?",
+    "body": [
+     "Starship is the taller and more powerful rocket. SpaceX lists the full Starship system at 124 metres (407 feet) tall, with 18.1 million pounds-force of liftoff thrust from its Super Heavy booster. NASA lists Saturn V at 111 metres (363 feet) tall, with 7.6 million pounds-force of thrust at launch. Both rockets were built in the United States. Starship is developed and launched from Starbase in Texas, with Florida launch preparations also under way. Saturn V was developed under NASA Marshall Space Flight Center in Alabama, with stages built in places including New Orleans, Louisiana, and launches from Kennedy Space Center in Florida.",
+     "Payload is where the story flips. Saturn V actually flew about 118,000 kilograms (130 US tons) to Earth orbit. Starship is designed to carry more than 100 metric tonnes to orbit while both stages are recovered. That is a design target, not yet a proven maximum load. So Starship wins on size, thrust and reuse. Saturn V still wins on proven payload and on missions completed. Figures in this article were checked against SpaceX and NASA pages on 31 December 2026."
+    ]
+   },
+   {
+    "heading": "Starship vs Saturn V at a glance",
+    "body": [
+     "The table below compares the current published Starship design with NASA figures for Saturn V. Read the payload row with care. One number was flown many times. The other is a target for a rocket still in flight testing. Units are metric first, with imperial units in brackets, for readers in the United States and worldwide."
+    ],
+    "table": {
+     "head": [
+      "Specification",
+      "Starship with Super Heavy",
+      "Saturn V"
+     ],
+     "rows": [
+      [
+       "Height",
+       "124 m (407 ft)",
+       "111 m (363 ft)"
+      ],
+      [
+       "Diameter",
+       "9 m (29.5 ft)",
+       "10.1 m (33 ft), first stage"
+      ],
+      [
+       "Liftoff thrust",
+       "18.1 million lbf (8,240 tf)",
+       "7.6 million lbf (34.5 MN)"
+      ],
+      [
+       "Payload to low Earth orbit",
+       "100+ t, design target, fully reusable",
+       "About 118,000 kg, flown, expendable"
+      ],
+      [
+       "Payload toward the Moon",
+       "Needs refuelling in orbit first",
+       "About 43,500 kg, flown"
+      ],
+      [
+       "First-stage engines",
+       "33 Raptor, methane and oxygen",
+       "5 F-1, kerosene and oxygen"
+      ],
+      [
+       "Upper-stage engines",
+       "6 Raptor (3 sea-level, 3 vacuum)",
+       "J-2 engines on upper stages"
+      ],
+      [
+       "Reusability",
+       "Both stages designed to return and fly again",
+       "None. Stages were discarded"
+      ],
+      [
+       "First flight",
+       "20 April 2023, full stack test",
+       "9 November 1967, Apollo 4"
+      ],
+      [
+       "Status in Dec 2026",
+       "Flight testing, design still evolving",
+       "Retired after Skylab launch in 1973"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "Size, thrust and engines",
+    "body": [
+     "Starship stands about 13 metres (44 feet) taller than Saturn V. That is roughly the height of a four-storey building added on top. Yet Saturn V was wider. Its first stage measured 10.1 metres (33 feet) across. Starship measures 9 metres (29.5 feet) across from booster to ship. The shapes reflect different jobs. Saturn V was a three-stage rocket built for one mission type, sending Apollo crews to the Moon. Starship is a two-stage system. The Super Heavy booster is 72 metres (236 feet) tall. The Starship upper stage and spacecraft is 52 metres (171 feet) tall.",
+     "Mass tells a similar story of scale. NASA says a fully fuelled Saturn V weighed 2.8 million kilograms (6.2 million pounds). SpaceX lists propellant capacity alone at 3,650 tonnes in Super Heavy and 1,600 tonnes in the ship. Added together, that is 5,250 tonnes of propellant capacity before counting tanks, engines or payload. Do not treat that sum as liftoff mass. It is capacity, not a weighed launch figure. It still shows why Starship needs so much more thrust just to leave the pad.",
+     "Super Heavy uses 33 Raptor engines burning liquid methane and liquid oxygen. SpaceX lists their combined thrust at 8,240 tonne-force, or 18.1 million pounds-force. Saturn V used five F-1 engines in its first stage, burning refined kerosene and liquid oxygen. NASA puts liftoff thrust at 34.5 million newtons, or 7.6 million pounds-force. Starship therefore lifts off with well over twice the thrust of Saturn V."
+    ]
+   },
+   {
+    "heading": "Worked example: thrust ratio and payload fraction",
+    "body": [
+     "Here is a simple check you can repeat with the published figures. First, the thrust ratio. Divide Starship liftoff thrust by Saturn V liftoff thrust: 18.1 divided by 7.6 equals about 2.38. So Starship has roughly 2.4 times the liftoff thrust. That matches the plain reading of the table.",
+     "Second, payload fraction for Saturn V. Divide payload to Earth orbit by liftoff mass: 118,000 kg divided by 2,800,000 kg equals about 0.042, or 4.2 percent. In other words, about 4 kilograms in every 100 kilograms on the pad reached orbit as payload. The rest was mostly propellant, tanks and engines. We do not run the same sum for Starship here. SpaceX publishes a 100+ tonne payload target and propellant capacities, but this article did not verify a single official liftoff mass for the current version. Mixing a target payload with an estimated mass would give a false sense of precision. The honest label matters more than a neat number."
+    ]
+   },
+   {
+    "heading": "Payload: proven record vs design target",
+    "body": [
+     "Saturn V could launch about 118,000 kilograms into Earth orbit, NASA says, and about 43,500 kilograms toward the Moon. It did this 13 times between 1967 and 1973, including the Apollo Moon missions and the Skylab space station launch. No crew or payload was lost on a Saturn V flight, although Apollo 13 was saved by the spacecraft after an explosion in the service module, not by the rocket.",
+     "Starship is designed to carry more than 100 metric tonnes to orbit in a fully reusable configuration, SpaceX says. For the Moon, SpaceX plans to refill Starship with tanker vehicles in low Earth orbit before it departs. That refuelling step is central to the Artemis lunar lander version. It is also unproven at full scale. As of December 2026, Starship remains in flight testing. SpaceX reported that Flight 16, launched from Starbase, Texas on 21 December 2026, returned both booster and ship for a tower catch. Treat that as a company-reported test result, checked on 31 December 2026. It is a major reuse milestone if confirmed in detail. It is not yet routine cargo service, and it does not by itself prove the 100+ tonne payload target."
+    ]
+   },
+   {
+    "heading": "Reuse, and where each rocket was built",
+    "body": [
+     "Every Saturn V was used once. Its first and second stages fell into the Atlantic Ocean. Third stages were sent into solar orbit or crashed into the Moon on some missions. The rocket was superb at its job and far too costly to keep flying after Apollo ended. Reuse was never part of the design.",
+     "Locality matters for both programmes. Saturn V development was assigned to Marshall Space Flight Center in Huntsville, Alabama, with launch responsibility at Kennedy Space Center in Florida. Boeing built the first stage at the Michoud Assembly Facility in New Orleans, Louisiana. Stages travelled by barge and aircraft to Florida for stacking in the Vehicle Assembly Building. That spread of work across states was deliberate in the Apollo era, and it shaped the United States aerospace industry.",
+     "Starship is far more concentrated. SpaceX says development, manufacturing, testing and launch take place at Starbase in Texas. The company is also preparing Starship operations in Florida, including work at its Cape launch site. A Texas-built rocket launching from Florida would echo the Apollo pattern in one way. Heavy hardware still moves to the coast. The difference is ownership and pace. One company designs, builds and flies Starship, and changes the design between test flights. Saturn V changed little once Apollo flights began, because crew safety demanded a stable design."
+    ]
+   },
+   {
+    "heading": "Bottom line for readers",
+    "body": [
+     "Choose your winner by the question you ask. Tallest and most powerful rocket ever flown: Starship. Most payload actually delivered to orbit, and the only rocket to send people to the Moon: Saturn V. Most important idea for the future: full reuse, if Starship can repeat it safely with heavy payloads. That is the real contest. It is not height for its own sake. It is whether a reusable super-heavy rocket can make large payloads routine. Until Starship flies heavy cargo again and again, Saturn V keeps the proven record, and Starship keeps the potential."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Is Starship bigger than Saturn V?",
+    "a": "Yes, in height and thrust. Starship is 124 m (407 ft) tall with 18.1 million lbf of thrust. Saturn V was 111 m (363 ft) tall with 7.6 million lbf. Saturn V was wider, at 10.1 m against 9 m."
+   },
+   {
+    "q": "How much payload could Saturn V carry to orbit?",
+    "a": "About 118,000 kg (130 US tons) to Earth orbit, according to NASA. It could send about 43,500 kg toward the Moon. Both figures were demonstrated in flight."
+   },
+   {
+    "q": "How much payload will Starship carry?",
+    "a": "SpaceX designs Starship to carry more than 100 metric tonnes to orbit while fully reusable. That is a design target. It had not been proven as a maximum delivered load as of December 2026."
+   },
+   {
+    "q": "How many engines do Starship and Saturn V have?",
+    "a": "Super Heavy has 33 Raptor engines and the Starship upper stage has 6. Saturn V had 5 F-1 engines in its first stage, with J-2 engines in its upper stages."
+   },
+   {
+    "q": "When did each rocket first fly?",
+    "a": "Saturn V first flew on 9 November 1967 as Apollo 4. The full Starship stack first flew on 20 April 2023 from Starbase, Texas."
+   },
+   {
+    "q": "Was Saturn V reusable?",
+    "a": "No. Every Saturn V stage was discarded after use. Starship is designed so both stages return and fly again, which is the central difference between the two systems."
+   }
+  ],
+  "sources": [
+   {
+    "label": "SpaceX, Starship vehicle page, checked 31 Dec 2026",
+    "url": "https://www.spacex.com/vehicles/starship"
+   },
+   {
+    "label": "NASA, What Was the Saturn V?",
+    "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-was-the-saturn-v"
+   },
+   {
+    "label": "SpaceX, Starship Flight 16, December 2026",
+    "url": "https://www.spacex.com/launches/starship-flight-16"
+   },
+   {
+    "label": "US National Park Service, Saturn V Launch Vehicle",
+    "url": "https://www.nps.gov/articles/saturn-v-launch-vehicle.htm?size=32&stub=1&reqid=1732854801569684-14854617659276554086-balancer-l7leveler-kubr-yp-sas-53-BAL"
+   }
+  ],
+  "related": [
+   {
+    "label": "Rockets hub",
+    "href": "/rockets/"
+   },
+   {
+    "label": "Spacecraft hub",
+    "href": "/spacecraft/"
+   },
+   {
+    "label": "Starship mission page",
+    "href": "/space-missions/starship/"
+   },
+   {
+    "label": "Apollo mission page",
+    "href": "/space-missions/apollo/"
+   },
+   {
+    "label": "Space glossary",
+    "href": "/glossary/"
+   }
+  ]
+ },
+ {
+  "slug": "when-will-the-iss-be-retired",
+  "title": "When Will the ISS Be Retired? The Deorbit Plan Explained",
+  "cat": "Satellites and Space Stations",
+  "date": "2026-12-31",
+  "summary": "NASA plans to operate the ISS through 2030, then deorbit it into the remote South Pacific. Here is the vehicle, timeline and what replaces it.",
+  "primaryKeyword": "when will the iss be retired",
+  "image": {
+   "src": "https://images-assets.nasa.gov/image/iss073e0427628/iss073e0427628~medium.jpg",
+   "title": "SpaceX Dragon docked to the International Space Station, 8 August 2025",
+   "credit": "NASA Johnson Space Center (JSC), NASA Image Library iss073e0427628",
+   "date": "2025-08-08",
+   "alt": "SpaceX Dragon crew spacecraft docked to the Harmony module of the International Space Station in Earth orbit",
+   "caption": "A SpaceX Dragon docked to the Harmony module of the International Space Station on 8 August 2025. Credit: NASA JSC, NASA Image Library iss073e0427628."
+  },
+  "keyFacts": [
+   [
+    "Planned end of operations",
+    "Through 2030"
+   ],
+   [
+    "Deorbit timing",
+    "End of 2030 or early 2031, planned"
+   ],
+   [
+    "Deorbit vehicle",
+    "US Deorbit Vehicle, built by SpaceX"
+   ],
+   [
+    "Contract value",
+    "Up to $843 million, awarded June 2024"
+   ],
+   [
+    "Target area",
+    "Remote South Pacific Ocean"
+   ],
+   [
+    "Station altitude today",
+    "About 415 km (257 miles)"
+   ]
+  ],
+  "sections": [
+   {
+    "heading": "Quick answer: the ISS retires after 2030",
+    "body": [
+     "NASA plans to operate the International Space Station through 2030. After that, the station will be brought down in a controlled deorbit, targeted at a remote, unpopulated area of the South Pacific Ocean. Current planning points to the final re-entry at the end of 2030 or in early 2031. That date is a plan, not a guarantee. It depends on station health, partner decisions and the readiness of replacement stations.",
+     "The target locality is the South Pacific Ocean, in the broad region around Point Nemo, the point in the ocean farthest from land. NASA documents describe an uninhabited South Pacific footprint of 6,000 kilometres (3,728 miles) or less. They do not promise a splashdown on one exact coordinate. This article uses metric units first, with imperial units in brackets. Figures were checked against NASA pages and contract reporting on 31 December 2026. Space Explorer is an independent publication. It is not part of NASA or ESA."
+    ]
+   },
+   {
+    "heading": "The retirement timeline at a glance",
+    "body": [
+     "The table below separates what is committed, what is contracted and what is still a planning estimate. That distinction matters. A contract to build a vehicle is firmer than a target year. A target year can move if the station stays healthy and partners agree."
+    ],
+    "table": {
+     "head": [
+      "Milestone",
+      "Planned timing",
+      "Status"
+     ],
+     "rows": [
+      [
+       "Partner operations commitment",
+       "Through 2030 for US, Japan, Canada and ESA countries",
+       "Committed; Russia committed through at least 2028 in NASA fact sheet"
+      ],
+      [
+       "US Deorbit Vehicle contract",
+       "Awarded 26 June 2024 to SpaceX",
+       "Contracted, up to $843 million"
+      ],
+      [
+       "Deorbit vehicle delivery",
+       "Desired 1 Aug 2028, required 1 May 2029 in procurement",
+       "Planned, dates from NASA fact sheet"
+      ],
+      [
+       "Altitude lowering",
+       "Natural decay plus burns using current propulsion",
+       "Planned approach"
+      ],
+      [
+       "Final crew departure",
+       "Before the final re-entry burn",
+       "Planned; exact date not fixed here"
+      ],
+      [
+       "Controlled deorbit",
+       "End of 2030 or early 2031",
+       "Planned, subject to review"
+      ],
+      [
+       "Debris target",
+       "South Pacific footprint 6,000 km or less",
+       "NASA target area"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "Why retire it, and the vehicle built to do it",
+    "body": [
+     "Age is the core reason. The first station pieces, Zarya and Unity, launched in 1998. NASA says the primary structure, including modules, radiators and trusses, was designed for a 30-year structural life in low Earth orbit. In 2030 those first elements will have been in orbit for 32 years. Dockings, undockings and daily heating and cooling cycles load the structure over time. NASA and its partners run structural analyses and report margin to fly through at least 2030. The primary structure cannot be repaired or replaced in any practical way.",
+     "NASA selected SpaceX in June 2024 to develop and deliver the United States Deorbit Vehicle, known as the USDV. The contract has a total potential value of $843 million. SpaceX builds the vehicle. NASA takes ownership after development and operates it for the deorbit mission. The launch rocket is bought separately, so the $843 million does not include the ride to orbit.",
+     "The design is based on the Dragon spacecraft, with an enlarged trunk section. NASA and SpaceX briefings in July 2024 described 46 Draco thrusters, with 30 in the trunk for the main deorbit manoeuvres. The vehicle carries about six times the usable propellant of a standard Dragon. That extra propellant is the point. The station is the largest single structure ever built in space, with a mass of more than 430,000 kilograms (945,000 pounds). Guiding it down safely takes far more push than a normal cargo ship can provide. Earlier studies looked at using up to three Russian Progress spacecraft. Partners concluded a new or modified vehicle was needed for enough control margin."
+    ]
+   },
+   {
+    "heading": "How the deorbit happens: worked example included",
+    "body": [
+     "NASA describes three linked steps. First, natural orbital decay. The station flies at about 415 kilometres (257 miles), where thin air still creates drag. Without reboosts, NASA estimates it would re-enter on its own in roughly one to two years, depending on solar activity. Second, operators intentionally lower the altitude, likely using current propulsive elements, while drag does as much work as possible. Third, after the crew has returned to Earth, the deorbit vehicle performs the final re-entry manoeuvre. Small burns line up the ground track. Then a large burn sets the entry path so surviving debris falls inside the target footprint.",
+     "Try the altitude arithmetic first. The station operates near 415 kilometres. Briefings described the deorbit vehicle doing its critical work as the station comes down toward roughly 220 kilometres. The drop is 415 minus 220, which equals 195 kilometres. As an illustration only, spread over 18 months that averages about 10.8 kilometres per month. That average is not a NASA schedule. Real lowering will be uneven, because drag grows as altitude falls and burns are timed for targeting, not for a steady rate.",
+     "Now compare push. NASA puts a controlled deorbit at about 57 metres per second of delta-V, meaning change in velocity. Boosting the station to a 100-year orbit would take about 120 to 140 metres per second. A greater than 10,000-year orbit would take about 760 metres per second. Divide 760 by 57 and you get about 13.3. Preserving the station in a very high orbit would need roughly thirteen times the velocity change of bringing it down, plus new tanker vehicles that do not exist. That arithmetic is a large part of why deorbit won."
+    ]
+   },
+   {
+    "heading": "Point Nemo, the South Pacific target and the modules",
+    "body": [
+     "Point Nemo is the oceanic pole of inaccessibility, at about 48 degrees 52.6 minutes south and 123 degrees 23.6 minutes west. It sits about 2,688 kilometres (1,670 miles) from the nearest land in every direction. The nearest points are Ducie Island in the Pitcairn Islands, Motu Nui near Easter Island, and Maher Island off Antarctica. All are uninhabited. The wider area is often called the spacecraft cemetery. Since 1971, agencies have guided nearly 300 retired spacecraft into this remote ocean region, including the Russian Mir station in 2001.",
+     "Be precise about the claim. NASA targets an uninhabited region of the South Pacific Ocean, with a debris footprint of 6,000 kilometres or less. News reports often shorten that to Point Nemo. The footprint is a long ocean corridor, not a pin on a map. The goal is that any surviving fragments land far from people, ships and land. Most of the station should never reach the water at all.",
+     "NASA expects breakup in three stages, based on how Mir and Skylab came apart. Solar arrays and radiators separate first. Then intact modules and truss segments break away. Finally, individual modules fragment and the truss loses structural integrity. Module skins melt, exposing internal hardware to rapid heating. Most hardware should burn up or vaporise. Denser or heat-resistant parts, such as some truss sections, are expected to survive and splash down in the target ocean area."
+    ]
+   },
+   {
+    "heading": "Partner countries and what comes next",
+    "body": [
+     "Five agencies share responsibility for the station: NASA for the United States, ESA for participating European countries, JAXA for Japan, CSA for Canada and Roscosmos for Russia. Each locality keeps its own commitment. A NASA fact sheet states the United States, Japan, Canada and ESA participating countries committed through 2030, while Russia committed through at least 2028. Later reporting in 2026 described discussion of extending support, but readers should treat any change as confirmed only when the agencies state it plainly.",
+     "Two kinds of successor are already visible. China's Tiangong station, built from three modules launched in 2021 and 2022, is operating in low Earth orbit now. It is much smaller than the ISS and is not an ISS partner project. Separately, NASA is supporting United States commercial stations. Axiom Space has a contract for a habitable module attached to the ISS, meant to become a free-flying station before ISS retirement. Blue Origin and Starlab Space are developing commercial stations designed to go directly into orbit. NASA plans for commercial stations to be ready before deorbit, to avoid a gap in services. Whether they are ready on time is the biggest open question in the whole transition."
+    ]
+   },
+   {
+    "heading": "Bottom line: a planned end, with a decision still ahead",
+    "body": [
+     "Operations through 2030 are committed by most partners. The deorbit vehicle is contracted and being built. The South Pacific target and controlled re-entry method are settled in NASA planning. The exact final date, end of 2030 or early 2031, can still be reviewed as station health and commercial station readiness become clearer. If replacements slip, pressure to extend will grow. If the structure ages faster, safety argues the other way. Either way, the station will not fall at random. Its end is being engineered with the same care as its beginning."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "When will the ISS be retired?",
+    "a": "NASA plans to operate the ISS through 2030, then deorbit it at the end of 2030 or in early 2031. The exact date is a plan and can be reviewed."
+   },
+   {
+    "q": "Who will bring the ISS down?",
+    "a": "SpaceX is building the US Deorbit Vehicle under a NASA contract worth up to $843 million, awarded in June 2024. NASA will own and operate the vehicle."
+   },
+   {
+    "q": "Where will the ISS crash?",
+    "a": "Surviving debris is targeted at a remote, unpopulated area of the South Pacific Ocean, in the broad region around Point Nemo, with a footprint of 6,000 km or less."
+   },
+   {
+    "q": "Will the whole ISS burn up?",
+    "a": "Most hardware is expected to burn up during re-entry. Denser parts, such as some truss sections, are expected to survive and splash down in the target ocean area."
+   },
+   {
+    "q": "Why can the ISS not stay in orbit forever?",
+    "a": "Its primary structure was designed for about 30 years, and drag at 415 km would bring it down uncontrolled in roughly one to two years without reboosts. A controlled deorbit is safer."
+   },
+   {
+    "q": "What replaces the ISS?",
+    "a": "China's Tiangong station is already operating. NASA is also supporting US commercial stations from companies including Axiom Space, Blue Origin and Starlab Space, planned before ISS deorbit."
+   }
+  ],
+  "sources": [
+   {
+    "label": "NASA, International Space Station Transition Plan FAQ, updated 18 July 2024",
+    "url": "https://www.nasa.gov/faqs-the-international-space-station-transition-plan/"
+   },
+   {
+    "label": "NASA, US Deorbit Vehicle fact sheet (PDF)",
+    "url": "https://www.nasa.gov/wp-content/uploads/2025/06/usdv-vignette-op.pdf?emrc=686c5369b95f2"
+   },
+   {
+    "label": "NASA, Commercial Space Stations",
+    "url": "https://www.nasa.gov/humans-in-space/commercial-space/commercial-space-stations"
+   },
+   {
+    "label": "SpaceNews, NASA awards SpaceX contract for space station deorbit vehicle, June 2024",
+    "url": "https://spacenews.com/nasa-awards-spacex-contract-for-space-station-deorbit-vehicle/"
+   },
+   {
+    "label": "Encyclopaedia Britannica, Oceanic pole of inaccessibility (Point Nemo)",
+    "url": "https://www.britannica.com/place/oceanic-pole-of-inaccessibility"
+   },
+   {
+    "label": "Space.com, China's space station Tiangong guide",
+    "url": "https://www.space.com/tiangong-space-station"
+   }
+  ],
+  "related": [
+   {
+    "label": "Space stations hub",
+    "href": "/space-stations/"
+   },
+   {
+    "label": "Satellites hub",
+    "href": "/satellites/"
+   },
+   {
+    "label": "ISS mission page",
+    "href": "/space-missions/iss/"
+   },
+   {
+    "label": "Tiangong mission page",
+    "href": "/space-missions/tiangong/"
+   },
+   {
+    "label": "How astronauts live in space",
+    "href": "/articles/how-astronauts-live-in-space/"
+   }
+  ]
+ },
+ {
+  "slug": "how-does-ion-propulsion-work",
+  "title": "How Does Ion Propulsion Work? Dawn, Psyche and Beyond",
+  "cat": "Space Technology",
+  "date": "2026-12-31",
+  "summary": "Ion propulsion uses electricity to fire xenon ions out fast, giving tiny thrust for years. Dawn and Psyche show why that trade wins in deep space.",
+  "primaryKeyword": "how does ion propulsion work",
+  "image": {
+   "src": "https://images-assets.nasa.gov/image/PIA24030/PIA24030~medium.jpg",
+   "title": "Psyche's Hall Thruster",
+   "credit": "NASA/JPL-Caltech",
+   "date": "2021-09-20",
+   "alt": "Operating electric Hall thruster for NASA Psyche glowing blue with xenon plasma beside a similar non-operating thruster",
+   "caption": "An operating Hall thruster like those on NASA Psyche, glowing blue from xenon plasma, beside a similar non-operating thruster. Credit: NASA/JPL-Caltech."
+  },
+  "keyFacts": [
+   [
+    "Propellant",
+    "Usually xenon gas"
+   ],
+   [
+    "Push",
+    "Tiny, Dawn gave 19 to 91 millinewtons"
+   ],
+   [
+    "Exhaust speed",
+    "NEXT ions reach up to 90,000 mph, about 145,000 km/h"
+   ],
+   [
+    "Efficiency",
+    "Specific impulse around 3,100 seconds for Dawn type thrusters"
+   ],
+   [
+    "Power source",
+    "Solar arrays on Dawn and Psyche"
+   ],
+   [
+    "Best use",
+    "Long cruise in space, not launch from Earth"
+   ]
+  ],
+  "sections": [
+   {
+    "heading": "Quick answer: electricity throws charged gas backwards",
+    "body": [
+     "Ion propulsion works by using electricity to charge atoms of a gas, usually xenon, and then throw those charged atoms, called ions, out of the back of a spacecraft at very high speed. The spacecraft moves forward in reaction. The push is tiny, but it can continue for months or years while using very little propellant.",
+     "This is a global technology, and the examples below are labelled by agency and country. Dawn and Psyche are United States missions run for NASA. BepiColombo is a European and Japanese mission, led by ESA with JAXA. Units are given in metric first, with miles or pounds where the source used them. Space Explorer is an independent publication. It is not part of NASA or ESA.",
+     "Checked against NASA Dawn, NASA Psyche and NASA Glenn NEXT pages on 31 December 2026. Figures below trace to those sources, plus the NASA technical record for the final NEXT test total."
+    ]
+   },
+   {
+    "heading": "Step by step: ionise, accelerate, neutralise",
+    "body": [
+     "A gridded ion thruster, the type flown on Dawn, works in three main steps. First, xenon gas flows into a chamber. Electrons strike xenon atoms and knock other electrons loose. That leaves positive xenon ions in a plasma, a gas of charged particles.",
+     "Second, charged metal grids pull the positive ions out through thousands of tiny holes. The electric field does the accelerating, not burning fuel. NASA Glenn says NEXT ions can reach speeds of up to 90,000 miles per hour. That is about 145,000 kilometres per hour by conversion.",
+     "Third, a neutraliser adds electrons back into the beam. Without that step, the spacecraft would build up negative charge. That charge would pull ions back and cut the thrust. The blue glow seen in test photos comes from the xenon plasma."
+    ],
+    "bullets": [
+     "Ionise: make positive xenon ions in a plasma chamber.",
+     "Accelerate: electric grids, or magnetic and electric fields in a Hall thruster, fire ions backwards.",
+     "Neutralise: add electrons so spacecraft and beam stay electrically balanced.",
+     "Power: solar arrays supply the electricity, so thrust falls as sunlight weakens."
+    ]
+   },
+   {
+    "heading": "Why the push is small but the saving is large",
+    "body": [
+     "Thrust and efficiency are different things. Thrust is force. It sets how fast speed changes. Specific impulse, measured in seconds, describes how much push you get from each kilogram of propellant. A higher number means better propellant economy.",
+     "Dawn type thrusters reached a specific impulse of about 3,100 seconds. Good chemical engines are far lower, so ion systems can use less than a tenth of the propellant for the same total momentum in suitable missions. NASA Glenn makes that comparison for NEXT. It says NEXT used 860 kilograms of xenon in its long test, while a conventional rocket would need 10,000 kilograms for the same total momentum.",
+     "The trade is time and power. A chemical engine gives a strong push for minutes. An ion engine gives a gentle push for years. It cannot lift a spacecraft off Earth. A launch rocket still does that first job. Ion propulsion then takes over for the long cruise, orbit changes and rendezvous."
+    ],
+    "table": {
+     "head": [
+      "System",
+      "Verified figure",
+      "What it means"
+     ],
+     "rows": [
+      [
+       "Dawn gridded ion thruster, NASA, United States",
+       "19 to 91 millinewtons of thrust",
+       "About the weight of a sheet of paper at full thrust"
+      ],
+      [
+       "Dawn xenon at launch, NASA",
+       "425 kilograms, 937 pounds",
+       "Propellant for years of thrusting"
+      ],
+      [
+       "NEXT gridded thruster, NASA Glenn",
+       "Ions up to 90,000 mph, about 145,000 km/h",
+       "Very fast exhaust, very low mass flow"
+      ],
+      [
+       "NEXT long test, NASA record",
+       "51,184 hours, 918 kg xenon, ended February 2014",
+       "Final test total, longer than the 48,000 hour milestone"
+      ],
+      [
+       "BepiColombo T6, ESA and JAXA",
+       "Up to 145 millinewtons each, specific impulse around 4,000 seconds",
+       "European built gridded thrusters for Mercury cruise"
+      ],
+      [
+       "Chemical rocket, for contrast",
+       "Strong thrust for minutes, much lower specific impulse",
+       "Best for launch and quick manoeuvres, thirsty for long cruise"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "Worked example: how a gentle push adds up",
+    "body": [
+     "Use simple illustrative assumptions, not a real mission plan. Assume a spacecraft mass of 1,000 kilograms. Assume steady thrust of 0.09 newtons, close to Dawn at full thrust. Acceleration equals force divided by mass. So acceleration is 0.09 divided by 1,000, which is 0.00009 metres per second squared.",
+     "Over one day, speed change equals acceleration times time. That is 0.00009 times 86,400 seconds, which gives about 7.8 metres per second per day. Over 90 days, that is about 700 metres per second. Over a year at the same rate, it would be about 2.8 kilometres per second.",
+     "Real missions throttle up and down. Power changes with distance from the Sun. Navigation also pauses thrust for pointing and communications. So treat the numbers above as an illustration of scale. They show why mission planners accept a weak push. Time turns it into a large velocity change, called delta-v."
+    ]
+   },
+   {
+    "heading": "Dawn: the proof at Vesta and Ceres",
+    "body": [
+     "Dawn launched on 27 September 2007 from Cape Canaveral in Florida, United States. NASA lists three ion thrusters, 425 kilograms of xenon at launch, and thrust from 19 to 91 millinewtons. At full thrust, Dawn would take four days to go from 0 to 60 miles per hour.",
+     "That sounds slow, yet Dawn reached Vesta on 16 July 2011. It left Vesta in September 2012. It then arrived at Ceres on 6 March 2015. NASA records Dawn as the first spacecraft to orbit two extraterrestrial targets. It was also the first to visit Vesta and Ceres, the two largest objects in the main asteroid belt.",
+     "Chemical propulsion alone would have needed far more propellant for that two target tour. Ion propulsion made the route practical. The mission ended on 1 November 2018 after hydrazine for pointing ran out. Dawn remains in orbit around Ceres."
+    ]
+   },
+   {
+    "heading": "Psyche and BepiColombo: Hall and gridded designs",
+    "body": [
+     "Psyche launched on 13 October 2023 from Kennedy Space Center in Florida on a Falcon Heavy. NASA says its solar arrays produce more than 20 kilowatts near Earth. They will produce just over 2 kilowatts at the asteroid Psyche. That falling power is a core design limit for solar electric propulsion.",
+     "Psyche uses Hall thrusters, a related electric design. Electromagnetic fields accelerate xenon ions, and the beam glows blue. NASA planned about 100 days of checkout, then cruise thrusting, a Mars gravity assist about 2.5 years after launch, and arrival orbits starting in August 2029. The spacecraft is on that long cruise. Check NASA mission updates for current status before quoting a live position.",
+     "Europe shows the other design path. BepiColombo, ESA with JAXA, uses four QinetiQ T6 gridded ion thrusters built in the United Kingdom. Each can give up to 145 millinewtons, with specific impulse around 4,000 seconds. Hall thrusters often give more thrust for their size. Gridded thrusters often give higher exhaust speed. Both save propellant compared with chemical cruise engines."
+    ]
+   },
+   {
+    "heading": "Limits, risks and what comes next",
+    "body": [
+     "Ion propulsion needs electrical power, long operating life and careful navigation. Grids and cathodes wear slowly. Xenon is inert and stores well, but it is scarce and costly. Some missions test krypton or iodine instead. Those choices need their own flight proof, so do not assume every gas works the same.",
+     "It also suits some routes better than others. It is poor for urgent arrivals, crewed launch, or landing. It is strong for asteroid tours, Mercury cruise, cargo tugs and station keeping. Future systems aim for higher power, longer life and better thrust per kilowatt.",
+     "Next step for readers: compare this guide with our Space Technology hub, then read the light year article for distance scale. The key idea stays simple. Throw a little mass very fast, for a very long time, and deep space opens up."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "How does ion propulsion work in simple terms?",
+    "a": "It charges xenon atoms with electricity, fires those ions backwards at high speed, and adds electrons to keep charge balanced. The reaction pushes the spacecraft forward gently for a long time."
+   },
+   {
+    "q": "Why is xenon used in ion thrusters?",
+    "a": "Xenon is heavy, inert and stores densely. Heavy ions carry useful momentum, and the gas does not react easily with thruster parts. Its scarcity is a drawback."
+   },
+   {
+    "q": "How much thrust does an ion engine produce?",
+    "a": "Dawn produced 19 to 91 millinewtons, about the weight of a sheet of paper at full thrust. BepiColombo T6 thrusters give up to 145 millinewtons each."
+   },
+   {
+    "q": "What is specific impulse in ion propulsion?",
+    "a": "Specific impulse measures propellant economy in seconds. Dawn type thrusters reached about 3,100 seconds. Higher means more total push from each kilogram of propellant."
+   },
+   {
+    "q": "Can ion propulsion launch a spacecraft from Earth?",
+    "a": "No. Thrust is far too low to lift against gravity. A chemical launch rocket leaves Earth first. Ion engines then handle long cruise and orbit changes in space."
+   },
+   {
+    "q": "How long did the NEXT thruster test run?",
+    "a": "NASA records show the NEXT long duration test ended in February 2014 after 51,184 hours. It processed 918 kilograms of xenon in that test."
+   }
+  ],
+  "sources": [
+   {
+    "label": "NASA Dawn Quick Facts",
+    "url": "https://dawn.jpl.nasa.gov/mission/toolkit/facts/"
+   },
+   {
+    "label": "NASA Psyche launch and solar electric propulsion, 13 October 2023",
+    "url": "https://science.nasa.gov/blogs/psyche/2023/10/13/signal-acquired-psyche-begins-its-journey-of-discovery"
+   },
+   {
+    "label": "NASA Glenn NEXT ion thruster",
+    "url": "https://www.nasa.gov/centers-and-facilities/glenn/next-provides-lasting-propulsion-and-high-speeds-for-deep-space-missions/"
+   },
+   {
+    "label": "NASA Technical Reports Server, NEXT long duration test",
+    "url": "http://ntrs.nasa.gov/citations/20210009717"
+   },
+   {
+    "label": "QinetiQ BepiColombo T6 thrusters",
+    "url": "https://www.qinetiq.com/en/news/bepicolombo-t6-thrusters"
+   },
+   {
+    "label": "Space.com Psyche ion cruise",
+    "url": "https://www.space.com/psyche-asteroid-mission-engine-fire-ion-cruise-control"
+   }
+  ],
+  "related": [
+   {
+    "label": "Space Technology hub",
+    "href": "/space-technology/"
+   },
+   {
+    "label": "Space Missions hub",
+    "href": "/space-missions/"
+   },
+   {
+    "label": "What is a light year?",
+    "href": "/articles/what-is-a-light-year/"
+   },
+   {
+    "label": "How GPS uses relativity",
+    "href": "/articles/how-gps-uses-relativity/"
+   },
+   {
+    "label": "Space glossary",
+    "href": "/glossary/"
+   }
+  ]
+ },
+ {
+  "slug": "meteor-showers-2027-dates",
+  "title": "Meteor Showers in 2027: Dates, Peaks and Viewing Tips",
+  "cat": "Astronomy",
+  "date": "2026-12-31",
+  "summary": "Meteor showers in 2027 peak from 4 January to 23 December. See IMO dates, ZHR rates, Moon interference and hemisphere viewing tips for each shower.",
+  "primaryKeyword": "meteor showers 2027",
+  "image": {
+   "src": "https://images-assets.nasa.gov/image/NHQ202108110003/NHQ202108110003~large.jpg",
+   "title": "Perseid Meteor Shower",
+   "credit": "NASA/Bill Ingalls",
+   "date": "2021-08-11",
+   "alt": "A Perseid meteor streaking across a dark starry sky in a 30 second exposure at Spruce Knob, West Virginia",
+   "caption": "A Perseid meteor in a 30 second exposure at Spruce Knob, West Virginia, on 11 August 2021. Credit: NASA/Bill Ingalls."
+  },
+  "keyFacts": [
+   [
+    "Best dark sky peaks",
+    "Quadrantids 4 Jan, Eta Aquariids 6 May"
+   ],
+   [
+    "Strongest on paper",
+    "Geminids, ZHR 150, but full Moon in 2027"
+   ],
+   [
+    "Perseids 2027",
+    "Peak 13 Aug, ZHR 110+, waxing Moon"
+   ],
+   [
+    "ZHR meaning",
+    "Ideal rate with radiant overhead, dark sky"
+   ],
+   [
+    "Times",
+    "Peak times in UT, convert to local time"
+   ],
+   [
+    "Parent bodies",
+    "Comets for most, asteroids for Geminids and Quadrantids"
+   ]
+  ],
+  "sections": [
+   {
+    "heading": "Quick answer: the 2027 peaks worth planning for",
+    "body": [
+     "The best placed major meteor showers in 2027 are the Quadrantids on 4 January and the Eta Aquariids on 6 May. Both have little Moon interference. The Perseids peak on 13 August with a waxing Moon. The Geminids have the highest rate on paper, ZHR 150 on 14 December, but a full Moon will wash out faint meteors.",
+     "Locality matters more than the headline rate. Northern Hemisphere and Southern Hemisphere observers see different showers well. This guide keeps those views separate. Times are in Universal Time, called UT. Convert UT to your local date and time before you plan. Distances and speeds use kilometres, with miles only where a source needs them.",
+     "Checked against the International Meteor Organization 2027 Meteor Shower Calendar, the American Meteor Society 2026/2027 calendar, and NASA JPL meteor stream parent bodies on 31 December 2026."
+    ]
+   },
+   {
+    "heading": "2027 meteor shower table: peak, ZHR and parent body",
+    "body": [
+     "ZHR means zenithal hourly rate. It is the ideal number per hour with the radiant overhead, a dark clear sky, and a skilled observer. Real counts are lower. The American Meteor Society gives lower dark sky hourly rates for several showers. For example, it expects about 25 Quadrantids per hour under dark skies, and 30 to 50 Perseids per hour from rural sites.",
+     "Peak time is not a promise for your town. A peak at 03:25 UT may fall in daylight for you. The night before or after can still be good for broad showers. The Quadrantids are the exception. Their strong peak lasts only hours."
+    ],
+    "table": {
+     "head": [
+      "Shower",
+      "2027 peak, IMO",
+      "ZHR, IMO",
+      "Parent body, NASA JPL",
+      "Best hemisphere"
+     ],
+     "rows": [
+      [
+       "Quadrantids",
+       "4 Jan, 03:25 UT",
+       "80, can vary 60 to 200",
+       "Asteroid 196256, 2003 EH1",
+       "Northern"
+      ],
+      [
+       "Lyrids",
+       "23 Apr, 01:40 UT",
+       "18",
+       "Comet C/1861 G1 Thatcher",
+       "Northern"
+      ],
+      [
+       "Eta Aquariids",
+       "6 May, 09:00 UT",
+       "50, variable 40 to 80+",
+       "Comet 1P/Halley",
+       "Southern tropics, then equator"
+      ],
+      [
+       "Perseids",
+       "13 Aug, 08:00 to 10:00 UT",
+       "110+",
+       "Comet 109P/Swift-Tuttle",
+       "Northern"
+      ],
+      [
+       "Orionids",
+       "22 Oct, date in IMO table",
+       "20",
+       "Comet 1P/Halley",
+       "Both, radiant near equator"
+      ],
+      [
+       "Leonids",
+       "18 Nov, 06:00 UT",
+       "15+, possible trail activity",
+       "Comet 55P/Tempel-Tuttle",
+       "Northern, also visible further south"
+      ],
+      [
+       "Geminids",
+       "14 Dec, about 20:00 UT",
+       "150",
+       "Asteroid 3200 Phaethon",
+       "Northern best, southern reduced"
+      ],
+      [
+       "Ursids",
+       "23 Dec, 04:00 UT",
+       "10",
+       "Comet 8P/Tuttle",
+       "Northern only"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "Moonlight in 2027: which peaks suffer",
+    "body": [
+     "The IMO summary is blunt. In 2027 the Quadrantid peak sits shortly before new Moon. The Perseid peak has a waxing Moon. The Geminid peak has full Moon. The April Lyrid maximum comes shortly after full Moon and has the worst conditions.",
+     "The American Meteor Society gives Moon illumination on its peak nights. Quadrantids: 18 percent waning crescent on 3 to 4 January. Lyrids: 100 percent full on 21 to 22 April, its listed peak night. Eta Aquariids: 2 percent on 5 to 6 May. Perseids: 79 percent waxing gibbous on 12 to 13 August. Orionids: 67 percent on 21 to 22 October. Leonids: 94 percent on 16 to 17 November. Geminids: 100 percent full on 13 to 14 December. Ursids: 40 percent on 21 to 22 December.",
+     "Note a small calendar difference. The IMO gives the Lyrid maximum on 23 April at 01:40 UT. The American Meteor Society lists peak night as 21 to 22 April. The IMO gives the Leonid nodal maximum on 18 November. The Society lists 16 to 17 November. Use both as a viewing window, not as a contradiction to hide. Moonlight hurts all of those nights."
+    ]
+   },
+   {
+    "heading": "Northern Hemisphere viewing plan",
+    "body": [
+     "In the Northern Hemisphere, start the year with the Quadrantids before dawn on 4 January. The IMO peak at 03:25 UT favours Europe and western Asia, according to the American Meteor Society. North American observers should still watch the late night of 3 to 4 January, but rates may be past the sharp peak. Dress for deep cold and give your eyes 30 minutes to adapt.",
+     "Summer brings the Perseids. Watch late on 12 August into 13 August local time. The waxing Moon will hide faint meteors early. Rates often improve after moonset and as Perseus climbs. Look away from the Moon, keep it behind a building or tree if you can, and scan a wide area of sky. Do not stare only at Perseus. Meteors can appear across the sky.",
+     "December needs a reality check. Geminids are usually strong before midnight, but full Moon in 2027 means bright meteors only for most people. The Ursids on 23 December are a quiet northern shower, ZHR 10, best in late morning hours before dawn. They suit patient observers who already have a dark site."
+    ],
+    "bullets": [
+     "Quadrantids: northern, short peak, dark Moon, cold pre-dawn watch.",
+     "Perseids: northern summer favourite, Moon interference, best after moonset.",
+     "Geminids: strong shower, full Moon in 2027, expect bright meteors only.",
+     "Ursids: northern only, low rate, dark site needed."
+    ]
+   },
+   {
+    "heading": "Southern Hemisphere viewing plan",
+    "body": [
+     "In the Southern Hemisphere, the Eta Aquariids are your headline shower. The IMO says meteors are visible shortly before dawn, with useful results south of about 40 degrees north latitude. The American Meteor Society calls them strong from the southern tropics. From the equator northward, rates are usually 10 to 30 per hour just before dawn. Further south, expect a better show, still in the last dark hours.",
+     "Quadrantids, Perseids and Ursids are poor southern targets. Their radiants sit far north. The American Meteor Society says Quadrantids are not well seen from the southern hemisphere. Ursids are strictly northern. Geminids can be seen from the south, but only in the middle of the night and at a reduced rate.",
+     "Orionids are fairer for both hemispheres because Orion sits near the celestial equator. In 2027 Moonlight still interferes. For southern observers, plan around Eta Aquariids in May, then treat Orionids and Geminids as bonus nights. Local season matters too. May dawn can be mild in the tropics and cold at higher southern latitudes, so check your local forecast."
+    ]
+   },
+   {
+    "heading": "Worked example: from ZHR to what you might see",
+    "body": [
+     "Take the Perseids, ZHR 110+. ZHR assumes perfect conditions. Real life cuts the count. Use illustrative fractions only, not a forecast. Assume a dark rural observer sees 40 percent of ZHR at the best hour. That is 110 times 0.40, which equals 44 meteors per hour. That sits inside the American Meteor Society rural range of 30 to 50 per hour.",
+     "Now assume a bright city observer sees 10 percent of ZHR, again as an illustration. That is 110 times 0.10, which equals 11 meteors per hour. Moonlight, cloud, a low radiant and phone screens can cut it further. The lesson is practical. Travel to darker sky often beats waiting for a slightly higher ZHR.",
+     "Count in 15 minute blocks if you want your own record. Note cloud, Moon, radiant height and limiting magnitude if you know it. That turns a casual watch into useful data, and it stops one cloudy hour from defining the whole shower."
+    ]
+   },
+   {
+    "heading": "How to watch well, and what to do next",
+    "body": [
+     "Choose a dark site away from street lights. Arrive before your watch starts. Use a reclining chair or blanket so you can see a wide sky without neck strain. Avoid white phone light. A red torch helps you keep night vision. No telescope or binoculars are needed. Your eyes cover more sky.",
+     "Check weather, Moonset time and radiant height for your exact town. Peak UT times above do not replace a local sky chart. If cloud covers the peak night, try the night before or after for Perseids, Orionids, Leonids and Geminids. For Quadrantids, timing matters much more.",
+     "Next step: put 4 January, 6 May and 12 to 13 August in your calendar now, with your hemisphere in mind. Then read our Astronomy hub for radiant and constellation basics. Clear skies, and report what you actually saw, not what ZHR promised."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "When is the best meteor shower in 2027?",
+    "a": "For dark skies, the Quadrantids on 4 January in the north and Eta Aquariids on 6 May in the south are best placed. Both have little Moon interference in 2027."
+   },
+   {
+    "q": "When do the Perseids peak in 2027?",
+    "a": "The IMO gives the Perseid maximum on 13 August 2027, between 08:00 and 10:00 UT, with ZHR 110+. Watch the night of 12 to 13 August local time."
+   },
+   {
+    "q": "Will the Geminids be good in 2027?",
+    "a": "The Geminids peak around 20:00 UT on 14 December with ZHR 150, but full Moon severely disturbs visual observing. Expect mainly bright meteors."
+   },
+   {
+    "q": "What does ZHR mean for meteor showers?",
+    "a": "ZHR is zenithal hourly rate, the ideal meteors per hour with the radiant overhead in a dark clear sky. Real counts are lower, often far lower in towns."
+   },
+   {
+    "q": "Which meteor showers favour the Southern Hemisphere in 2027?",
+    "a": "Eta Aquariids on 6 May favour southern tropics and dawn skies. Orionids are fair for both hemispheres. Quadrantids, Perseids and Ursids favour the north."
+   },
+   {
+    "q": "Do I need a telescope to see a meteor shower?",
+    "a": "No. Use your eyes and a wide view of sky. A reclining chair, dark site, warm clothes and 30 minutes for eyes to adapt help far more."
+   }
+  ],
+  "sources": [
+   {
+    "label": "International Meteor Organization, 2027 Meteor Shower Calendar",
+    "url": "https://imo.net/files/meteor-shower/cal2027.pdf"
+   },
+   {
+    "label": "American Meteor Society, 2026/2027 Meteor Shower Calendar",
+    "url": "https://www.amsmeteors.org/calendar/"
+   },
+   {
+    "label": "NASA JPL Solar System Dynamics, Meteor Streams and parent bodies",
+    "url": "https://ssd.jpl.nasa.gov/sb/meteor_streams.html"
+   }
+  ],
+  "related": [
+   {
+    "label": "Astronomy hub",
+    "href": "/astronomy/"
+   },
+   {
+    "label": "Observational astronomy",
+    "href": "/astronomy/observational/"
+   },
+   {
+    "label": "What is a light year?",
+    "href": "/articles/what-is-a-light-year/"
+   },
+   {
+    "label": "Space glossary",
+    "href": "/glossary/"
+   },
+   {
+    "label": "Learn space basics",
+    "href": "/learn/"
+   }
+  ]
+ },
+ {
+  "slug": "how-does-gravitational-lensing-work",
+  "title": "How Does Gravitational Lensing Work? Einstein Rings Explained",
+  "cat": "Astrophysics",
+  "date": "2026-12-31",
+  "summary": "Gravitational lensing bends light around massive galaxies, making Einstein rings and arcs that reveal dark matter and distant galaxies.",
+  "primaryKeyword": "how does gravitational lensing work",
+  "image": {
+   "src": "https://images-assets.nasa.gov/image/potw1903a/potw1903a~medium.jpg",
+   "title": "Peering into the past: gravitational lens SDSS J0928+2031",
+   "credit": "ESA/Hubble and NASA, M. Gladders et al.; acknowledgment: Judy Schmidt",
+   "date": "2019-01-21",
+   "alt": "Hubble image of gravitational lens SDSS J0928+2031 with curved arcs of lensed light around two large elliptical galaxies",
+   "caption": "Gravitational lensing system SDSS J0928+2031 seen by Hubble. Curved streaks are light from distant galaxies bent by a foreground cluster. Credit: ESA/Hubble and NASA, M. Gladders et al.; acknowledgment: Judy Schmidt."
+  },
+  "keyFacts": [
+   [
+    "Quick answer",
+    "Mass curves spacetime, so light from a distant source bends around a foreground galaxy or cluster."
+   ],
+   [
+    "Einstein ring",
+    "A near perfect source, lens and observer alignment makes a ring or partial ring."
+   ],
+   [
+    "1919 test",
+    "Eclipse teams in Principe and Sobral measured starlight bending near the Sun."
+   ],
+   [
+    "Solar deflection",
+    "Light grazing the Sun bends by about 1.75 arcseconds in general relativity."
+   ],
+   [
+    "Three types",
+    "Strong lensing makes arcs, weak lensing distorts shapes slightly, microlensing brightens stars."
+   ],
+   [
+    "Main uses",
+    "Lensing weighs dark matter, magnifies faint galaxies and can reveal exoplanets."
+   ]
+  ],
+  "sections": [
+   {
+    "heading": "Quick answer: gravity bends the path of light",
+    "body": [
+     "Gravitational lensing happens when a massive object sits between us and a distant source. The mass curves spacetime around it. Light from the source follows that curved path. It can reach Earth from several directions at once. We may see arcs, multiple images, or a ring. The source can also look brighter and larger.",
+     "This is a global science topic, not a local rule. Distances here use light-years, with miles or kilometres only for comparison. Angles use arcseconds. One arcsecond is 1/3600 of a degree. Checked against NASA, ESA/Hubble and Space.com sources on 31 December 2026. Space Explorer is independent and is not affiliated with NASA or ESA.",
+     "A glass lens bends light most near its edge. A gravitational lens bends light most near its centre. It has no single sharp focal point. That is why lensing makes stretched arcs instead of a clean picture. Colour does not matter much. All wavelengths bend by the same geometry."
+    ]
+   },
+   {
+    "heading": "Einstein, Eddington and the 1919 eclipse",
+    "body": [
+     "Albert Einstein first worked on light deflection before general relativity was complete. NASA notes that he theorised the lensing effect in 1912. He then worked it into general relativity. His final theory arrived in 1915. It predicted a larger bend than a simple Newtonian estimate. For light grazing the Sun, the value is about 1.75 arcseconds.",
+     "The famous test came during the total solar eclipse of 29 May 1919. Arthur Eddington led a team to Principe, an island off West Africa. Andrew Crommelin and Charles Davidson went to Sobral in northern Brazil. Both places are named here because locality mattered. Eclipse tracks are narrow. Teams had to travel to where totality would occur.",
+     "They photographed stars near the darkened Sun. They compared those positions with night sky positions. The stars looked shifted outward. The shift fitted Einstein better than the half sized Newtonian value. The plates were difficult and later historians debated details. Modern radio and spacecraft tests have since confirmed light deflection far more precisely.",
+     "Einstein returned to lensing in a short 1936 paper in Science. Its title was Lens-Like Action of a Star by the Deviation of Light in the Gravitational Field. He thought a single star lens would be almost impossible to observe. Galaxies and clusters changed that view. Their mass is huge. Their Einstein rings can be large enough for Hubble and Webb to image."
+    ]
+   },
+   {
+    "heading": "How an Einstein ring forms",
+    "body": [
+     "Imagine three objects in one line. The distant source is at the back. A massive galaxy sits in the middle. Earth is at the front. Light from the source passes on all sides of the galaxy. Gravity bends each path inward. From Earth, the light appears as a circle around the galaxy. That circle is an Einstein ring.",
+     "Perfect alignment is rare. A small offset breaks the ring into arcs. A larger offset can make two or four images. The ring size is called the Einstein radius. It grows with lens mass. It also depends on the distances to the lens and source. A bigger ring usually means more mass inside it. Astronomers can therefore weigh the lens, including dark matter.",
+     "NASA describes GAL-CLUS-022058s, nicknamed the Molten Ring, as one of the largest nearly complete Einstein rings seen by Hubble. Its background galaxy is 9.4 billion light-years away. Its light was magnified by a factor of 20. Space.com reported JWST-ER1 in 2023 as an unusually complete and very distant ring. Its lensing galaxy mass was estimated at about 650 billion Suns."
+    ]
+   },
+   {
+    "heading": "Strong, weak and microlensing compared",
+    "body": [
+     "Not every lens makes a ring. Astronomers split lensing into three useful types. The table below compares what each type looks like. It also shows what each type helps us measure. The same gravity is at work in all three. Only the mass, alignment and scale change."
+    ],
+    "table": {
+     "head": [
+      "Type",
+      "Typical lens",
+      "What we see",
+      "Main use"
+     ],
+     "rows": [
+      [
+       "Strong lensing",
+       "Galaxy or galaxy cluster",
+       "Arcs, rings, multiple images",
+       "Magnify distant galaxies, weigh lens mass"
+      ],
+      [
+       "Weak lensing",
+       "Large scale structure, clusters",
+       "Tiny shape distortions in many galaxies",
+       "Map dark matter over wide sky areas"
+      ],
+      [
+       "Microlensing",
+       "Star, sometimes with a planet",
+       "Temporary brightening, no split image",
+       "Find cold exoplanets and compact objects"
+      ]
+     ]
+    },
+    "bullets": [
+     "Strong lensing is visible in one image.",
+     "Weak lensing needs statistics from many galaxies.",
+     "Microlensing is a brightness event over time."
+    ]
+   },
+   {
+    "heading": "Worked example: how small is 1.75 arcseconds?",
+    "body": [
+     "Worked example, with assumptions labelled. Assume light grazes the edge of the Sun. General relativity gives a deflection of about 1.75 arcseconds. Convert arcseconds to degrees by dividing by 3600. That gives 1.75 / 3600 = 0.000486 degrees. So the bend is about five ten-thousandths of a degree.",
+     "Now picture a coin 2.7 centimetres wide. Put it 3.2 kilometres away, which is about 2 miles. Its angular width is roughly 0.027 / 3200 radians. That is 0.00000844 radians. Multiply by 206265 arcseconds per radian. The result is about 1.74 arcseconds. This illustrative comparison matches the solar deflection scale.",
+     "The lesson is simple. The 1919 shift was tiny. It was still measurable with careful photography. Galaxy lenses are different. Their mass is far larger, so arcs can span many arcseconds. Hubble cluster images show those arcs clearly."
+    ]
+   },
+   {
+    "heading": "Weighing dark matter and finding planets",
+    "body": [
+     "Lensing responds to all mass, not only glowing mass. That makes it a dark matter tool. In weak lensing, astronomers measure slight distortions in background galaxy shapes. NASA reported that light from more than 60,000 galaxies behind Abell 901/902 was used to reconstruct dark matter clumps. The galaxies sat inside those clumps. Hubble could not see the dark matter directly.",
+     "Strong lensing also magnifies the early universe. A cluster can act like a natural telescope. Hubble and the James Webb Space Telescope use this boost. Faint galaxies become bright enough to study. The trade off is distortion. Astronomers must model the lens before they trust sizes and brightnesses.",
+     "Microlensing works at star scale. A foreground star briefly aligns with a background star. The background star brightens. A planet around the foreground star can add a short extra blip. NASA reported OGLE-2005-BLG-169 as a Uranus sized planet found this way. It orbits about 370 million miles from its star. That is about 595 million kilometres.",
+     "Hubble made cluster lensing routine. Its sharp images separate thin arcs from cluster galaxies. Webb adds infrared sensitivity. It sees dusty and very distant sources behind the lens. Together they test the same lens at different wavelengths. That cross check reduces false arcs. It also improves mass models. A model must predict every image position. It must also predict brightness ratios. If one image is missing, the model is wrong or incomplete. That strict test is why lensing is trusted. It is geometry, not just a pretty picture."
+    ]
+   },
+   {
+    "heading": "What lensing cannot tell us by itself",
+    "body": [
+     "Lensing is powerful, but it is not magic. A ring gives total projected mass. It does not by itself say what dark matter is made of. Models can trade mass between stars, gas and dark matter. Other data help break that tie. Stellar motions, X-ray gas and weak lensing maps all add evidence.",
+     "Alignment also limits the view. We only get strong magnification for rare lines of sight. A lensed galaxy is a lucky sample, not a fair survey. Astronomers must correct for magnification bias. They must also avoid counting one galaxy several times. Multiple images are copies, not separate galaxies.",
+     "Start with the glossary term, then look at a Hubble cluster image. Find the arcs first. Ask which galaxy is the lens. Ask which light came from behind it. That one habit makes most lensing images readable."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "How does gravitational lensing work in simple words?",
+    "a": "A massive galaxy or cluster curves spacetime. Light from behind it bends around the mass. We see arcs, rings or multiple images, often magnified."
+   },
+   {
+    "q": "What is an Einstein ring?",
+    "a": "An Einstein ring is a circle or partial circle of light. It forms when source, lens and observer align almost perfectly."
+   },
+   {
+    "q": "Did Einstein predict gravitational lensing?",
+    "a": "Yes. Einstein worked on light deflection from 1912, included it in general relativity in 1915, and published a lens paper in 1936."
+   },
+   {
+    "q": "What did Eddington prove in 1919?",
+    "a": "Eclipse teams in Principe and Sobral measured starlight bending near the Sun. The shift supported Einstein and his 1.75 arcsecond prediction."
+   },
+   {
+    "q": "How does lensing reveal dark matter?",
+    "a": "Lensing measures total mass, including invisible mass. Weak lensing maps distortions across many galaxies to locate dark matter clumps."
+   },
+   {
+    "q": "Can gravitational lensing find exoplanets?",
+    "a": "Yes. In microlensing, a planet can cause a short extra brightening. OGLE surveys have found cold planets far from their stars this way."
+   }
+  ],
+  "sources": [
+   {
+    "label": "NASA Science, Molten Ring Galaxy",
+    "url": "https://science.nasa.gov/asset/hubble/molten-ring-galaxy/"
+   },
+   {
+    "label": "NASA Science, Hubble maps dark matter web in Abell 901/902",
+    "url": "https://science.nasa.gov/asset/hubble/hubble-maps-dark-matter-web-in-a-large-galaxy-cluster/"
+   },
+   {
+    "label": "NASA Science, microlensing planet OGLE-2005-BLG-169",
+    "url": "https://science.nasa.gov/missions/hubble/telescopes-team-up-to-find-distant-uranus-sized-planet-through-microlensing/"
+   },
+   {
+    "label": "Space.com, JWST Einstein ring JWST-ER1",
+    "url": "https://www.space.com/james-webb-space-telescope-einstein-ring-gravitationally-lensed"
+   },
+   {
+    "label": "arXiv, Einstein and Eddington eclipse in Principe",
+    "url": "https://arxiv.org/pdf/1912.08354"
+   },
+   {
+    "label": "Scientific American, Einstein 1936 lens paper",
+    "url": "https://www.scientificamerican.com/article/what-einstein-got-wrong/"
+   }
+  ],
+  "related": [
+   {
+    "label": "Astrophysics hub",
+    "href": "/astrophysics/"
+   },
+   {
+    "label": "Gravitational lensing glossary",
+    "href": "/glossary/gravitational-lensing/"
+   },
+   {
+    "label": "What is dark matter?",
+    "href": "/articles/what-is-dark-matter/"
+   },
+   {
+    "label": "Cosmology hub",
+    "href": "/cosmology/"
+   },
+   {
+    "label": "Glossary",
+    "href": "/glossary/"
+   }
+  ]
+ },
+ {
+  "slug": "first-second-after-the-big-bang",
+  "title": "The First Second After the Big Bang: A Timeline",
+  "cat": "Cosmology",
+  "date": "2026-12-31",
+  "summary": "The first second after the Big Bang held inflation, quark-gluon plasma and the first protons and neutrons. Here is the timeline, with uncertainty.",
+  "primaryKeyword": "first second after the big bang",
+  "image": {
+   "src": "https://images-assets.nasa.gov/image/PIA16873/PIA16873~medium.jpg",
+   "title": "Best Map Ever of the Universe: Planck cosmic microwave background",
+   "credit": "ESA and the Planck Collaboration, via NASA Image Library",
+   "date": "2013-03-21",
+   "alt": "Oval all-sky map of the cosmic microwave background from ESA Planck, showing tiny temperature variations in the oldest light",
+   "caption": "Planck map of the cosmic microwave background, the oldest light we can see. It is not a photo of the first second. It is later evidence about early conditions. Credit: ESA and the Planck Collaboration, via NASA Image Library."
+  },
+  "keyFacts": [
+   [
+    "Quick answer",
+    "In one second the universe expanded, cooled, split its forces and formed protons and neutrons."
+   ],
+   [
+    "Planck epoch",
+    "Before about 10^-43 seconds, current physics cannot describe conditions reliably."
+   ],
+   [
+    "Inflation",
+    "ESA says inflation ended by about 10^-32 seconds, after growth by about 10^30."
+   ],
+   [
+    "Quark-gluon plasma",
+    "Quarks and gluons moved freely before about one microsecond, then formed hadrons."
+   ],
+   [
+    "At one second",
+    "Temperature was near 10 billion kelvin, and neutrinos began streaming freely."
+   ],
+   [
+    "Next step",
+    "Big Bang nucleosynthesis forged light nuclei in the first minutes, not the first second."
+   ]
+  ],
+  "sections": [
+   {
+    "heading": "Quick answer: one second, several universes",
+    "body": [
+     "The first second after the Big Bang was not quiet. Space expanded extremely fast. Temperature fell from extreme values to about 10 billion kelvin. The four forces separated. Quarks combined into protons and neutrons. By one second, the raw material for atoms existed. Atoms themselves came much later.",
+     "This story is universe-wide. It has no country, city or local rule. Times use seconds and fractions of a second. Temperatures use kelvin, written K. Celsius is given only where it helps. At billions of kelvin, kelvin and Celsius differ by only 273 degrees. Checked against ESA, Science News Explores and university timeline sources on 31 December 2026.",
+     "One warning matters. The earliest steps are model based. We cannot photograph the first second. We infer it from later evidence. That evidence includes the cosmic microwave background. It also includes light element abundances and particle physics experiments. Confidence rises as time moves forward."
+    ]
+   },
+   {
+    "heading": "Timeline table: from Planck time to one second",
+    "body": [
+     "The table gives rounded times and temperatures. Boundaries are gradual, not sharp walls. Different textbooks shift some values by small factors. The order of events is the key point. Inflation timing and size remain model dependent. Nucleosynthesis is included at the end for context. It belongs to the first minutes, so it is labelled clearly."
+    ],
+    "table": {
+     "head": [
+      "Time after start",
+      "Era or event",
+      "Approx. temperature",
+      "What changed"
+     ],
+     "rows": [
+      [
+       "0 to 10^-43 s",
+       "Planck epoch",
+       "About 10^32 K",
+       "Gravity and quantum effects both matter; no tested theory"
+      ],
+      [
+       "10^-43 to 10^-35 s",
+       "Grand unification era",
+       "Falling toward 10^27 K",
+       "Gravity separates from other forces in models"
+      ],
+      [
+       "About 10^-35 to 10^-32 s",
+       "Inflation",
+       "Model dependent",
+       "Space expands by a huge factor; ESA cites about 10^30 growth"
+      ],
+      [
+       "10^-32 to 10^-10 s",
+       "Electroweak era",
+       "Toward 10^15 K",
+       "Electromagnetic and weak forces separate"
+      ],
+      [
+       "Before about 10^-6 s",
+       "Quark-gluon plasma",
+       "Above about 10^13 K",
+       "Quarks and gluons move freely in hot plasma"
+      ],
+      [
+       "About 10^-6 to 10^-4 s",
+       "Protons and neutrons form",
+       "About 10^13 to 10^12 K",
+       "Quarks become confined into hadrons"
+      ],
+      [
+       "About 1 s",
+       "Neutrino decoupling",
+       "About 10^10 K",
+       "Neutrinos stream free; neutron to proton ratio freezes"
+      ],
+      [
+       "First minutes, after 1 s",
+       "Big Bang nucleosynthesis",
+       "About 10^9 K and falling",
+       "Hydrogen and helium nuclei form; not part of first second"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "Planck epoch and inflation: the uncertain start",
+    "body": [
+     "The Planck epoch ends near 10^-43 seconds. That is 0.0000000000000000000000000000000000000000001 seconds. Science News Explores states the limit plainly. Current physics cannot describe what happened there. A theory must unify gravity, relativity and quantum mechanics. We do not yet have a tested version.",
+     "Inflation comes next in standard models. ESA says rapid inflation lasted only until about 10^-32 seconds. After inflation, the size of the universe had grown by about 10^30. That is 1 followed by 30 zeroes. Tiny quantum fluctuations were stretched to cosmic scales. ESA links those fluctuations to later galaxies and clusters.",
+     "Treat inflation as well supported, not directly seen. It explains why the microwave background is so uniform. It also explains the pattern of tiny temperature differences. But the exact mechanism is still unknown. Different inflation models give different details. Honest cosmology keeps that uncertainty visible."
+    ]
+   },
+   {
+    "heading": "Quark-gluon plasma, then protons and neutrons",
+    "body": [
+     "After inflation, the universe was a hot particle soup. Quarks, gluons, electrons, neutrinos and photons filled space. Gluons carry the strong force. For a brief time, quarks were not locked inside protons. They moved in quark-gluon plasma. Particle colliders recreate tiny droplets of this state today.",
+     "Research reported in 2021 studied this plasma from the first microsecond. A microsecond is 0.000001 seconds. The plasma behaved like a fluid, not a simple gas. Then expansion cooled it. Near a millionth of a second, quarks became confined. Two up quarks and one down quark made a proton. One up and two down quarks made a neutron.",
+     "Matter also won a tiny victory over antimatter. Particles and antiparticles annihilated in huge numbers. A small excess of matter remained. Without that excess, no stars or people would exist. The exact cause of the excess is still an open problem. It is one of the deepest questions in cosmology."
+    ]
+   },
+   {
+    "heading": "Worked example: cooling by expansion",
+    "body": [
+     "Worked example, with assumptions labelled. In a simple expanding universe, radiation temperature falls as size grows. If size doubles, temperature roughly halves. Assume temperature is 10^10 K at about one second. That is 10,000,000,000 K. If the universe then expands by a factor of 10, temperature falls to about 10^9 K. The arithmetic is 10^10 / 10 = 10^9.",
+     "Expand by a factor of 1000 instead. Temperature falls to 10^10 / 1000 = 10^7 K. That is 10 million kelvin. This is an illustrative scaling, not a full simulation. Real cooling also depends on particles annihilating. It also depends on what dominates energy density. Still, the rule explains the direction of travel.",
+     "Apply the same idea to today. ESA gives the microwave background temperature as about 2.7 K. That is about -270 degrees Celsius. It was about 3000 K when atoms formed. The ratio is 3000 / 2.7, or about 1111. Space has stretched by roughly that factor since then."
+    ]
+   },
+   {
+    "heading": "At one second, and what came next",
+    "body": [
+     "By about one second, temperature was near 10 billion kelvin. Neutrinos stopped interacting strongly. They began streaming through space. A relic neutrino background should still exist today. It is extremely hard to detect directly. Protons and neutrons were present, but nuclei were not yet stable.",
+     "Big Bang nucleosynthesis followed in the first minutes. It was not finished in the first second. As temperature fell toward a billion kelvin, deuterium could survive. Fusion then built helium nuclei quickly. The result was mostly hydrogen, with about one quarter helium by mass. Trace lithium also formed. Heavier elements came later in stars.",
+     "The microwave background came far later, at about 380,000 years. ESA says the universe had cooled to around 3000 K by then. Electrons joined protons to form hydrogen atoms. Light could finally travel freely. Planck mapped that light across the whole sky. Its tiny fluctuations point back to the first second.",
+     "Evidence for this sequence is indirect but layered. Collider experiments test quark-gluon plasma behaviour. Nuclear physics predicts light element ratios. Telescopes measure those ratios in old gas clouds. Planck measured microwave background fluctuations across the sky. Those patterns fit inflationary models. No single clue proves every step. Together they form a consistent chain. Weak links remain at the start. The Planck epoch and inflation mechanism need new physics. Later steps rest on tested laboratory science. That difference should guide how strongly each claim is stated."
+    ]
+   },
+   {
+    "heading": "How sure are we, epoch by epoch?",
+    "body": [
+     "Confidence is not equal across the table. The Planck epoch is frontier physics. Inflation is a strong model with indirect support. Quark-gluon plasma is tested in colliders. Proton and neutron formation follows known particle physics. Nucleosynthesis predictions match observed light elements well. The microwave background is measured directly.",
+     "That ladder matters for readers. A timeline can look exact while hiding uncertainty. Powers of ten give scale, not stopwatch precision. Temperatures are rounded. Era names are human labels. Nature changed smoothly as energy fell. Keep the order firm. Keep the earliest numbers humble.",
+     "Next, read the Big Bang hub, then cosmic inflation. Then compare this timeline with the age of the universe. The first second set the ingredients. Billions of years turned them into galaxies, stars and planets."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "What happened in the first second after the Big Bang?",
+    "a": "Space expanded and cooled, forces separated, inflation stretched tiny fluctuations, and quarks formed protons and neutrons by about one second."
+   },
+   {
+    "q": "What is the Planck epoch?",
+    "a": "The Planck epoch is the earliest interval, before about 10^-43 seconds. Current physics cannot describe it reliably without quantum gravity."
+   },
+   {
+    "q": "When did inflation end?",
+    "a": "ESA says inflation lasted only until about 10^-32 seconds. The universe had grown by a factor of about 10^30 by then."
+   },
+   {
+    "q": "When did protons and neutrons form?",
+    "a": "Protons and neutrons formed when quarks became confined, around a millionth of a second after the start, as quark-gluon plasma cooled."
+   },
+   {
+    "q": "How hot was the universe at one second?",
+    "a": "About 10 billion kelvin, or 10^10 K. Neutrinos were decoupling, and light nuclei had not yet formed in stable amounts."
+   },
+   {
+    "q": "Did Big Bang nucleosynthesis happen in the first second?",
+    "a": "No. Nucleosynthesis mainly happened in the first minutes. It forged hydrogen and helium nuclei after the first second had set the ingredients."
+   }
+  ],
+  "sources": [
+   {
+    "label": "ESA Planck, cosmic microwave background and inflation",
+    "url": "https://www.esa.int/articles/about-us/directorates/science/planck/the-cosmic-microwave-background-and-inflation"
+   },
+   {
+    "label": "ESA Planck, cosmic microwave background explained",
+    "url": "https://www.esa.int/articles/about-us/directorates/science/planck/planck-and-the-cosmic-microwave-background"
+   },
+   {
+    "label": "Science News Explores, cosmic timeline since the Big Bang",
+    "url": "https://www.snexplores.org/article/what-happened-since-big-bang-physics-universe-cosmic-timeline"
+   },
+   {
+    "label": "University of Northern Iowa, Big Bang time table",
+    "url": "https://sites.uni.edu/morgans/astro/course/Notes/section3/bigbang.html"
+   },
+   {
+    "label": "Phys.org, first microsecond quark-gluon plasma study",
+    "url": "https://phys.org/news/2021-05-reveals-microsecond-big.html?deviceType=mobile"
+   }
+  ],
+  "related": [
+   {
+    "label": "Cosmology hub",
+    "href": "/cosmology/"
+   },
+   {
+    "label": "Cosmic inflation",
+    "href": "/cosmology/cosmic-inflation/"
+   },
+   {
+    "label": "Big Bang hub",
+    "href": "/universe/big-bang/"
+   },
+   {
+    "label": "Cosmic background radiation",
+    "href": "/universe/cosmic-background-radiation/"
+   },
+   {
+    "label": "How old is the universe?",
+    "href": "/articles/how-old-is-the-universe/"
+   }
+  ]
+ },
+ {
+  "slug": "what-has-webb-discovered-so-far",
+  "title": "What Has the James Webb Telescope Discovered So Far?",
+  "cat": "Space Discoveries",
+  "date": "2026-12-31",
+  "summary": "Webb has found early galaxies, read exoplanet air and sharpened ice giant rings. Here is what is confirmed, and what is still only a hint.",
+  "primaryKeyword": "what has the james webb telescope discovered",
+  "image": {
+   "src": "https://images-assets.nasa.gov/image/webb_first_deep_field/webb_first_deep_field~medium.jpg",
+   "title": "Webb's First Deep Field, galaxy cluster SMACS 0723",
+   "credit": "NASA, ESA, CSA, STScI",
+   "date": "2022-07-12",
+   "alt": "Webb first deep field image of galaxy cluster SMACS 0723 with thousands of distant galaxies and orange lensed arcs",
+   "caption": "Webb's First Deep Field shows galaxy cluster SMACS 0723 and far more distant galaxies behind it. Credit: NASA, ESA, CSA, STScI, 12 July 2022."
+  },
+  "keyFacts": [
+   [
+    "First science images",
+    "12 July 2022, NASA, ESA and CSA"
+   ],
+   [
+    "Where Webb works",
+    "Sun-Earth L2, about 1.5 million km (1 million miles) from Earth"
+   ],
+   [
+    "First deep field",
+    "SMACS 0723, made in 12.5 hours"
+   ],
+   [
+    "Early galaxy example",
+    "JADES-GS-z14-0, under 300 million years after the big bang"
+   ],
+   [
+    "Exoplanet air",
+    "Water on WASP-96 b; methane and carbon dioxide on K2-18 b"
+   ],
+   [
+    "Not confirmed",
+    "Dimethyl sulphide on K2-18 b remains a possible, unconfirmed hint"
+   ]
+  ],
+  "sections": [
+   {
+    "heading": "Quick answer: what Webb has discovered so far",
+    "body": [
+     "The James Webb Space Telescope has shown galaxies from the first few hundred million years of cosmic history. It has read gases in the air of planets around other stars. It has also seen star birth hidden by dust, and faint rings around Uranus and Neptune in new detail.",
+     "That is the short answer to what has the James Webb telescope discovered. The longer answer needs care. Some results are firm measurements. Others are early hints that still need more data. This guide separates the two, so a possible sign is never sold as proof.",
+     "Locality matters here. Webb does not orbit Earth like Hubble. NASA says it orbits the Sun near Sun-Earth Lagrange point 2, or L2, about 1.5 million kilometres (1 million miles) from Earth. It is a partnership led by NASA in the United States, with ESA in Europe and the Canadian Space Agency in Canada. Space Explorer is independent and is not part of NASA or ESA. Units below give kilometres and miles, and kelvin with Fahrenheit where temperature matters.",
+     "Checked against NASA, ESA/Webb and STScI releases opened on 31 December 2026. Dates below are release dates unless a different date is stated."
+    ]
+   },
+   {
+    "heading": "The first deep field changed the scale",
+    "body": [
+     "NASA released Webb's first full-colour images on 12 July 2022. The headline image was SMACS 0723, now called Webb's First Deep Field. NASA called it the deepest and sharpest infrared image of the distant universe at that time. Webb made it in only 12.5 hours.",
+     "The patch of sky is tiny. NASA compared it to a grain of sand held at arm's length. Yet the image holds thousands of galaxies. The bright cluster in front acts as a gravitational lens. Its mass bends and magnifies light from galaxies far behind it. Some appear as stretched orange arcs.",
+     "The same release included the Cosmic Cliffs in the Carina Nebula, the Southern Ring Nebula, Stephan's Quintet, and a spectrum of the exoplanet WASP-96 b. Together they showed Webb's range in one day. It could look at dying stars, forming stars, colliding galaxies and a planet's air.",
+     "For readers, the lesson is simple. A deep field is not a picture of one object. It is a census. Every faint dot is a galaxy, and each one is seen as it was when its light left."
+    ]
+   },
+   {
+    "heading": "Early galaxies arrived sooner than many models expected",
+    "body": [
+     "Webb was built to find the first galaxies. It has found bright galaxies very early. One clear example is JADES-GS-z14-0. NASA reported it on 30 May 2024. Its redshift is 14.32, with an uncertainty range given by the team. That places it less than 300 million years after the big bang.",
+     "Redshift measures how much expansion has stretched the light. A higher redshift means an earlier time. The team observed the galaxy for almost ten hours with NIRSpec in January 2024. The spectrum gave unambiguous evidence for the high redshift, NASA said.",
+     "The surprise was not only the date. The galaxy is over 1,600 light-years across. Its light comes mostly from young stars, not from a growing black hole. NASA said its brightness implies a mass of several hundreds of millions of times the mass of the Sun. That is hard to build so fast.",
+     "Webb also found signs of dust reddening and oxygen in that early system. Oxygen is made inside stars. So earlier generations of massive stars must already have lived and died. The result does not break physics. It does force models of early star formation to work faster, or more efficiently, than many assumed.",
+     "Records move, so treat any most distant label as time-stamped. The lasting discovery is the population. Early bright galaxies are more common than pre-launch models expected, and each new survey tests that claim again."
+    ],
+    "table": {
+     "head": [
+      "Discovery",
+      "Date reported",
+      "Why it matters",
+      "Status"
+     ],
+     "rows": [
+      [
+       "First Deep Field, SMACS 0723",
+       "12 July 2022",
+       "Deepest infrared view then made, in 12.5 hours",
+       "Confirmed image"
+      ],
+      [
+       "Water signature, WASP-96 b",
+       "12 July 2022",
+       "First Webb exoplanet atmosphere result, with haze and clouds",
+       "Confirmed detection"
+      ],
+      [
+       "Neptune rings in clear view",
+       "21 September 2022",
+       "Clearest ring view in more than three decades",
+       "Confirmed image"
+      ],
+      [
+       "TRAPPIST-1 b dayside heat",
+       "27 March 2023",
+       "About 500 K (450 F), suggests no significant atmosphere",
+       "Measured, interpretation ongoing"
+      ],
+      [
+       "Uranus rings, 11 of 13 seen",
+       "6 April 2023",
+       "Faint dusty rings seen with high sensitivity",
+       "Confirmed image"
+      ],
+      [
+       "Methane and carbon dioxide, K2-18 b",
+       "11 September 2023",
+       "Carbon gases on a habitable-zone sub-Neptune",
+       "Confirmed gases, ocean is a hypothesis"
+      ],
+      [
+       "JADES-GS-z14-0",
+       "30 May 2024",
+       "Galaxy under 300 million years after the big bang",
+       "Confirmed redshift at report date"
+      ],
+      [
+       "Dimethyl sulphide hint, K2-18 b",
+       "11 September 2023",
+       "On Earth it is made by life, so the hint drew attention",
+       "Possible only, not confirmed"
+      ]
+     ]
+    },
+    "bullets": [
+     "Read the table by status, not by excitement. A confirmed gas is not a confirmed ocean. A possible molecule is not a discovery of life."
+    ]
+   },
+   {
+    "heading": "Exoplanet air: from hot giants to a possible ocean world",
+    "body": [
+     "Webb reads exoplanet air by splitting light into a spectrum. When a planet crosses its star, a tiny part of the starlight passes through the planet's atmosphere. Gases absorb some colours. The missing colours reveal the gases.",
+     "WASP-96 b was the first clear case. In July 2022 NASA said Webb found the clear signature of water, plus evidence of haze and clouds. WASP-96 b is a hot, puffy gas giant. It is not a place for life as we know it. Its value was method. Webb could do this work well.",
+     "K2-18 b is more debated. ESA/Webb reported on 11 September 2023 that Webb found methane and carbon dioxide in its atmosphere. The planet is 8.6 times as massive as Earth. It lies 120 light-years away in Leo and orbits in its star's habitable zone. A shortage of ammonia supports, but does not prove, an ocean under a hydrogen-rich atmosphere.",
+     "The same release reported a possible detection of dimethyl sulphide, or DMS. On Earth, DMS is only produced by life, mainly marine phytoplankton. ESA was explicit. The inference of DMS is less robust and requires further validation. So the honest line is this. Methane and carbon dioxide were reported as detected. DMS was a hint. An ocean is a hypothesis. Life has not been found.",
+     "ESA also warned that a habitable-zone orbit does not mean a planet can support life. The ocean, if it exists, could be too hot to be liquid or habitable. That caution belongs in every headline."
+    ]
+   },
+   {
+    "heading": "Rocky planets, star formation and ice giant rings",
+    "body": [
+     "Webb can also measure heat from a small rocky planet. On 27 March 2023 NASA reported the dayside temperature of TRAPPIST-1 b. It is about 500 kelvins, roughly 450 degrees Fahrenheit. That suggests no significant atmosphere to move heat to the night side.",
+     "TRAPPIST-1 is an ultracool red dwarf 40 light-years away, with seven rocky planets. Planet b is the innermost. It orbits in 1.51 Earth days and receives about four times the energy Earth gets from the Sun. It is not in the habitable zone. Still, the method matters. NASA said it was the first detection of light emitted by an exoplanet as small and cool as rocky planets in our Solar System.",
+     "A negative result is still a discovery. If inner planets around active red dwarfs lose their air, outer planets in the same system may face the same risk. Webb is testing that question planet by planet.",
+     "Closer to home in stellar terms, the Cosmic Cliffs image showed the earliest, rapid phases of star formation. Infrared light passes through dust that blocks visible light. So Webb sees young stars still wrapped in the gas that made them. That helps astronomers count newborn stars and study how disks, jets and radiation shape a nursery.",
+     "Webb also looks back at our own neighbourhood. Its Neptune image, released in September 2022, brought the planet's rings into full focus for the first time in more than three decades. High methane-ice clouds appeared as bright patches. Triton and other moons were captured too.",
+     "Uranus followed. NASA and ESA released the image on 6 April 2023, from data taken on 6 February 2023. Uranus has 13 known rings. Eleven are visible in the image. Nine are main rings and two are fainter dusty rings. The exposure lasted only 12 minutes, with two filters.",
+     "These are not just pretty pictures. Ring brightness traces dust and ice particles. Cloud patterns trace circulation. Polar brightening tracks seasons on a planet tipped on its side. Webb's sensitivity lets scientists monitor change, not only take portraits.",
+     "The same infrared strength helps with icy small bodies. Water ice and organic material leave spectral marks. Care is needed, though. A spectral mark identifies a material. It does not by itself prove where that material came from, or whether a world is habitable."
+    ]
+   },
+   {
+    "heading": "Worked example: how far back does Webb see?",
+    "body": [
+     "Use K2-18 b as a simple lookback example. ESA gives its distance as 120 light-years. Assumption one: a light-year is the distance light travels in one year. Assumption two: for a nearby object like this, ignore cosmic expansion over that short span.",
+     "Arithmetic: distance in light-years equals light travel time in years. So 120 light-years divided by one light-year per year equals 120 years. Webb sees K2-18 b as it was about 120 years ago. That is recent in cosmic terms.",
+     "Now compare JADES-GS-z14-0. NASA places it less than 300 million years after the big bang. Assume a rounded universe age of 13.8 billion years. Then lookback is 13.8 billion minus 0.3 billion. That equals 13.5 billion years. Label that as an illustrative rounded calculation, not a new measurement. Expansion makes distance and lookback differ, so do not convert that time into a simple ruler distance.",
+     "The point for readers is scale. Webb studies a planet seen a century ago and a galaxy seen near the start of cosmic history, with the same telescope."
+    ]
+   },
+   {
+    "heading": "What Webb has not discovered",
+    "body": [
+     "Webb has not found life. It has not photographed an Earth twin. It has not proved an ocean on K2-18 b. It has not settled why early galaxies look so bright, or how the first black holes grew so fast.",
+     "Those limits are not failure. They are the research programme. Each result narrows the options. A firm temperature rules out some atmospheres. A firm gas detection rules out some chemistries. A weak hint tells teams where to spend more observing time.",
+     "Next, watch for three things. First, repeated spectra of the same planet with different instruments. Second, larger samples, so one odd galaxy does not carry a whole theory. Third, plain language in releases that separates detection, interpretation and speculation.",
+     "If you read one Webb headline this week, ask which column it sits in. Confirmed, measured but debated, or possible only. That single question will keep you closer to the science than most social media posts."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "What was the James Webb telescope's first discovery image?",
+    "a": "Webb's First Deep Field, released in July 2022, showed galaxy cluster SMACS 0723 and thousands of more distant galaxies. NASA said Webb made the deep infrared image in 12.5 hours."
+   },
+   {
+    "q": "Has Webb found life on another planet?",
+    "a": "No. Webb has detected gases such as methane and carbon dioxide on K2-18 b. A dimethyl sulphide hint was reported as possible and less robust. That is not a detection of life."
+   },
+   {
+    "q": "What is the most distant galaxy Webb has found?",
+    "a": "Records change with new surveys. JADES-GS-z14-0, reported in May 2024 at redshift 14.32, was the record holder then and dates to under 300 million years after the big bang."
+   },
+   {
+    "q": "Where is the James Webb telescope located?",
+    "a": "Webb orbits the Sun near Sun-Earth Lagrange point 2, about 1.5 million kilometres (1 million miles) from Earth. It loops around L2 rather than sitting exactly on it."
+   },
+   {
+    "q": "What did Webb find on TRAPPIST-1 b?",
+    "a": "Webb measured a dayside temperature of about 500 kelvins, roughly 450 degrees Fahrenheit. NASA said the result suggests the rocky planet has no significant atmosphere."
+   },
+   {
+    "q": "Why does Webb use infrared light?",
+    "a": "Infrared light is stretched from the early universe and passes through dust better than visible light. That lets Webb see early galaxies, hidden star birth and heat from cool planets."
+   }
+  ],
+  "sources": [
+   {
+    "label": "NASA, Webb first images, 12 July 2022",
+    "url": "https://science.nasa.gov/missions/webb/nasa-reveals-webb-telescopes-first-images-of-unseen-universe"
+   },
+   {
+    "label": "ESA/Webb, methane and carbon dioxide on K2-18 b, 11 September 2023",
+    "url": "https://esawebb.org/news/weic2321/"
+   },
+   {
+    "label": "NASA, Webb measures TRAPPIST-1 b temperature, 27 March 2023",
+    "url": "https://science.nasa.gov/universe/nasas-webb-measures-the-temperature-of-a-rocky-exoplanet/"
+   },
+   {
+    "label": "NASA, most distant known galaxy JADES-GS-z14-0, 30 May 2024",
+    "url": "https://science.nasa.gov/blogs/webb/2024/05/30/nasas-james-webb-space-telescope-finds-most-distant-known-galaxy"
+   },
+   {
+    "label": "NASA, Webb image of Uranus rings, 6 April 2023",
+    "url": "https://science.nasa.gov/missions/webb/nasas-webb-scores-another-ringed-world-with-new-image-of-uranus/"
+   },
+   {
+    "label": "NASA, Webb orbit at L2",
+    "url": "https://science.nasa.gov/mission/webb/orbit/"
+   }
+  ],
+  "related": [
+   {
+    "label": "Space Discoveries",
+    "href": "/space-discoveries/"
+   },
+   {
+    "label": "James Webb mission hub",
+    "href": "/space-missions/james-webb/"
+   },
+   {
+    "label": "How Webb sees the first galaxies",
+    "href": "/articles/how-webb-sees-first-galaxies/"
+   },
+   {
+    "label": "Exoplanets",
+    "href": "/exoplanets/"
+   },
+   {
+    "label": "Astrobiology and biosignatures",
+    "href": "/astrobiology/biosignatures/"
+   }
+  ]
+ },
+ {
+  "slug": "what-is-a-biosignature",
+  "title": "What Is a Biosignature? How We Would Prove Alien Life",
+  "cat": "Astrobiology",
+  "date": "2026-12-31",
+  "summary": "A biosignature is evidence life could explain and non-life struggles to. Here is how scientists test gas, rock and plume clues before claiming life.",
+  "primaryKeyword": "what is a biosignature",
+  "image": {
+   "src": "https://images-assets.nasa.gov/image/PIA24029/PIA24029~medium.jpg",
+   "title": "Briny Plumes on Europa (Illustration)",
+   "credit": "NASA/JPL-Caltech, Justice Wainwright",
+   "date": "2020-11-13",
+   "alt": "Illustration of a briny plume erupting from the icy surface of Jupiter moon Europa into space",
+   "caption": "Illustration, not a photograph: a possible briny plume on Europa, a target world where plume material could be sampled. Credit: NASA/JPL-Caltech, Justice Wainwright, 13 November 2020."
+  },
+  "keyFacts": [
+   [
+    "Definition",
+    "Evidence for past or present life that non-life cannot easily make"
+   ],
+   [
+    "Best known pair",
+    "Oxygen plus methane, held out of chemical balance on Earth"
+   ],
+   [
+    "Venus phosphine",
+    "Claimed in 2020 at about 20 ppb, still disputed"
+   ],
+   [
+    "Mars sample",
+    "Sapphire Canyon holds potential biosignatures, not proof"
+   ],
+   [
+    "Ocean moons",
+    "Enceladus plume sampled; Europa plumes are probable and intermittent"
+   ],
+   [
+    "Proof standard",
+    "Repeat detection, rule out false positives, show a plausible source"
+   ]
+  ],
+  "sections": [
+   {
+    "heading": "Quick answer: a clue, not a headline",
+    "body": [
+     "A biosignature is a sign that life could explain, and that non-life processes struggle to explain. NASA defines it as any characteristic, element, molecule, substance or feature that can be used as evidence for past or present life. It also needs to be something that cannot be made without life.",
+     "That second sentence is the hard part. Many clues look biological at first. Then geology, sunlight or instrument error explains them. So a candidate biosignature is a clue to test. It is not yet proof of alien life.",
+     "Locality matters. Earth is the one known example, with oxygen-rich air and living surfaces. Target worlds differ. Mars is a cold desert with ancient lake beds. Europa orbits Jupiter and Enceladus orbits Saturn. Venus has hot, acidic clouds. Exoplanets are seen only by their light. A clue that means life in one place may mean chemistry in another. Units below use parts per billion, kilometres and miles where needed.",
+     "Checked against NASA, ESA and ESO sources opened on 31 December 2026. No confirmed biosignature beyond Earth is claimed in this article."
+    ]
+   },
+   {
+    "heading": "The main types of biosignature",
+    "body": [
+     "Scientists group biosignatures by where the evidence sits. Gas clues come from atmospheres. Surface clues come from colour, shape or seasonal change. Rock clues come from fossils, minerals and chemistry preserved over time. Technosignatures are signs of technology, such as a narrow radio signal or industrial pollution.",
+     "NASA gives familiar examples. A feather or footprint is a sign of an animal you did not see. On another world, layered stromatolite minerals could record microbial mats. Lipids, isotope ratios and chiral molecules, which prefer a left or right handed form, could record biology in a sample.",
+     "The table below keeps the types apart. It also names the main trap for each type. That trap is called a false positive. It is a non-living process that copies the clue."
+    ],
+    "table": {
+     "head": [
+      "Type",
+      "Example",
+      "Where we look",
+      "Main false positive"
+     ],
+     "rows": [
+      [
+       "Atmospheric gas",
+       "Oxygen with methane",
+       "Exoplanet spectra",
+       "Sunlight splitting water, or geology making methane"
+      ],
+      [
+       "Single gas hint",
+       "Phosphine or dimethyl sulphide",
+       "Venus clouds, K2-18 b",
+       "Wrong molecule, weak signal, unknown chemistry"
+      ],
+      [
+       "Surface change",
+       "Seasonal colour or gas cycle",
+       "Earth-like exoplanets",
+       "Ice, dust and seasons without life"
+      ],
+      [
+       "Rock and mineral",
+       "Stromatolite layers, organic matter",
+       "Mars, ancient Earth rocks",
+       "Mineral growth that mimics layers"
+      ],
+      [
+       "Chemical pattern",
+       "Isotope ratio, chiral excess",
+       "Returned samples, plume grains",
+       "Non-living chemistry with a similar pattern"
+      ],
+      [
+       "Technosignature",
+       "Narrow radio signal, pollution gas",
+       "SETI searches, exoplanet air",
+       "Human interference, natural radio sources"
+      ]
+     ]
+    },
+    "bullets": [
+     "Strong claims usually need more than one row. Gas plus context plus repeat data beats one exciting molecule."
+    ]
+   },
+   {
+    "heading": "Why oxygen plus methane is the classic test",
+    "body": [
+     "Earth's air holds a chemical argument. Photosynthesis releases oxygen. Microbes and other sources release methane. Oxygen and methane react with each other. Left alone, methane would be removed far faster than it is replaced by geology alone.",
+     "So seeing both gases together, in large amounts, suggests something keeps topping them up. On Earth that something is life. This is called chemical disequilibrium. The air is held away from the calm state chemistry would prefer.",
+     "Oxygen alone is weaker evidence. Sunlight can split water vapour. Hydrogen can escape to space. Oxygen can be left behind without plants. Methane alone is also weak. Water reacting with rock can make methane, as ocean moon studies show.",
+     "The pair is stronger because a false positive must explain both gases, their amounts, and the planet's star, temperature and history. Even then, scientists would ask for ozone, water, carbon dioxide and a measure of the planet's size and mass. Context turns a gas list into a testable claim."
+    ]
+   },
+   {
+    "heading": "Venus phosphine: how a claim gets disputed",
+    "body": [
+     "In September 2020, Greaves and colleagues reported apparent phosphine in Venus's clouds. ESO summarised the claim on 14 September 2020. The team estimated about twenty molecules in every billion, or 20 parts per billion. They said known non-biological sources made at most one ten-thousandth of that amount.",
+     "Phosphine mattered because on Earth it is linked to microbes and industry. Venus clouds are temperate in places but hyperacidic. So the claim raised a bold idea. Microbes could float in the clouds. The paper itself used careful words. It reported apparent presence, not proven life.",
+     "Then the checks began. Other teams reprocessed the ALMA data and found calibration and baseline problems. Some argued the line could be sulphur dioxide, a common Venus gas. Later searches set upper limits. The discovery team replied with reprocessed data and lower amounts. The result remains disputed.",
+     "This is science working, not failing. A weak line in a bright, complex spectrum is hard to measure. Until independent teams recover the same gas with different methods, phosphine on Venus stays a candidate clue. It should not be taught as life found."
+    ]
+   },
+   {
+    "heading": "Mars, Europa and Enceladus: samples and plumes",
+    "body": [
+     "Mars offers rocks we can touch with a rover. NASA's Perseverance rover sampled an ancient riverbed rock nicknamed Cheyava Falls. The sample, Sapphire Canyon, was sealed on 21 July 2024. In September 2025 NASA said a peer-reviewed Nature paper found potential biosignatures in it. NASA was clear. The clues suggest past life may have been present, but more data are needed before any conclusion.",
+     "NASA's sample list counts 30 of 38 sample tubes collected, from 43 tubes carried to Mars. Ten tubes form a backup depot. The rest ride with the rover or sit in the depot. But the return plan changed. NASA says Mars Sample Return was cancelled when the 2026 United States federal budget removed funding, with money moved to future Mars missions. So the best test, Earth laboratory analysis, has no funded ride home at the time of that NASA page.",
+     "Ocean moons offer a different route. Cassini flew through Enceladus's plume and sampled it directly. NASA reported in April 2017 that nearly 98 percent of the plume gas is water. About 1 percent is hydrogen. Carbon dioxide, methane and ammonia are also present. Hydrogen from hydrothermal activity could feed microbes, if any exist. That is habitability evidence, not life evidence.",
+     "Europa is less direct. Hubble saw probable plumes in 2014 and again in 2016 at the same location. NASA said the 2016 plume rose about 100 kilometres (62 miles). The word probable matters. Europa plumes appear intermittent, so a spacecraft must be ready to sample when one is active."
+    ]
+   },
+   {
+    "heading": "Worked example: why signal strength is not proof",
+    "body": [
+     "Suppose a telescope reports a gas at three sigma. Sigma measures how unlikely noise alone is to make a signal that large, under a model. Illustrative numbers follow. They are labelled illustrative and are not a real planet measurement.",
+     "Assumption one: the model is correct. Assumption two: there is no hidden instrument error. A three sigma result has a false alarm chance of roughly 3 in 1,000 for a one-sided test, using the common rounded value. Arithmetic: 3 divided by 1,000 equals 0.003, or 0.3 percent.",
+     "Now test 100 different gases or planets, still illustratively. Expected false alarms equal 100 times 0.003, which equals 0.3. Test 1,000, and the expectation is 3 false alarms. So a single three sigma hint, found after searching many options, is not rare enough to carry a life claim.",
+     "That is why teams ask for five sigma, repeat transits, and a second instrument. It is also why the dimethyl sulphide hint on K2-18 b was labelled possible by ESA in 2023. A hint tells you where to look next. Proof needs the signal to survive new data and hostile checks."
+    ]
+   },
+   {
+    "heading": "What proof would actually require",
+    "body": [
+     "Proof would be a chain, not a moment. First, detect the same feature again, ideally with a different telescope or method. Second, show the amount is too large, or too patterned, for known non-living sources on that world. Third, show life could plausibly make it at that rate, in that environment.",
+     "Fourth, rule out contamination. For Mars samples, witness tubes record what the rover brought from Earth. For plume sampling, spacecraft materials must not fake organic signals. Fifth, publish the data so rivals can try to break the claim. The Venus and K2-18 b debates show why that step matters.",
+     "Different worlds need different proof. An exoplanet claim may rest on repeated spectra and climate models. A Mars claim may need returned samples, isotope tests and microscopy in Earth labs. An Enceladus claim may need plume grains caught in flight, with chemistry that geology cannot copy.",
+     "Until that chain closes, use honest words. Candidate. Potential. Consistent with. Not explained yet. Those words are not weakness. They protect the day when a real biosignature arrives, because readers will know the claim was earned.",
+     "Next step for readers: when a life headline appears, ask four questions. What exactly was measured? How strong is the signal? What non-living process was ruled out? Has an independent team repeated it? If any answer is missing, you are reading a clue, not a conclusion."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "What is a biosignature in simple words?",
+    "a": "A biosignature is evidence that life could explain and non-life struggles to explain. It can be a gas, a mineral pattern, a fossil shape or a technology signal."
+   },
+   {
+    "q": "Has a biosignature been found beyond Earth?",
+    "a": "No confirmed biosignature beyond Earth has been established. Mars, Venus and K2-18 b have candidate or potential clues that still need stronger tests."
+   },
+   {
+    "q": "Why is oxygen alone not proof of life?",
+    "a": "Sunlight can split water and leave oxygen behind without plants. Oxygen with methane is stronger, because the two gases destroy each other and need constant resupply."
+   },
+   {
+    "q": "What happened to the Venus phosphine claim?",
+    "a": "A 2020 paper reported about 20 parts per billion of phosphine. Later teams disputed the signal, calibration and molecule identification. The claim remains unsettled."
+   },
+   {
+    "q": "What did Perseverance find in Sapphire Canyon?",
+    "a": "NASA said in September 2025 that the sample contains potential biosignatures. That means clues consistent with past life, but more study is required before any conclusion."
+   },
+   {
+    "q": "What is a technosignature?",
+    "a": "A technosignature is a sign of technology, such as a narrow radio signal or industrial pollution gas. NASA treats it as a type of biosignature for intelligent life."
+   }
+  ],
+  "sources": [
+   {
+    "label": "NASA, what is a biosignature",
+    "url": "https://science.nasa.gov/astrobiology/learning-resources/alp/what-is-a-biosignature"
+   },
+   {
+    "label": "ESO, possible marker of life spotted on Venus, 14 September 2020",
+    "url": "https://www.eso.org/public/news/eso2015/"
+   },
+   {
+    "label": "NASA Mars Report, potential biosignatures, September 2025",
+    "url": "https://science.nasa.gov/mars/the-mars-report/2025-september-special-edition/"
+   },
+   {
+    "label": "NASA, ocean worlds Enceladus and Europa, 13 April 2017",
+    "url": "https://science.nasa.gov/missions/cassini/nasa-missions-provide-new-insights-into-ocean-worlds-in-our-solar-system/"
+   },
+   {
+    "label": "NASA, Mars Sample Return status",
+    "url": "https://science.nasa.gov/mission/mars-sample-return/"
+   },
+   {
+    "label": "ESA/Webb, K2-18 b gases and DMS hint, 11 September 2023",
+    "url": "https://esawebb.org/news/weic2321/"
+   }
+  ],
+  "related": [
+   {
+    "label": "Astrobiology",
+    "href": "/astrobiology/"
+   },
+   {
+    "label": "Biosignatures hub",
+    "href": "/astrobiology/biosignatures/"
+   },
+   {
+    "label": "Search for life",
+    "href": "/astrobiology/search-for-life/"
+   },
+   {
+    "label": "Could life exist on Europa?",
+    "href": "/articles/could-life-exist-on-europa/"
+   },
+   {
+    "label": "Perseverance mission hub",
+    "href": "/space-missions/perseverance/"
+   }
+  ]
+ },
+ {
   "slug": "why-is-the-universe-expanding-faster-than-expected",
   "title": "Why Is the Universe Expanding Faster Than Expected?",
   "cat": "Universe",
