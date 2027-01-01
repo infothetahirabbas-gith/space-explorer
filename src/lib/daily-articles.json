@@ -1,5 +1,2478 @@
 [
  {
+  "slug": "what-is-cosmic-inflation",
+  "title": "What Is Cosmic Inflation? Evidence and Open Questions",
+  "cat": "Universe",
+  "date": "2027-01-01",
+  "summary": "Cosmic inflation is the brief, extreme expansion proposed for the first fraction of a second. Here is what it explains, and what is still unproven.",
+  "primaryKeyword": "what is cosmic inflation",
+  "image": {
+   "src": "https://images-assets.nasa.gov/image/PIA17449/PIA17449~medium.jpg",
+   "title": "Planck and the Cosmic Microwave Background, artist concept",
+   "credit": "NASA/JPL-Caltech",
+   "date": "2013-10-23",
+   "alt": "Artist concept of the Planck spacecraft mapping the cosmic microwave background, the oldest light in the universe",
+   "caption": "Artist concept of ESA Planck mapping the cosmic microwave background. Credit: NASA/JPL-Caltech, NASA Image Library PIA17449."
+  },
+  "keyFacts": [
+   [
+    "When",
+    "First tiny fraction of a second, about 13.8 billion years ago"
+   ],
+   [
+    "Growth",
+    "At least 10^26 times in linear size, NASA Cosmic Times"
+   ],
+   [
+    "Proposed",
+    "Alan Guth, 1980"
+   ],
+   [
+    "Key evidence",
+    "Cosmic microwave background pattern, Planck and WMAP"
+   ],
+   [
+    "Still missing",
+    "No confirmed detection of primordial gravitational waves"
+   ],
+   [
+    "Driver",
+    "Unknown; models call the field the inflaton"
+   ]
+  ],
+  "sections": [
+   {
+    "heading": "Quick answer: a growth spurt before the hot Big Bang",
+    "body": [
+     "Cosmic inflation is a proposed burst of extremely fast expansion in the first fraction of a second of the universe. It is not the slower expansion we measure today, and it is not the later acceleration linked to dark energy. It happened long before stars, galaxies or even atoms existed.",
+     "In the standard picture, a tiny patch of space expanded by a factor of at least 10^26, meaning a 1 followed by 26 zeros, in far less than one second. NASA's Cosmic Times education series uses that figure and compares the result to a patch growing to roughly golf-ball size. Exact start and end times differ between models, so treat any single number as model dependent.",
+     "This article is global in scope. Units are given in metric with imperial equivalents where they help, and figures were checked against NASA and ESA sources on 1 January 2027. Space is an independent publication, not an official NASA or ESA site."
+    ],
+    "table": {
+     "head": [
+      "Epoch",
+      "Rough timing",
+      "What changed"
+     ],
+     "rows": [
+      [
+       "Inflation",
+       "First fraction of a second",
+       "Space expanded extremely fast"
+      ],
+      [
+       "Hot Big Bang era",
+       "After inflation ended",
+       "Energy became hot particles and light"
+      ],
+      [
+       "First atoms",
+       "About 380,000 years later",
+       "Cosmic microwave background was released"
+      ],
+      [
+       "First stars and galaxies",
+       "Hundreds of millions of years later",
+       "Gravity built structure from tiny ripples"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "The horizon problem inflation was built to solve",
+    "body": [
+     "Look at the cosmic microwave background, the oldest light we can see. Its temperature is almost the same in every direction, about 2.725 kelvin. That sounds simple, but it creates a puzzle. Regions on opposite sides of the sky look matched, yet in a universe without inflation they would never have been close enough to exchange heat and even out.",
+     "Physicist Alan Guth proposed inflation in 1980 to solve this and related puzzles. If the region we see began as a much smaller patch that had time to even out, then expanded hugely, distant parts would still share nearly the same temperature. They were once in contact. Inflation stretched them apart.",
+     "A useful worked example shows the scale. Take an illustrative patch 1 nanometre across, about the width of a few atoms. Grow it by 10^26 and it becomes 10^17 metres, roughly 10 light-years across. That arithmetic is illustrative only, because the real starting size is model dependent, but it shows why inflation changes the whole geometry of the early universe."
+    ]
+   },
+   {
+    "heading": "Flatness, monopoles and the seeds of galaxies",
+    "body": [
+     "Inflation also addresses the flatness problem. Measurements show space is very close to geometrically flat on large scales. Without inflation, that flatness would need an extremely precise starting value. Rapid expansion stretches any curvature so strongly that the patch we see looks flat, much as a small part of a huge balloon looks almost flat.",
+     "A third puzzle involved magnetic monopoles, hypothetical particles with a single magnetic pole. Some early-universe theories predicted many of them, yet none have been found. Inflation would dilute any early monopoles to vanishing rarity. This is supporting logic, not proof, because monopoles themselves remain unconfirmed.",
+     "Most important for astronomy, inflation gives a source for structure. Tiny quantum fluctuations, stretched to cosmic size, became slight density differences. Denser regions later pulled in matter by gravity. Over billions of years, those ripples grew into galaxies, stars and planets. NASA's Cosmic Times describes exactly this link from inflation to galaxy formation."
+    ]
+   },
+   {
+    "heading": "What Planck and WMAP actually measured",
+    "body": [
+     "The strongest support comes from the cosmic microwave background. NASA's WMAP satellite mapped its tiny temperature differences across the sky. ESA's Planck satellite then measured the pattern in finer detail. The ripples are very small, roughly one part in 100,000, and their statistical pattern matches simple inflation models well.",
+     "Planck's 2018 analysis found a scalar spectral index near 0.965, slightly below 1, as many inflation models predict. Combined with other data, Planck also found space flat to within about 0.4 percent. Those are real measurements with dates and uncertainties, not slogans. They support inflation without proving one specific version of it.",
+     "Readers in any country see the same background sky, because it surrounds us. What changes by locality is only the instrument: WMAP and Planck were space missions, while ground telescopes in places such as Chile and Antarctica measure the same signal through Earth's atmosphere."
+    ],
+    "table": {
+     "head": [
+      "Measurement",
+      "Mission",
+      "Why it matters"
+     ],
+     "rows": [
+      [
+       "Temperature ripples",
+       "WMAP, Planck",
+       "Match stretched early fluctuations"
+      ],
+      [
+       "Spectral index about 0.965",
+       "Planck 2018",
+       "Slight tilt predicted by many models"
+      ],
+      [
+       "Flatness within about 0.4 percent",
+       "Planck plus other data",
+       "Fits rapid stretching"
+      ],
+      [
+       "Primordial gravitational waves",
+       "Not yet confirmed",
+       "Would be a direct inflation signal"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "What inflation does not explain",
+    "body": [
+     "Inflation is powerful, but it is not a complete theory of everything. Scientists do not know what field drove it. Models often call that field the inflaton, yet no inflaton particle has been detected. Different models also predict different details, and some versions raise hard questions about how inflation starts and ends.",
+     "Inflation also does not explain dark energy, the cause of today's accelerating expansion. The two accelerations are separated by about 13.8 billion years and by very different energy scales. Mixing them is a common mistake in popular writing.",
+     "Nor does inflation tell us, by itself, what came before it. It describes an early phase of our universe. Claims about a multiverse come from some extensions of the theory. They are ideas under debate, not measured facts, and this article labels them that way."
+    ],
+    "sub": [
+     {
+      "heading": "Inflation versus the Big Bang itself",
+      "body": [
+       "The Big Bang model describes a hot, dense early universe expanding and cooling. Inflation is an addition to that model, covering an earlier, faster phase. Saying inflation replaces the Big Bang is wrong. It sets the starting conditions from which the hot Big Bang era proceeds, which is why textbooks treat them as parts of one cosmology, tested by the same microwave background data."
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "The missing signal scientists still want",
+    "body": [
+     "Many inflation models predict primordial gravitational waves, ripples in space-time from the first instant. Those waves would leave a faint swirl pattern, called B-mode polarization, in the cosmic microwave background. Detecting it would be strong direct evidence and would measure the energy scale of inflation.",
+     "So far, searches have set limits rather than a confirmed detection. The BICEP and Keck Array teams, combining data with Planck and WMAP, limited the tensor-to-scalar ratio to below about 0.036 at 95 percent confidence. A limit is useful science. It rules out the simplest high-energy models while leaving many others alive.",
+     "That is the honest status on 1 January 2027: inflation fits several independent observations, explains real puzzles, and still lacks its cleanest predicted signal. Good science reporting keeps both halves in view."
+    ],
+    "sub": [
+     {
+      "heading": "What would change scientists' minds",
+      "body": [
+       "A confirmed B-mode signal at a level matching a specific model would strengthen inflation greatly. So would a precise spectral index pattern only inflation predicts. Conversely, evidence that the universe is strongly curved, or that ripples have the wrong statistics, would damage simple models. Science keeps both doors open and lets dated measurements decide."
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "How to judge the next inflation headline",
+    "body": [
+     "When a headline claims inflation is proven or disproven, ask four questions. Which model was tested? What was measured, and with what uncertainty? Was the signal separated from dust in our own galaxy, which once mimicked a claimed detection? Has another team confirmed it?",
+     "Also check dates. A 2014 claim of primordial waves was later shown to be largely galactic dust. That episode is not a failure of science. It is science correcting itself in public, and it is why dated sources matter more than dramatic wording.",
+     "For deeper reading, start with our guides to the Big Bang and cosmic expansion, then the official NASA and ESA pages linked below. Inflation is best understood as the leading explanation for the universe's starting conditions, still being tested."
+    ],
+    "bullets": [
+     "Ask which inflation model was tested",
+     "Check the uncertainty, not only the headline",
+     "Look for dust and foreground checks",
+     "Wait for independent confirmation"
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "What is cosmic inflation in simple words?",
+    "a": "Cosmic inflation is a proposed burst of extremely fast expansion in the first fraction of a second. A tiny patch of space grew by at least 10^26 times, setting up the smooth, nearly flat universe we observe."
+   },
+   {
+    "q": "Did inflation happen faster than light?",
+    "a": "In effect, yes, but no object moved through space faster than light. Space itself expanded, carrying regions apart. Relativity limits motion through space, not the expansion of space itself."
+   },
+   {
+    "q": "Is cosmic inflation proven?",
+    "a": "Not fully. Planck and WMAP measurements match its predictions well, including the ripple pattern and near flatness. A confirmed detection of primordial gravitational waves is still missing."
+   },
+   {
+    "q": "How is inflation different from dark energy?",
+    "a": "Inflation was a brief early burst about 13.8 billion years ago. Dark energy drives the gentler acceleration measured today. They are separate phenomena at very different times and scales."
+   },
+   {
+    "q": "Who proposed cosmic inflation?",
+    "a": "Physicist Alan Guth proposed it in 1980. Andrei Linde and others then developed versions that solved problems in the first model."
+   },
+   {
+    "q": "What caused inflation?",
+    "a": "Nobody knows yet. Models invoke a field called the inflaton, but no such particle has been detected. That unknown is the biggest open question in the theory."
+   }
+  ],
+  "sources": [
+   {
+    "label": "NASA Cosmic Times, Inflation in the Universe",
+    "url": "https://imagine.gsfc.nasa.gov/educators/programs/cosmictimes/online_edition/1993/inflation.html"
+   },
+   {
+    "label": "NASA Cosmic Times educators guide, inflation",
+    "url": "https://imagine.gsfc.nasa.gov/educators/programs/cosmictimes/educators/guide/1993/inflation.html"
+   }
+  ],
+  "related": [
+   {
+    "label": "Cosmic inflation hub",
+    "href": "/cosmology/cosmic-inflation/"
+   },
+   {
+    "label": "Big Bang guide",
+    "href": "/universe/big-bang/"
+   },
+   {
+    "label": "Cosmic expansion",
+    "href": "/universe/cosmic-expansion/"
+   },
+   {
+    "label": "First second after the Big Bang",
+    "href": "/articles/first-second-after-the-big-bang/"
+   },
+   {
+    "label": "Why the universe is expanding faster",
+    "href": "/articles/why-is-the-universe-expanding-faster-than-expected/"
+   }
+  ]
+ },
+ {
+  "slug": "how-many-moons-does-each-planet-have",
+  "title": "How Many Moons Does Each Planet Have? 2027 Count",
+  "cat": "Solar System",
+  "date": "2027-01-01",
+  "summary": "Saturn leads with 293 known moons and Jupiter has 115. Full 2027 table for all eight planets, with the JPL catalogue date and why counts keep changing.",
+  "primaryKeyword": "how many moons does each planet have",
+  "image": {
+   "src": "https://images-assets.nasa.gov/image/PIA08182/PIA08182~thumb.jpg",
+   "title": "A Multitude of Moons, Cassini view of Saturn moons",
+   "credit": "NASA/JPL-Caltech/Space Science Institute",
+   "date": "2006-05-15",
+   "alt": "Cassini spacecraft view showing several of Saturn's icy moons together against the planet and rings",
+   "caption": "Cassini view of several Saturn moons together, released 15 May 2006. Saturn has more known moons than any other planet. Credit: NASA/JPL-Caltech/Space Science Institute, PIA08182."
+  },
+  "keyFacts": [
+   [
+    "Most moons",
+    "Saturn, 293 known"
+   ],
+   [
+    "Second",
+    "Jupiter, 115 known"
+   ],
+   [
+    "All eight planets",
+    "456 known moons in total"
+   ],
+   [
+    "No moons",
+    "Mercury and Venus"
+   ],
+   [
+    "Catalogue",
+    "NASA JPL Solar System Dynamics, IAU recognised"
+   ],
+   [
+    "Count checked",
+    "1 January 2027; counts change with discoveries"
+   ]
+  ],
+  "sections": [
+   {
+    "heading": "Quick answer: Saturn first, Jupiter second, then a big gap",
+    "body": [
+     "Saturn has 293 known moons, more than any other planet. Jupiter is second with 115. Uranus has 29, Neptune 16, Mars 2 and Earth 1. Mercury and Venus have none. Together the eight planets have 456 known moons.",
+     "These counts come from the planetary satellite list kept by NASA's Jet Propulsion Laboratory, covering moons officially recognised by the International Astronomical Union. The JPL table lists 460 satellites including Pluto's five and excluding Earth's Moon. Add our Moon and remove Pluto's, and the eight-planet total is 456. That small piece of arithmetic explains many confusing totals online.",
+     "This is a global count, the same for readers in every country. Distances use kilometres with miles where helpful. Counts were checked on 1 January 2027, and they will change as new small moons are confirmed."
+    ],
+    "table": {
+     "head": [
+      "Planet",
+      "Known moons",
+      "Largest moon",
+      "Largest moon diameter"
+     ],
+     "rows": [
+      [
+       "Mercury",
+       "0",
+       "None",
+       "Not applicable"
+      ],
+      [
+       "Venus",
+       "0",
+       "None",
+       "Not applicable"
+      ],
+      [
+       "Earth",
+       "1",
+       "The Moon",
+       "3,475 km (2,159 miles)"
+      ],
+      [
+       "Mars",
+       "2",
+       "Phobos",
+       "About 22 km (14 miles)"
+      ],
+      [
+       "Jupiter",
+       "115",
+       "Ganymede",
+       "5,268 km (3,273 miles)"
+      ],
+      [
+       "Saturn",
+       "293",
+       "Titan",
+       "5,150 km (3,200 miles)"
+      ],
+      [
+       "Uranus",
+       "29",
+       "Titania",
+       "1,578 km (980 miles)"
+      ],
+      [
+       "Neptune",
+       "16",
+       "Triton",
+       "2,705 km (1,681 miles)"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "Why older pages give smaller numbers",
+    "body": [
+     "If you remember Saturn having 146 moons, or 274, your memory is fine. The count rose in steps. In March 2025, 128 new Saturn moons were recognised at once, taking the total to 274. More followed during 2026, reaching 293 by June 2026 in the JPL list. Jupiter likewise rose past 100 during 2026 to 115.",
+     "These moons did not suddenly appear. Astronomers found them in telescope images taken over years, then tracked them long enough to prove they orbit the planet. Most are tiny, a few kilometres across, on distant tilted orbits. Confirmation, not appearance, is what changes the count.",
+     "NASA's general planetary fact sheet has sometimes lagged behind the JPL satellite list. When two official pages disagree, the dated specialist catalogue wins. Always check the date beside a moon count before quoting it."
+    ]
+   },
+   {
+    "heading": "Regular moons, irregular moons and captured worlds",
+    "body": [
+     "Large moons such as Ganymede, Titan and our Moon are regular in the sense that they orbit close to their planet's equator in the same direction the planet spins. Many formed from material around the young planet. They are the worlds spacecraft visit and the ones with oceans, volcanoes and atmospheres.",
+     "Most of Saturn's and Jupiter's hundreds are irregular moons. They follow wide, tilted, often backward orbits. Astronomers think many are captured asteroids or fragments from collisions between captured bodies. That is why the counts jump in batches: one survey can confirm dozens of faint fragments at once.",
+     "Triton, Neptune's largest moon, is a famous capture case. It orbits backward, opposite Neptune's spin. That strongly suggests Neptune grabbed it from the Kuiper Belt long ago, probably destroying an earlier moon system in the process."
+    ]
+   },
+   {
+    "heading": "Why Mercury and Venus have no moons",
+    "body": [
+     "Mercury and Venus sit close to the Sun, where the Sun's gravity dominates a wide region around each planet. A moon would need a tight orbit to stay bound, and tight orbits around these planets are hard to keep over billions of years. Any early moons were likely lost, crashed or stripped away.",
+     "Earth kept one large moon, probably born from a giant impact early in Earth's history. Mars has two small moons, Phobos and Deimos, found in 1877. They may be captured asteroids or debris from an impact. Scientists still debate their origin, and sample missions aim to settle it.",
+     "The giant planets win the count because they are massive and far from the Sun. Their gravitational reach, called the Hill sphere, is huge, so they can hold moons at great distances. A worked example: Saturn's 293 moons are 293 divided by 456, about 64 percent of all known planetary moons. One planet holds nearly two thirds of the total."
+    ],
+    "table": {
+     "head": [
+      "Group",
+      "Examples",
+      "Typical orbit",
+      "Likely origin"
+     ],
+     "rows": [
+      [
+       "Regular moons",
+       "Moon, Ganymede, Titan",
+       "Close, equatorial, forward",
+       "Formed around the planet"
+      ],
+      [
+       "Irregular moons",
+       "Most small Saturn and Jupiter moons",
+       "Wide, tilted, often backward",
+       "Captured or collision fragments"
+      ],
+      [
+       "Captured large moon",
+       "Triton",
+       "Backward around Neptune",
+       "Kuiper Belt object captured"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "The moons that matter most for exploration",
+    "body": [
+     "Count is not the same as importance. Europa and Enceladus may hide global oceans under ice. Titan has lakes of liquid methane and a thick nitrogen atmosphere. Io is the most volcanic body known. Ganymede is larger than Mercury and has its own magnetic field.",
+     "Space agencies therefore target a handful of large moons, not the hundreds of small irregulars. NASA's Europa Clipper and ESA's JUICE mission, both travelling to Jupiter in the 2020s, focus on the Galilean moons Galileo found in 1610. Those four were the first moons found around another planet.",
+     "For readers, the practical locality note is simple: only our Moon is visible in detail from any country on Earth. Jupiter's four large moons are visible in small telescopes from both hemispheres, weather permitting, and they change position night by night."
+    ],
+    "sub": [
+     {
+      "heading": "Dwarf planets and asteroid moons",
+      "body": [
+       "Pluto has five moons, led by Charon, which is so large the pair orbit a point outside Pluto. Other dwarf planets have moons too, including Eris, Haumea and Makemake. Hundreds of asteroids also have small satellites. Those are excluded from the eight-planet total of 456, which is why naming the category matters before quoting any grand total."
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "How new moons get confirmed",
+    "body": [
+     "A candidate moon starts as a faint dot moving with the planet against background stars. Astronomers then need observations across months or years to fit an orbit. Only when the orbit is secure does the Minor Planet Center announce it and the IAU recognise it.",
+     "That process explains batch announcements. Teams re-examine archived images from telescopes in Hawaii, Chile and elsewhere, link detections, and confirm many moons in one circular. The 128 Saturn moons of March 2025 came from exactly this kind of patient work led from Taiwan using the Canada-France-Hawaii Telescope.",
+     "Expect more. Surveys keep improving, and the giant planets likely hold many more kilometre-scale moons below current detection limits. The honest answer always carries a date, which is why this article states its check date in the first section."
+    ],
+    "sub": [
+     {
+      "heading": "Could Earth gain or lose a moon",
+      "body": [
+       "Earth once may have had small co-orbital companions, and asteroids sometimes loop around Earth temporarily before leaving. None counts as a stable moon. Our Moon is slowly receding, about 3.8 centimetres a year by laser ranging, but it will remain Earth's moon for billions of years. The count of one is stable on human timescales."
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Bottom line for 2027",
+    "body": [
+     "As of 1 January 2027, the eight planets have 456 known moons: Saturn 293, Jupiter 115, Uranus 29, Neptune 16, Mars 2, Earth 1, Mercury and Venus none. Pluto, a dwarf planet, adds five more, led by Charon.",
+     "If a page gives Saturn 274 or Jupiter 95, it is using an older catalogue, not necessarily making an error. Check its date. For the live count, use the JPL Solar System Dynamics satellite list linked below.",
+     "Next, explore our moons hub for the large worlds in detail, and our Saturn and Jupiter guides for the systems behind the numbers."
+    ],
+    "bullets": [
+     "Saturn 293, Jupiter 115, Uranus 29, Neptune 16",
+     "Mars 2, Earth 1, Mercury and Venus 0",
+     "Total for eight planets: 456",
+     "Always quote the catalogue date"
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Which planet has the most moons?",
+    "a": "Saturn, with 293 known moons in the NASA JPL catalogue checked on 1 January 2027. Jupiter is second with 115."
+   },
+   {
+    "q": "How many moons are there in total?",
+    "a": "The eight planets have 456 known moons. The JPL table lists 460 satellites including Pluto's five and excluding Earth's Moon, which explains different totals online."
+   },
+   {
+    "q": "Why do moon counts keep changing?",
+    "a": "New small moons are confirmed from archived telescope images. Saturn jumped from 146 to 274 in March 2025 when 128 were recognised at once, then reached 293 during 2026."
+   },
+   {
+    "q": "Do Mercury and Venus have moons?",
+    "a": "No. Both planets have zero known moons. Their closeness to the Sun makes long-lived moon orbits hard to keep."
+   },
+   {
+    "q": "What is the largest moon?",
+    "a": "Ganymede, orbiting Jupiter, at 5,268 kilometres across. It is larger than the planet Mercury. Saturn's Titan is second at 5,150 kilometres."
+   },
+   {
+    "q": "Are all these moons named?",
+    "a": "No. Many small irregular moons carry provisional labels such as S/2025 U1 until the International Astronomical Union approves names."
+   }
+  ],
+  "sources": [
+   {
+    "label": "NASA JPL Solar System Dynamics, Planetary Satellite Discovery Circumstances",
+    "url": "https://ssd.jpl.nasa.gov/sats/discovery.html"
+   },
+   {
+    "label": "NASA NSSDCA Planetary Fact Sheet",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+   }
+  ],
+  "related": [
+   {
+    "label": "Moons hub",
+    "href": "/moons/"
+   },
+   {
+    "label": "Solar System hub",
+    "href": "/solar-system/"
+   },
+   {
+    "label": "Io, the volcanic moon",
+    "href": "/moons/io/"
+   },
+   {
+    "label": "Ocean moons and tidal heating",
+    "href": "/articles/how-do-ocean-moons-stay-warm-tidal-heating/"
+   },
+   {
+    "label": "Why Saturn has rings",
+    "href": "/articles/why-saturn-has-rings/"
+   }
+  ]
+ },
+ {
+  "slug": "jupiter-great-red-spot-shrinking",
+  "title": "Jupiter's Great Red Spot: Is the Giant Storm Shrinking?",
+  "cat": "Planets",
+  "date": "2027-01-01",
+  "summary": "Yes. Jupiter's Great Red Spot was about 41,000 km wide in the late 1800s and roughly 14,000 to 16,500 km in recent Hubble measures. Size, winds and depth.",
+  "primaryKeyword": "jupiter great red spot shrinking",
+  "image": {
+   "src": "https://images-assets.nasa.gov/image/PIA21772/PIA21772~medium.jpg",
+   "title": "Close-up of Jupiter's Great Red Spot by Juno",
+   "credit": "NASA/JPL-Caltech/SwRI/MSSS",
+   "date": "2017-07-12",
+   "alt": "Juno spacecraft close-up image of Jupiter's Great Red Spot, a giant oval red storm surrounded by swirling cloud bands",
+   "caption": "Juno close-up of the Great Red Spot from July 2017. Credit: NASA/JPL-Caltech/SwRI/MSSS, NASA Image Library PIA21772."
+  },
+  "keyFacts": [
+   [
+    "Type",
+    "Anticyclone, a high-pressure storm"
+   ],
+   [
+    "Location",
+    "Jupiter southern hemisphere"
+   ],
+   [
+    "Recent width",
+    "About 14,000 to 16,500 km, Hubble measures"
+   ],
+   [
+    "Late 1800s width",
+    "About 41,000 km"
+   ],
+   [
+    "Edge winds",
+    "Over 640 km/h in the outer ring, Hubble study"
+   ],
+   [
+    "Depth",
+    "About 350 to 500 km below cloud tops, Juno"
+   ]
+  ],
+  "sections": [
+   {
+    "heading": "Quick answer: yes, it is shrinking and getting rounder",
+    "body": [
+     "The Great Red Spot is a giant storm on Jupiter, wider than Earth, that has been watched for at least 190 years. It is an anticyclone, a high-pressure system, in Jupiter's southern hemisphere. And yes, it is shrinking. Telescopes in the late 1800s measured it at roughly 41,000 kilometres across. Hubble measured about 16,500 kilometres in 2014, and later Hubble work puts the long axis nearer 14,000 kilometres.",
+     "It is also changing shape. The storm used to be a long oval. As its length shrinks faster than its width, it becomes rounder. Nobody knows whether it will stabilise at a smaller size or eventually break apart.",
+     "This article uses kilometres first with miles in brackets, for readers in any country. Figures were checked against NASA and ESA reporting on 1 January 2027. Space is independent and not affiliated with NASA or ESA."
+    ],
+    "table": {
+     "head": [
+      "Date",
+      "Measured width",
+      "Source"
+     ],
+     "rows": [
+      [
+       "Late 1800s",
+       "About 41,000 km (25,500 miles)",
+       "Earth telescopes"
+      ],
+      [
+       "1979",
+       "About 23,300 km (14,500 miles)",
+       "Voyager flybys"
+      ],
+      [
+       "2014",
+       "About 16,500 km (10,250 miles)",
+       "Hubble"
+      ],
+      [
+       "2023 to 2024",
+       "About 12,900 to 14,200 km long axis",
+       "Hubble OPAL programme"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "How big is it compared with Earth?",
+    "body": [
+     "Earth is 12,742 kilometres across. A worked example makes the comparison plain: 16,500 divided by 12,742 is about 1.3, so the 2014 spot was about 1.3 Earths wide. In the late 1800s, at about 41,000 kilometres, more than three Earths would have fitted across it.",
+     "NASA in 2017 described the spot as 10,000 miles, about 16,000 kilometres, wide and 1.3 times Earth's width. More recent Hubble ellipse fits are smaller, around 14,000 kilometres, still wider than our whole planet. Different methods measure the red cloud edge differently, which is why honest articles give a range with dates.",
+     "Height matters too. As the spot narrows, Hubble studies find it grows slightly taller. A shrinking storm that rises is a clue to how its energy moves, and it warns against simple stories of a storm simply fading away."
+    ]
+   },
+   {
+    "heading": "Winds faster than any Earth hurricane",
+    "body": [
+     "Winds race around the spot's edge counterclockwise. A Hubble study of 2009 to 2020 data found winds in the outer high-speed ring exceed 400 miles per hour, about 640 kilometres per hour. Their average speed rose by up to 8 percent over that period, even as the spot shrank.",
+     "For scale, the strongest Earth hurricanes reach roughly 300 kilometres per hour. The Great Red Spot's ring winds are about twice that. Yet the centre is calmer, much like the eye region of a terrestrial storm system, though the physics of a gas giant differs in important ways.",
+     "Jet streams north and south of the spot flow in opposite directions. They help hold the storm at its latitude and feed its rotation, like rollers keeping a ball spinning. That confinement is one reason the storm can persist for centuries while Earth storms die in days."
+    ]
+   },
+   {
+    "heading": "How deep does the storm go?",
+    "body": [
+     "NASA's Juno spacecraft, in Jupiter orbit since 2016, measured the storm's roots. Results published in Science in October 2021 combined two methods. Juno's microwave radiometer sensed heat from below the clouds, and gravity measurements from close passes weighed the storm's mass distribution.",
+     "Together they show the Great Red Spot extends roughly 350 to 500 kilometres, about 220 to 310 miles, below the cloud tops. That is far deeper than Earth's oceans and below the level where water is expected to condense into clouds on Jupiter. The base is warmer than the top, which helps drive the fierce winds above.",
+     "Depth explains persistence. This is not a thin surface stain. It is a deep column of moving atmosphere, anchored far below the visible clouds, which is why smaller storms merging or tearing at its edge do not easily destroy it."
+    ],
+    "table": {
+     "head": [
+      "Property",
+      "Value",
+      "Measured by"
+     ],
+     "rows": [
+      [
+       "Width, recent",
+       "About 14,000 to 16,500 km",
+       "Hubble"
+      ],
+      [
+       "Edge wind speed",
+       "Over 640 km/h (400 mph)",
+       "Hubble 2009 to 2020"
+      ],
+      [
+       "Depth",
+       "About 350 to 500 km",
+       "Juno, Science 2021"
+      ],
+      [
+       "Age watched",
+       "At least about 190 years",
+       "Telescope records"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "Why is it red, and how old is it really?",
+    "body": [
+     "The red colour remains incompletely explained. Leading ideas involve chemicals, possibly sulfur or phosphorus compounds, altered by sunlight high in the atmosphere. The colour varies over time, sometimes pale salmon, sometimes deeper red, which suggests the chemistry and cloud height change.",
+     "Age is also debated. A spot was reported in the 1600s, often linked to Cassini. A 2024 study comparing historical sizes and motions concluded today's spot is probably not that same storm. The earlier spot likely faded, and the present one formed later, with reliable observations from 1831 onward.",
+     "That distinction matters. Saying the storm has raged for 350 years may be wrong. Saying a great spot has been watched since the 1830s, and possibly longer in an earlier form, matches the evidence."
+    ],
+    "sub": [
+     {
+      "heading": "Watching the spot from Earth",
+      "body": [
+       "Amateur astronomers track the spot with telescopes as small as 10 centimetres aperture in good seeing. Jupiter's roughly 10-hour rotation brings the spot to the centre of the disc on many nights. Transit times are published in astronomy almanacs for each country, adjusted to local time zones, so observers in Pakistan, Britain or Australia use the same event at different clock times."
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Will the Great Red Spot disappear?",
+    "body": [
+     "Nobody knows. It has shrunk for more than a century, with faster shrinkage reported from about 2012, yet shrinkage has not been steady every year. Hubble scientists have suggested it may keep shrinking, then stabilise. Break-up cannot be ruled out.",
+     "Smaller storms sometimes merge into the spot and may add energy. Others are torn apart at its edge. The balance between feeding and draining likely decides its future, along with the jet streams that confine it.",
+     "For amateur astronomers in either hemisphere, the spot is still visible in modest telescopes when it faces Earth. Jupiter rotates in about 10 hours, so the spot crosses the visible disc on many nights. Local seeing conditions, not country, decide the view."
+    ],
+    "sub": [
+     {
+      "heading": "Other giant storms for comparison",
+      "body": [
+       "Neptune's Great Dark Spot, seen by Voyager 2 in 1989, had vanished by the time Hubble looked in 1994. Saturn produces huge periodic storms that wrap around the planet. Jupiter's spot is exceptional for longevity, not only size, which is why its slow shrinkage draws so much attention from planetary scientists."
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Bottom line",
+    "body": [
+     "The Great Red Spot is shrinking, from about 41,000 kilometres in the late 1800s to roughly 14,000 to 16,500 kilometres in recent Hubble measures. It remains wider than Earth, with edge winds over 640 kilometres per hour and roots 350 to 500 kilometres deep.",
+     "Whether it vanishes is an open question. Juno and Hubble keep watching, and each dated measurement improves the record. Quote the date with any size you share, because this storm changes.",
+     "Explore our planets hub and Jupiter guide next, then the NASA Juno source below for the depth measurements in full."
+    ],
+    "bullets": [
+     "Shrinking: yes, for over a century",
+     "Still wider than Earth",
+     "Winds over 640 km/h at the edge",
+     "Future: unknown, stabilise or break up"
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Is the Great Red Spot shrinking?",
+    "a": "Yes. It measured about 41,000 kilometres across in the late 1800s, about 16,500 kilometres in Hubble images in 2014, and roughly 14,000 kilometres in later Hubble measures."
+   },
+   {
+    "q": "How big is the Great Red Spot compared with Earth?",
+    "a": "Recent widths of 14,000 to 16,500 kilometres make it about 1.1 to 1.3 times Earth's diameter of 12,742 kilometres. In the 1800s it was over three Earths wide."
+   },
+   {
+    "q": "How fast are its winds?",
+    "a": "Hubble data from 2009 to 2020 show outer-ring winds over 400 miles per hour, about 640 kilometres per hour, rising by up to 8 percent over that period."
+   },
+   {
+    "q": "How deep is the Great Red Spot?",
+    "a": "Juno measurements published in 2021 put its roots about 350 to 500 kilometres below Jupiter's cloud tops."
+   },
+   {
+    "q": "Why is the Great Red Spot red?",
+    "a": "The exact cause is unsettled. Sunlight-altered chemicals such as sulfur or phosphorus compounds are leading candidates, and the colour changes over time."
+   },
+   {
+    "q": "Will the Great Red Spot disappear?",
+    "a": "Unknown. It may keep shrinking and stabilise, or eventually break apart. Hubble and Juno monitoring will decide."
+   }
+  ],
+  "sources": [
+   {
+    "label": "NASA, Juno Probes the Depths of Jupiter's Great Red Spot",
+    "url": "https://science.nasa.gov/missions/juno/nasas-juno-probes-the-depths-of-jupiters-great-red-spot"
+   }
+  ],
+  "related": [
+   {
+    "label": "Planets hub",
+    "href": "/planets/"
+   },
+   {
+    "label": "Moons hub",
+    "href": "/moons/"
+   },
+   {
+    "label": "Why Uranus spins on its side",
+    "href": "/articles/why-does-uranus-spin-on-its-side/"
+   },
+   {
+    "label": "How many moons each planet has",
+    "href": "/articles/how-many-moons-does-each-planet-have/"
+   },
+   {
+    "label": "Why Venus is so hot",
+    "href": "/articles/why-venus-is-so-hot/"
+   }
+  ]
+ },
+ {
+  "slug": "why-is-io-so-volcanic",
+  "title": "Why Is Io So Volcanic? Jupiter's Fiery Moon Explained",
+  "cat": "Moons",
+  "date": "2027-01-01",
+  "summary": "Io has about 400 volcanoes, powered by Jupiter's tidal squeezing. Juno flybys in 2023 and 2024 and a record 2024 hotspot explain the most volcanic world.",
+  "primaryKeyword": "why is io so volcanic",
+  "image": {
+   "src": "https://images-assets.nasa.gov/image/PIA26235/PIA26235~small.jpg",
+   "title": "Io plume captured by JunoCam",
+   "credit": "NASA/JPL-Caltech/SwRI/MSSS",
+   "date": "2023-12-22",
+   "alt": "JunoCam image of Jupiter's moon Io showing a volcanic plume rising above its yellow sulfur surface",
+   "caption": "Volcanic plume on Io captured by JunoCam, released 22 December 2023. Credit: NASA/JPL-Caltech/SwRI/MSSS, PIA26235."
+  },
+  "keyFacts": [
+   [
+    "Volcanoes",
+    "About 400 estimated"
+   ],
+   [
+    "Orbit",
+    "42.5 hours around Jupiter"
+   ],
+   [
+    "Diameter",
+    "3,643 km, close to our Moon"
+   ],
+   [
+    "Heat source",
+    "Tidal heating from Jupiter gravity"
+   ],
+   [
+    "Record event",
+    "Hotspot about 100,000 square km, December 2024"
+   ],
+   [
+    "Closest Juno passes",
+    "About 1,500 km, December 2023 and February 2024"
+   ]
+  ],
+  "sections": [
+   {
+    "heading": "Quick answer: Jupiter squeezes Io until it melts",
+    "body": [
+     "Io is the most volcanic body in the solar system because Jupiter's gravity constantly stretches and squeezes it. Io orbits Jupiter once every 42.5 hours on a slightly elliptical path. As its distance changes, Jupiter's pull changes, flexing the moon's interior. Friction from that flexing becomes heat, melting rock below the surface.",
+     "The result is an estimated 400 volcanoes, lava lakes and plumes that resurface Io so fast that it has almost no impact craters. Other moons keep ancient cratered surfaces. Io erases its own history with fresh lava and sulfur frost.",
+     "This article uses kilometres with miles in brackets and applies globally. Facts were checked against NASA Juno reporting on 1 January 2027. Space is an independent publication, not an official NASA site."
+    ],
+    "table": {
+     "head": [
+      "Feature",
+      "Io",
+      "Earth for comparison"
+     ],
+     "rows": [
+      [
+       "Diameter",
+       "3,643 km (2,264 miles)",
+       "12,742 km (7,918 miles)"
+      ],
+      [
+       "Orbit period",
+       "42.5 hours around Jupiter",
+       "365.25 days around the Sun"
+      ],
+      [
+       "Volcanoes",
+       "About 400 estimated",
+       "About 1,500 potentially active"
+      ],
+      [
+       "Main heat source",
+       "Tidal heating",
+       "Radioactive decay and leftover heat"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "Tidal heating, step by step",
+    "body": [
+     "Tidal heating needs three ingredients. First, a massive planet with strong gravity. Second, a close orbit, so the pull differs across the moon. Third, an elliptical orbit, so the squeeze changes over time. Io has all three, and neighbouring moons Europa and Ganymede keep its orbit elliptical through a gravitational resonance.",
+     "Each orbit, Io's shape flexes by a large amount, with surface tides far bigger than Earth's ocean tides. Rock bending again and again heats up, just as bending a wire back and forth warms it. Deep inside, rock partly melts. Magma rises and erupts.",
+     "A worked example shows the pace. Io completes about 206 orbits in one Earth year, because 365.25 days divided by 1.77 days per orbit is about 206. That is 206 full squeeze cycles a year, every year, for billions of years. No wonder the interior stays hot."
+    ]
+   },
+   {
+    "heading": "What Juno saw in 2023 and 2024",
+    "body": [
+     "NASA's Juno spacecraft made two very close Io flybys on 30 December 2023 and 3 February 2024, passing about 930 miles, or 1,500 kilometres, above the surface. Those were the closest Io passes in over 20 years. JunoCam imaged volcanoes, lava lakes and mountains in detail.",
+     "Juno's microwave radiometer, built to peer below Jupiter's clouds, also measured heat below Io's surface. Temperatures rose by more than 40 degrees Fahrenheit, about 22 degrees Celsius, within a few feet of the surface. Sunlight alone cannot explain that gradient. Heat is escaping from inside, either through a conductive crust or through cooling lava flows covering roughly a tenth of the surface.",
+     "Away from its mountains, Io's surface looked remarkably smooth and low density. That surprised scientists and shows how completely volcanic deposits blanket the moon."
+    ]
+   },
+   {
+    "heading": "The record hotspot of December 2024",
+    "body": [
+     "On 27 December 2024, Juno observed Io from about 46,200 miles, or 74,400 kilometres, away. Its infrared mapper, JIRAM, built by the Italian Space Agency, detected the most powerful volcanic event ever recorded on Io. NASA announced it on 28 January 2025.",
+     "The hotspot near Io's south pole spans an estimated 40,000 square miles, about 100,000 square kilometres, larger than Lake Superior. Its radiated power measured well above 80 trillion watts. NASA compared its eruption energy to six times the total output of all Earth's power plants.",
+     "The previous record holder, Loki Patera, is a lava lake of about 20,000 square kilometres. The new feature is about five times larger by area, a simple division any reader can check. Even on Io, this event was extreme."
+    ],
+    "table": {
+     "head": [
+      "Event",
+      "Date",
+      "Scale"
+     ],
+     "rows": [
+      [
+       "Voyager finds active eruption",
+       "1979",
+       "First active volcano seen beyond Earth"
+      ],
+      [
+       "Juno close flybys",
+       "30 Dec 2023, 3 Feb 2024",
+       "About 1,500 km altitude"
+      ],
+      [
+       "Record hotspot detected",
+       "27 Dec 2024",
+       "About 100,000 square km, over 80 trillion watts"
+      ],
+      [
+       "Loki Patera, previous record",
+       "Ongoing",
+       "About 20,000 square km lava lake"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "Sulfur colours, plumes and a thin atmosphere",
+    "body": [
+     "Io's yellow, orange and red surface is coated in sulfur and sulfur dioxide frost. Volcanoes erupt silicate lava, likely hotter than most Earth eruptions, and sulfur-rich plumes can rise hundreds of kilometres before falling back as frost. The colours are chemistry, not paint.",
+     "Io has a very thin atmosphere, mostly sulfur dioxide, which partly freezes onto the night side. It is far too thin to breathe or to hold liquid water. Volcanic gases also feed a torus, a doughnut of charged particles around Jupiter, which affects Jupiter's auroras and radiation belts.",
+     "Galileo found Io in 1610, but its volcanoes stayed hidden until Voyager 1 in 1979, when engineer Linda Morabito spotted a plume in navigation images. That discovery proved active volcanism exists beyond Earth."
+    ],
+    "sub": [
+     {
+      "heading": "Mountains on a volcanic world",
+      "body": [
+       "Io has mountains taller than Everest, some over 10 kilometres high, likely thrust up by crustal compression as lava buries older surface. They are not volcanoes themselves. Their existence beside lava lakes shows Io's crust is strong, cold at the surface and recycling fast, a combination no other known world matches."
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Why Io matters beyond Jupiter",
+    "body": [
+     "Io is a natural laboratory for tidal heating. The same process likely keeps oceans liquid inside Europa, Enceladus and other icy moons, and may heat rocky exoplanets orbiting close to their stars. Understanding Io helps scientists judge which distant worlds could stay warm enough for liquid water.",
+     "It also warns against simple labels. Io is moon-sized like our Moon, yet geologically it behaves like a young, furious planet. Size alone does not decide a world's activity. Orbit and neighbours matter just as much.",
+     "For observers in any country, Io is visible in small telescopes as a point of light near Jupiter, changing sides night by night. Its volcanoes need spacecraft, but its motion is a backyard sight in both hemispheres."
+    ],
+    "sub": [
+     {
+      "heading": "Will Io ever cool down",
+      "body": [
+       "Io's heating depends on its resonance with Europa and Ganymede keeping its orbit elliptical. If that resonance broke, Io would circularise, flexing would fade and volcanism would decline over geological time. Models suggest the resonance is long-lived, so Io should stay volcanic for the foreseeable future, though exact timescales remain model dependent."
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Bottom line",
+    "body": [
+     "Io is volcanic because Jupiter's gravity flexes it on every 42.5-hour orbit, turning friction into internal heat. About 400 volcanoes resurface the moon, and Juno recorded a hotspot of about 100,000 square kilometres in December 2024, the most powerful event yet seen there.",
+     "Future missions will map how heat escapes and whether a global magma ocean hides below the crust. Until then, Io remains the clearest proof that tides can power a world.",
+     "Continue with our ocean moons article for the icy side of tidal heating, and the NASA Juno sources below for the flyby results."
+    ],
+    "bullets": [
+     "Cause: tidal heating from Jupiter",
+     "About 400 volcanoes",
+     "Record hotspot: December 2024, 100,000 square km",
+     "Same process may warm ocean moons"
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Why is Io the most volcanic body in the solar system?",
+    "a": "Jupiter's gravity stretches and squeezes Io on its elliptical 42.5-hour orbit. Friction heats the interior, melts rock and powers about 400 volcanoes."
+   },
+   {
+    "q": "How many volcanoes does Io have?",
+    "a": "About 400 are estimated. Many are lava lakes and calderas rather than cone-shaped mountains like those on Earth."
+   },
+   {
+    "q": "What was the record Io eruption Juno found?",
+    "a": "A hotspot detected on 27 December 2024 spanning about 100,000 square kilometres, larger than Lake Superior, radiating over 80 trillion watts. NASA announced it in January 2025."
+   },
+   {
+    "q": "How close did Juno fly to Io?",
+    "a": "About 1,500 kilometres above the surface on 30 December 2023 and 3 February 2024, the closest passes in over 20 years."
+   },
+   {
+    "q": "Does Io have an atmosphere?",
+    "a": "Yes, but very thin, mostly sulfur dioxide from volcanoes. Part of it freezes onto the surface at night."
+   },
+   {
+    "q": "Could tidal heating work on exoplanets?",
+    "a": "Yes, in principle. A rocky planet on a close elliptical orbit around a star or giant planet could be heated the same way, which matters for habitability studies."
+   }
+  ],
+  "sources": [
+   {
+    "label": "NASA JPL, Juno Takes Temperature of Jupiter's Fiery Moon Io",
+    "url": "https://www.jpl.nasa.gov/news/nasas-juno-takes-temperature-of-jupiters-fiery-moon-io"
+   }
+  ],
+  "related": [
+   {
+    "label": "Io guide",
+    "href": "/moons/io/"
+   },
+   {
+    "label": "Moons hub",
+    "href": "/moons/"
+   },
+   {
+    "label": "Ocean moons and tidal heating",
+    "href": "/articles/how-do-ocean-moons-stay-warm-tidal-heating/"
+   },
+   {
+    "label": "Could life exist on Europa",
+    "href": "/articles/could-life-exist-on-europa/"
+   },
+   {
+    "label": "Great Red Spot shrinking",
+    "href": "/articles/jupiter-great-red-spot-shrinking/"
+   }
+  ]
+ },
+ {
+  "slug": "types-of-galaxies-explained",
+  "title": "Types of Galaxies: Spiral, Elliptical and Irregular",
+  "cat": "Galaxies",
+  "date": "2027-01-01",
+  "summary": "Galaxies are sorted by shape into spiral, barred spiral, elliptical, lenticular and irregular. Hubble's 1926 system, examples and star formation compared.",
+  "primaryKeyword": "types of galaxies",
+  "image": {
+   "src": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e002154/GSFC_20171208_Archive_e002154~medium.jpg",
+   "title": "Barred spiral galaxy imaged by Hubble",
+   "credit": "NASA/ESA Hubble",
+   "date": "2017-12-08",
+   "alt": "Hubble image of a barred spiral galaxy with a straight bar of stars across its centre and spiral arms curving from the bar ends",
+   "caption": "Barred spiral galaxy imaged by Hubble. The Milky Way is also a barred spiral. Credit: NASA/ESA Hubble, GSFC archive."
+  },
+  "keyFacts": [
+   [
+    "Main types",
+    "Spiral, elliptical, lenticular, irregular"
+   ],
+   [
+    "System",
+    "Edwin Hubble, 1926; tuning fork 1936"
+   ],
+   [
+    "Milky Way type",
+    "Barred spiral"
+   ],
+   [
+    "Spirals share",
+    "About 60 percent, ESA Hubble estimate"
+   ],
+   [
+    "Barred share",
+    "About two thirds of spirals"
+   ],
+   [
+    "Shape driver",
+    "Gas, mergers and angular momentum"
+   ]
+  ],
+  "sections": [
+   {
+    "heading": "Quick answer: shape tells the story",
+    "body": [
+     "Astronomers sort galaxies mainly by shape. The main types are spiral, including barred spiral, elliptical, lenticular and irregular. Shape is not decoration. It reflects how much gas a galaxy has, whether it is still forming stars, and whether it has merged with another galaxy.",
+     "Our Milky Way is a barred spiral, a flat disc with spiral arms and a straight bar of stars across the centre. Andromeda is a spiral. Giant ellipticals dominate the centres of galaxy clusters. The Magellanic Clouds, visible from the southern hemisphere, are irregular galaxies orbiting the Milky Way.",
+     "This guide is global, with examples visible from both hemispheres noted where relevant. Facts were checked against NASA and ESA Hubble sources on 1 January 2027. Space is independent, not an official NASA or ESA publication."
+    ],
+    "table": {
+     "head": [
+      "Type",
+      "Shape",
+      "Gas and star formation",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Spiral",
+       "Flat disc with arms",
+       "Gas rich, active star birth",
+       "Andromeda"
+      ],
+      [
+       "Barred spiral",
+       "Disc, arms from a central bar",
+       "Gas rich, active",
+       "Milky Way"
+      ],
+      [
+       "Elliptical",
+       "Smooth round or oval ball",
+       "Gas poor, mostly old stars",
+       "M87"
+      ],
+      [
+       "Lenticular",
+       "Disc and bulge, no arms",
+       "Little gas, low star birth",
+       "NGC 5866"
+      ],
+      [
+       "Irregular",
+       "No clear shape",
+       "Often gas rich, bursty",
+       "Large Magellanic Cloud"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "Hubble's tuning fork, and its limits",
+    "body": [
+     "Edwin Hubble classified galaxies in 1926 from photographs, then drew his famous tuning fork diagram in 1936. Ellipticals sit on the handle, labelled E0 for round to E7 for elongated. The fork splits into normal spirals, Sa to Sc, and barred spirals, SBa to SBc. Letters run from tight arms and large bulges to loose arms and small bulges.",
+     "Hubble called ellipticals early-type and spirals late-type. Those words describe structure only. The fork is not an evolutionary path, and Hubble himself cautioned against reading it that way. Modern evidence often runs the other direction: mergers of spirals can produce ellipticals.",
+     "Lenticular galaxies, labelled S0, sit at the fork's junction. They have a disc and bulge like spirals but no visible arms and little star formation. They show that the classes blend into each other in real life."
+    ]
+   },
+   {
+    "heading": "Spiral and barred spiral galaxies",
+    "body": [
+     "A spiral galaxy is a rotating disc of stars, gas and dust with arms winding out from a central bulge. Arms are not solid structures. They are regions where gas is compressed, triggering star birth, which is why arms shine blue with young hot stars. ESA Hubble estimates about 60 percent of galaxies are spirals, so most stars live in them.",
+     "In a barred spiral, arms start from the ends of a straight bar through the centre. About two thirds of spiral galaxies have a bar, including the Milky Way. Bars funnel gas inward, feeding central star formation and sometimes the central black hole.",
+     "A worked example helps classify. If a galaxy image shows a flat disc, a bar and arms, it is a barred spiral. If the same disc has no bar, it is a normal spiral. If it has a disc but no arms, think lenticular. Shape first, then check colour and gas."
+    ]
+   },
+   {
+    "heading": "Elliptical galaxies: old, red and gas poor",
+    "body": [
+     "Elliptical galaxies are smooth balls of stars, round to oval, with little structure. Their stars orbit in random directions rather than a flat disc. They hold little cold gas, form few new stars, and shine yellow-red with older stellar populations.",
+     "They range from tiny dwarfs to giant ellipticals with trillions of stars. M87, whose central black hole was imaged in 2019, is a giant elliptical in the Virgo Cluster. The biggest galaxies known are ellipticals, built by repeated mergers that scrambled discs into balls.",
+     "That merger history explains their randomness. When two spirals collide, ordered rotation is destroyed, gas is used up or expelled, and the remnant settles as an elliptical. Our own Milky Way may become one after merging with Andromeda in about 4 to 5 billion years, though details remain uncertain."
+    ],
+    "table": {
+     "head": [
+      "Code",
+      "Meaning",
+      "Look for"
+     ],
+     "rows": [
+      [
+       "E0 to E7",
+       "Elliptical, round to elongated",
+       "Smooth oval, no disc"
+      ],
+      [
+       "S0",
+       "Lenticular",
+       "Disc and bulge, no arms"
+      ],
+      [
+       "Sa to Sc",
+       "Spiral, tight to loose arms",
+       "Disc with arms, no bar"
+      ],
+      [
+       "SBa to SBc",
+       "Barred spiral",
+       "Bar plus arms"
+      ],
+      [
+       "Irr",
+       "Irregular",
+       "No organised shape"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "Irregular and dwarf galaxies",
+    "body": [
+     "Irregular galaxies have no clear shape. NASA notes many were pulled out of shape by a close pass or collision. They are often rich in gas and form stars in bursts. The Large and Small Magellanic Clouds are the best-known examples and are naked-eye sights from southern countries such as Australia, South Africa and Chile.",
+     "Most galaxies are actually dwarfs, small systems with far fewer stars than the Milky Way. Dwarfs tend to be elliptical or irregular. ESA Hubble notes the Milky Way has at least 14 dwarf satellite galaxies, and surveys keep finding more faint ones.",
+     "Dwarfs matter because they are building blocks. Large galaxies grew partly by absorbing dwarfs, and the surviving dwarfs preserve clues about dark matter and early galaxy formation."
+    ],
+    "sub": [
+     {
+      "heading": "Colour as a quick clue",
+      "body": [
+       "Blue galaxies are forming stars, because young massive stars shine blue and die fast. Red galaxies are dominated by old stars. Astronomers plot colour against mass and find a blue cloud of star-forming galaxies and a red sequence of quiet ones. Colour plus shape gives a fast first classification before spectra confirm it."
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Active galaxies: a second way to sort",
+    "body": [
+     "Shape is one axis. Activity is another. In an active galaxy, the centre outshines the stars, powered by gas falling into a supermassive black hole. Quasars are the most luminous examples. A galaxy can be both a spiral by shape and active by centre, so the two labels answer different questions.",
+     "Seyfert galaxies, found by Carl Seyfert in 1943, are active spirals with bright cores. Radio galaxies shoot jets from elliptical hosts. Keeping shape and activity separate avoids most classification confusion in popular articles.",
+     "For readers, the practical test is simple. Ask first what the galaxy looks like, then ask what its centre is doing. Two answers, two systems, no contradiction."
+    ],
+    "sub": [
+     {
+      "heading": "Peculiar galaxies",
+      "body": [
+       "Some galaxies fit no class cleanly because a merger is in progress, with tails, rings or double nuclei. Hubble called these peculiar. They are not a separate species. They are galaxies caught mid-transformation, valuable precisely because they show type changing in action, as the Antennae galaxies do."
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Bottom line",
+    "body": [
+     "The main galaxy types are spiral, barred spiral, elliptical, lenticular and irregular, from Hubble's 1926 shape system. Spirals are gas rich and forming stars. Ellipticals are gas poor and old. Irregulars are often disturbed. The Milky Way is a barred spiral.",
+     "Shape records history: gas supply, rotation and mergers. That is why a century-old classification still works, as long as nobody reads the tuning fork as a timeline.",
+     "Explore our galaxies hub and Milky Way guide next, then the NASA and ESA sources below for the classification in full."
+    ],
+    "bullets": [
+     "Spiral: disc with arms, star forming",
+     "Elliptical: smooth ball, old stars",
+     "Irregular: disturbed shape",
+     "Milky Way: barred spiral"
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "What are the main types of galaxies?",
+    "a": "Spiral, barred spiral, elliptical, lenticular and irregular, sorted by shape using Hubble's 1926 system."
+   },
+   {
+    "q": "What type of galaxy is the Milky Way?",
+    "a": "A barred spiral. It has a flat disc, spiral arms and a straight bar of stars across the centre."
+   },
+   {
+    "q": "Which galaxy type is most common?",
+    "a": "Spirals are about 60 percent of galaxies by ESA Hubble estimate, though most individual galaxies are small dwarfs that tend to be elliptical or irregular."
+   },
+   {
+    "q": "What is a lenticular galaxy?",
+    "a": "A galaxy with a disc and central bulge like a spiral but no visible arms and little star formation, labelled S0."
+   },
+   {
+    "q": "Do galaxies change type?",
+    "a": "Yes. Mergers can turn spirals into ellipticals, and close passes can distort galaxies into irregulars. The tuning fork is not an evolution path."
+   },
+   {
+    "q": "What is an active galaxy?",
+    "a": "A galaxy whose centre outshines its stars because gas is falling into a supermassive black hole. Activity is separate from shape type."
+   }
+  ],
+  "sources": [
+   {
+    "label": "ESA CESAR, Galaxies booklet and Hubble tuning fork",
+    "url": "https://cesar.esa.int/upload/201809/galaxies_booklet.pdf"
+   },
+   {
+    "label": "NASA Imagine the Universe, Characteristics of Galaxies",
+    "url": "https://imagine.gsfc.nasa.gov/educators/galaxies/imagine/characteristics.html"
+   }
+  ],
+  "related": [
+   {
+    "label": "Galaxies hub",
+    "href": "/galaxies/"
+   },
+   {
+    "label": "Milky Way guide",
+    "href": "/galaxies/milky-way/"
+   },
+   {
+    "label": "Spiral galaxies",
+    "href": "/galaxies/spiral/"
+   },
+   {
+    "label": "Elliptical galaxies",
+    "href": "/galaxies/elliptical/"
+   },
+   {
+    "label": "When galaxies collide",
+    "href": "/articles/what-happens-when-galaxies-collide-milky-way-andromeda/"
+   }
+  ]
+ },
+ {
+  "slug": "what-is-a-white-dwarf",
+  "title": "What Is a White Dwarf? The Dense Core Stars Leave Behind",
+  "cat": "Stars",
+  "date": "2027-01-01",
+  "summary": "A white dwarf packs about half the Sun's mass into an Earth-sized ball. Sirius B, the Chandrasekhar limit of 1.44 solar masses and the Sun's future explained.",
+  "primaryKeyword": "what is a white dwarf",
+  "image": {
+   "src": "https://images-assets.nasa.gov/image/white_dwarf_disk_final/white_dwarf_disk_final~medium.jpg",
+   "title": "Ancient white dwarf encircled by rings, artist concept",
+   "credit": "NASA/JPL-Caltech",
+   "date": "2019-02-19",
+   "alt": "Artist concept of a white dwarf star surrounded by glowing rings of dust from a shredded asteroid",
+   "caption": "Artist concept of a white dwarf with dust rings. Credit: NASA/JPL-Caltech, NASA Image Library white_dwarf_disk_final."
+  },
+  "keyFacts": [
+   [
+    "Typical mass",
+    "About half the Sun's mass"
+   ],
+   [
+    "Typical size",
+    "About the size of Earth"
+   ],
+   [
+    "Maximum mass",
+    "About 1.44 solar masses, Chandrasekhar limit"
+   ],
+   [
+    "Famous example",
+    "Sirius B, 1.018 solar masses"
+   ],
+   [
+    "Progenitor stars",
+    "Under about 8 solar masses"
+   ],
+   [
+    "Sun's fate",
+    "White dwarf in about 5 billion years"
+   ]
+  ],
+  "sections": [
+   {
+    "heading": "Quick answer: a stellar core with no fuel left",
+    "body": [
+     "A white dwarf is the hot, dense core left behind when a star like the Sun runs out of fuel and sheds its outer layers. It no longer fuses elements. It simply cools, slowly, over billions of years. A typical white dwarf holds about half the Sun's mass in a ball only slightly larger than Earth.",
+     "That density is hard to picture. A worked example helps: at a typical density near a billion kilograms per cubic metre, a teaspoon of white dwarf matter, 5 cubic centimetres, would weigh about 5 tonnes on Earth. The arithmetic is density times volume, and the result is roughly an elephant in a teaspoon.",
+     "This article is global in scope, using metric units with imperial equivalents. Figures were checked against NASA and peer-reviewed sources on 1 January 2027. Space is an independent publication, not an official NASA site."
+    ],
+    "table": {
+     "head": [
+      "Object",
+      "Mass",
+      "Size",
+      "Density clue"
+     ],
+     "rows": [
+      [
+       "Earth",
+       "1 Earth mass",
+       "12,742 km across",
+       "5,513 kg per cubic metre"
+      ],
+      [
+       "Typical white dwarf",
+       "About 0.5 solar masses",
+       "Earth-sized",
+       "About a billion kg per cubic metre"
+      ],
+      [
+       "Sirius B",
+       "1.018 solar masses",
+       "About 11,260 km across",
+       "About 2.7 tonnes per cubic centimetre"
+      ],
+      [
+       "Sun today",
+       "1 solar mass",
+       "1.39 million km across",
+       "Far less dense than a white dwarf"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "How a star becomes a white dwarf",
+    "body": [
+     "Stars under about 8 solar masses, including the Sun, end gently compared with supernovae. After burning hydrogen, then helium, the core contracts while outer layers swell into a red giant. Later the star sheds those layers as a planetary nebula, a glowing shell with nothing to do with planets.",
+     "What remains is mostly carbon and oxygen, the ash of helium fusion, compressed by gravity. No fusion supports it. Instead, electron degeneracy pressure holds it up: electrons resist being squeezed into the same quantum state, and that resistance balances gravity.",
+     "The Sun should reach this stage in about 5 billion years. Earth will be scorched during the red giant phase long before the white dwarf remains. The white dwarf Sun will then cool for longer than the current age of the universe."
+    ]
+   },
+   {
+    "heading": "Sirius B: the white dwarf you can almost see",
+    "body": [
+     "Sirius B is the nearest and best measured white dwarf, companion to Sirius, the brightest star in Earth's night sky, 8.6 light-years away. It was glimpsed in 1862 after its gravity made Sirius wobble. Hubble measurements give it 1.018 solar masses in a radius of about 5,630 kilometres, smaller than Earth.",
+     "Its surface is about 25,000 kelvin, far hotter than the Sun, yet it is roughly 10,000 times fainter than Sirius A because it is so small. Hot but tiny means dim. That paradox is how astronomers first knew white dwarfs were dense.",
+     "From countries in both hemispheres, Sirius is an easy naked-eye star. Sirius B itself needs a good telescope and careful observing because of the glare. Locality changes the view, not the physics."
+    ]
+   },
+   {
+    "heading": "The Chandrasekhar limit: a hard ceiling",
+    "body": [
+     "In 1930, Subrahmanyan Chandrasekhar showed electron pressure can support only so much mass. Above about 1.44 solar masses, a carbon-oxygen white dwarf cannot remain stable. Gravity wins. This ceiling is the Chandrasekhar limit, and every measured white dwarf sits below it.",
+     "More massive white dwarfs are smaller, the opposite of everyday objects. Add mass and gravity squeezes the star tighter until electrons move near light speed and pressure stops keeping up. Sirius B, at 1.018 solar masses, is safely below the limit yet already smaller than Earth.",
+     "Chandrasekhar's result was doubted at first, then vindicated. He shared the Nobel Prize in Physics in 1983. The limit also explains one of the universe's most useful explosions, covered next."
+    ],
+    "table": {
+     "head": [
+      "Stage",
+      "What happens",
+      "Timescale"
+     ],
+     "rows": [
+      [
+       "Main sequence",
+       "Hydrogen fusion, like the Sun today",
+       "Billions of years"
+      ],
+      [
+       "Red giant",
+       "Outer layers swell and cool",
+       "Hundreds of millions of years"
+      ],
+      [
+       "Planetary nebula",
+       "Outer layers shed",
+       "Tens of thousands of years"
+      ],
+      [
+       "White dwarf",
+       "Dense core cools slowly",
+       "Billions of years and longer"
+      ],
+      [
+       "Black dwarf",
+       "Fully cooled, theoretical",
+       "Longer than universe age so far"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "Type Ia supernovae and polluted white dwarfs",
+    "body": [
+     "If a white dwarf gains mass from a companion star or merges with another white dwarf and approaches the Chandrasekhar limit, carbon fusion can ignite through the whole star at once. The result is a Type Ia supernova, briefly outshining a galaxy. Because the trigger mass is consistent, these explosions help measure cosmic distances.",
+     "White dwarfs also reveal exoplanet chemistry. Many show traces of rock-forming elements in their atmospheres, from shredded asteroids falling in. Astronomers read those spectra to learn what distant rocky worlds were made of, long after the planets themselves are gone.",
+     "Dust rings around some white dwarfs, like the artist concept above, are the remains of those shredded bodies. A dead star becomes a forensic tool for dead planets."
+    ],
+    "sub": [
+     {
+      "heading": "White dwarfs in binary systems",
+      "body": [
+       "Many white dwarfs have companions. Material can flow from the companion onto the white dwarf, triggering nova eruptions, surface explosions that brighten the system for weeks without destroying the star. Novae differ from Type Ia supernovae, which destroy the white dwarf entirely. Keeping that distinction straight prevents most headline confusion."
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Cooling, black dwarfs and honest limits",
+    "body": [
+     "A white dwarf cools by radiating stored heat. Young ones are white-hot, older ones yellow, then red and dim. Given enough time, one would cool to a black dwarf, cold and dark. The universe is 13.8 billion years old, not old enough for any black dwarf to exist yet. They are a prediction, not an observation.",
+     "White dwarfs are not neutron stars. Neutron stars come from more massive stars, pack over a solar mass into a city-sized ball, and are held up by neutron degeneracy. Confusing the two is common. Mass of the parent star decides which remnant forms.",
+     "That boundary, about 8 solar masses for white dwarf progenitors, is approximate and depends on composition and mass loss. Astronomy keeps the uncertainty stated rather than pretending a sharp line."
+    ],
+    "sub": [
+     {
+      "heading": "The oldest white dwarfs date the galaxy",
+      "body": [
+       "Because white dwarfs cool at predictable rates, the faintest ones in a star cluster set a minimum age for that cluster. Astronomers use white dwarf cooling ages to date the Milky Way's disc and halo independently of other methods. Agreement between methods strengthens confidence in the galaxy's roughly 13 billion year history."
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Bottom line",
+    "body": [
+     "A white dwarf is the Earth-sized, Sun-mass-scale core a low-mass star leaves behind, held up by electron pressure and capped at about 1.44 solar masses by the Chandrasekhar limit. Sirius B is the textbook example, and the Sun will become one in about 5 billion years.",
+     "They cool almost forever, sometimes explode as Type Ia supernovae, and carry chemical fingerprints of destroyed planets. Few objects pack so much physics into so small a ball.",
+     "Read our stars hub and how stars die next, then the sources below for Sirius B measurements."
+    ],
+    "bullets": [
+     "Earth-sized, about half a solar mass typically",
+     "Maximum about 1.44 solar masses",
+     "Sirius B: 1.018 solar masses, smaller than Earth",
+     "Sun becomes one in about 5 billion years"
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "What is a white dwarf in simple words?",
+    "a": "The dense, Earth-sized core left when a star like the Sun sheds its outer layers. It has no fusion and slowly cools over billions of years."
+   },
+   {
+    "q": "How dense is a white dwarf?",
+    "a": "A typical one is near a billion kilograms per cubic metre. A teaspoon would weigh about 5 tonnes on Earth."
+   },
+   {
+    "q": "What is the Chandrasekhar limit?",
+    "a": "The maximum stable white dwarf mass, about 1.44 solar masses, calculated by Subrahmanyan Chandrasekhar in 1930."
+   },
+   {
+    "q": "Will the Sun become a white dwarf?",
+    "a": "Yes, in about 5 billion years, after a red giant phase and shedding its outer layers as a planetary nebula."
+   },
+   {
+    "q": "What is Sirius B?",
+    "a": "The nearest well-measured white dwarf, companion to Sirius at 8.6 light-years. It has 1.018 solar masses in a ball smaller than Earth."
+   },
+   {
+    "q": "Do black dwarfs exist?",
+    "a": "Not yet. A fully cooled white dwarf would take longer than the 13.8 billion year age of the universe, so black dwarfs are theoretical."
+   }
+  ],
+  "sources": [
+   {
+    "label": "NASA Hubble, Measuring a White Dwarf Star (Sirius B)",
+    "url": "https://science.nasa.gov/missions/hubble/measuring-a-white-dwarf-star/"
+   },
+   {
+    "label": "NASA Hubble, The Dog Star Sirius and its Tiny Companion",
+    "url": "https://science.nasa.gov/asset/hubble/the-dog-star-sirius-and-its-tiny-companion/"
+   }
+  ],
+  "related": [
+   {
+    "label": "White dwarfs guide",
+    "href": "/stars/white-dwarfs/"
+   },
+   {
+    "label": "Stars hub",
+    "href": "/stars/"
+   },
+   {
+    "label": "How stars die",
+    "href": "/articles/how-do-stars-die/"
+   },
+   {
+    "label": "What is a neutron star",
+    "href": "/articles/what-is-a-neutron-star/"
+   },
+   {
+    "label": "What is a magnetar",
+    "href": "/articles/what-is-a-magnetar/"
+   }
+  ]
+ },
+ {
+  "slug": "what-happens-if-you-fall-into-a-black-hole",
+  "title": "What Happens If You Fall Into a Black Hole?",
+  "cat": "Black Holes",
+  "date": "2027-01-01",
+  "summary": "Into a small black hole, tides tear you apart outside the horizon. Into a supermassive one, you cross alive, then spaghettification follows. NASA.",
+  "primaryKeyword": "what happens if you fall into a black hole",
+  "image": {
+   "src": "https://images-assets.nasa.gov/image/PIA25440/PIA25440~medium.jpg",
+   "title": "A Black Hole Destroys a Star, illustration",
+   "credit": "NASA/JPL-Caltech",
+   "date": "2022-12-20",
+   "alt": "Artist illustration of a black hole tearing a star into a stream of glowing gas spiralling into its accretion disk",
+   "caption": "Artist illustration of a black hole destroying a star. Credit: NASA/JPL-Caltech, NASA Image Library PIA25440."
+  },
+  "keyFacts": [
+   [
+    "Killer",
+    "Tidal forces, not the horizon itself"
+   ],
+   [
+    "Small black hole",
+    "Torn apart before crossing"
+   ],
+   [
+    "Supermassive",
+    "Cross horizon alive, destroyed inside"
+   ],
+   [
+    "Milky Way centre",
+    "4.3 million solar masses"
+   ],
+   [
+    "Horizon span there",
+    "About 25 million km across"
+   ],
+   [
+    "Escape after crossing",
+    "Impossible, even for light"
+   ]
+  ],
+  "sections": [
+   {
+    "heading": "Quick answer: size decides where you die",
+    "body": [
+     "If you fall into a stellar-mass black hole, tidal forces tear you apart before you reach the event horizon. If you fall into a supermassive black hole like the 4.3 million solar mass giant at the Milky Way's centre, you can cross the horizon alive and notice nothing special at the crossing itself. Destruction comes later, deeper inside.",
+     "The process is called spaghettification, a term popularised by Stephen Hawking. Gravity pulls harder on the part of you nearer the black hole than the part farther away. That difference stretches you lengthwise and squeezes you sideways, into a long thin stream.",
+     "This is a thought experiment for readers everywhere, using kilometres with miles in brackets. It follows NASA Goddard's 2024 visualisation and black hole explainers, checked on 1 January 2027. Space is independent, not an official NASA publication."
+    ],
+    "table": {
+     "head": [
+      "Black hole type",
+      "Mass",
+      "Where tides kill"
+     ],
+     "rows": [
+      [
+       "Stellar-mass",
+       "Up to about 30 solar masses",
+       "Outside the horizon"
+      ],
+      [
+       "Intermediate",
+       "Hundreds to thousands of solar masses",
+       "Near the horizon"
+      ],
+      [
+       "Supermassive",
+       "Millions to billions of solar masses",
+       "Well inside the horizon"
+      ],
+      [
+       "Sagittarius A star",
+       "4.3 million solar masses",
+       "Inside, after crossing"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "Tidal forces: the real killer",
+    "body": [
+     "Tides come from difference, not strength alone. The Moon's gravity pulls Earth's near side harder than its far side, raising ocean tides. Near a black hole, that difference across a human body grows extreme because so much mass is packed so small, letting you approach very close to all of it.",
+     "NASA Goddard astrophysicist Jeremy Schnittman, who built the 2024 fall visualisation, puts it plainly: if you have the choice, fall into a supermassive black hole. Stellar-mass holes have small horizons and stronger tidal forces at the horizon, ripping objects apart before arrival.",
+     "A worked example uses the Schwarzschild radius, about 2.95 kilometres per solar mass. For Sagittarius A star at 4.3 million solar masses, multiply: 2.95 times 4.3 million is about 12.7 million kilometres radius, or about 25 million kilometres across. NASA's simulation gives the same horizon span, about 17 percent of the Earth-Sun distance. Bigger horizon, gentler tides at crossing."
+    ]
+   },
+   {
+    "heading": "The fall, as NASA simulated it",
+    "body": [
+     "NASA's supercomputer visualisation follows a camera falling toward a supermassive black hole like ours. In real time the camera takes about 3 hours to reach the horizon, making almost two 30-minute orbits on the way. The accretion disc of hot glowing gas and background stars warp and brighten as gravity bends light.",
+     "An outside watcher sees something different. The falling camera appears to slow, redden and freeze just shy of the horizon, fading as its light stretches to longer wavelengths. That is gravitational time dilation. The faller, by their own clock, crosses in finite time and notices no wall or flash.",
+     "Both views are correct in relativity. Time itself runs differently near extreme gravity. The horizon is a point of no return for signals, not a physical surface you crash into."
+    ]
+   },
+   {
+    "heading": "Inside the horizon: no way back",
+    "body": [
+     "Once inside, space-time flows inward faster than light in the sense that every path leads toward the centre, the singularity. Turning around is as impossible as moving backward in time outside. Even light aimed outward ends up falling inward.",
+     "In NASA's simulation, spaghettification becomes destructive about 12.8 seconds after crossing, roughly 128,000 kilometres from the singularity. Stretching and squeezing grow without limit as the centre approaches. At the singularity, present physics breaks down. General relativity predicts infinite density, which scientists read as the theory reaching its limit, not a literal description.",
+     "Quantum gravity, still unfinished, is needed there. Honest articles say so. Claims about what lies beyond, including wormholes or new universes, are speculation, not measurement."
+    ],
+    "table": {
+     "head": [
+      "Stage",
+      "Faller experiences",
+      "Outside watcher sees"
+     ],
+     "rows": [
+      [
+       "Approach",
+       "Orbits, warped sky, brightening disc",
+       "Normal approach, then slowing"
+      ],
+      [
+       "Horizon crossing",
+       "Nothing locally special",
+       "Image freezes and fades"
+      ],
+      [
+       "Inside",
+       "All paths lead inward",
+       "Nothing, no signal escapes"
+      ],
+      [
+       "Near singularity",
+       "Spaghettification, then physics unknown",
+       "Nothing"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "Stars get the same treatment: tidal disruption",
+    "body": [
+     "Astronomers watch this physics happen to stars. When a star passes too close to a supermassive black hole, tides rip it into a stream of gas, a tidal disruption event. Part of the gas forms a glowing disc and flares in X-rays and visible light for months.",
+     "NASA describes black holes ripping some stars apart this way, and simulations show the stream wrapping around the hole. With supermassive holes, a related effect can flatten a star like a pancake and trigger a thermonuclear flash, sometimes called pancake detonation.",
+     "These events are real observations, not only theory. They confirm tidal physics at scales no laboratory can reach, and they let astronomers weigh otherwise quiet black holes."
+    ],
+    "sub": [
+     {
+      "heading": "What about rotating black holes",
+      "body": [
+       "Real black holes spin. Rotation drags space-time around, creating an ergosphere where nothing can stay still, and changes the horizon shape. Falling into a spinning hole adds frame-dragging effects, and theory allows stranger paths inside. The headline results stay: tides kill, the horizon is one-way, and the singularity ends the fall."
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Common myths, corrected",
+    "body": [
+     "Black holes do not suck like vacuum cleaners. From a safe distance, their gravity behaves like any mass. Replace the Sun with a same-mass black hole and Earth's orbit would barely change, though sunlight would vanish. Danger begins only when you get too close to maintain a stable orbit.",
+     "You would not see your own back, travel to another universe as an established fact, or survive by holding a rope. A rope cannot pull you out after crossing, because no signal or force can travel outward past the horizon.",
+     "Hawking radiation is real theory with strong support, but it evaporates black holes extremely slowly. It does not rescue a faller. For a supermassive hole, evaporation takes far longer than the current age of the universe."
+    ],
+    "sub": [
+     {
+      "heading": "Could you orbit close instead",
+      "body": [
+       "Stable orbits exist down to a limit called the innermost stable circular orbit, closer for spinning holes. Accretion discs end near there, which is why disc brightness helps measure spin. Orbiting is safe physics. Falling is the point of no return. The difference is energy and angular momentum, not courage."
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Bottom line",
+    "body": [
+     "Falling into a black hole, tides decide your fate. Small holes tear you apart outside the horizon. Supermassive holes let you cross alive, then spaghettification destroys you inside, and no signal ever returns. Outside watchers see you freeze and fade at the edge.",
+     "That strange double view, finite fall for you and frozen image for them, is general relativity working as tested. The singularity remains where physics runs out.",
+     "Read our black holes hub and event horizon guide next, then NASA's visualisation source below."
+    ],
+    "bullets": [
+     "Small hole: torn apart outside",
+     "Supermassive: cross alive, die inside",
+     "Outside view: freeze and fade",
+     "No escape after crossing"
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Would you die before crossing the event horizon?",
+    "a": "It depends on mass. Stellar-mass black holes tear you apart outside the horizon. Supermassive ones have gentler horizon tides, so you cross alive and are destroyed inside."
+   },
+   {
+    "q": "What is spaghettification?",
+    "a": "Stretching by tidal forces: gravity pulls harder on your nearer side than your farther side, elongating you while squeezing you sideways. Hawking popularised the term."
+   },
+   {
+    "q": "What does an outside watcher see?",
+    "a": "The faller appears to slow, redden and freeze just outside the horizon, fading away. The faller's own clock shows a finite crossing time."
+   },
+   {
+    "q": "How big is the Milky Way black hole horizon?",
+    "a": "Sagittarius A star has 4.3 million solar masses. Its horizon spans about 25 million kilometres, roughly 17 percent of the Earth-Sun distance."
+   },
+   {
+    "q": "Can anything escape a black hole?",
+    "a": "Nothing after crossing the horizon, not even light. Hawking radiation is a separate slow evaporation process, not an escape route."
+   },
+   {
+    "q": "What is a tidal disruption event?",
+    "a": "A star torn into a gas stream by a black hole's tides, producing a bright flare. Astronomers observe these events with telescopes."
+   }
+  ],
+  "sources": [
+   {
+    "label": "NASA, What Happens When Something Gets Too Close to a Black Hole",
+    "url": "https://science.nasa.gov/universe/what-happens-when-something-gets-too-close-to-a-black-hole"
+   },
+   {
+    "label": "NASA, New Black Hole Visualization Takes Viewers Beyond the Brink",
+    "url": "https://science.nasa.gov/universe/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/"
+   }
+  ],
+  "related": [
+   {
+    "label": "Black Holes hub",
+    "href": "/black-holes/"
+   },
+   {
+    "label": "Event horizon guide",
+    "href": "/black-holes/event-horizon/"
+   },
+   {
+    "label": "What is a black hole",
+    "href": "/articles/what-is-a-black-hole/"
+   },
+   {
+    "label": "Dormant black holes",
+    "href": "/articles/what-is-a-dormant-black-hole/"
+   },
+   {
+    "label": "Gravitational lensing",
+    "href": "/articles/how-does-gravitational-lensing-work/"
+   }
+  ]
+ },
+ {
+  "slug": "how-many-exoplanets-have-been-discovered",
+  "title": "How Many Exoplanets Have Been Discovered? 2027 Count",
+  "cat": "Exoplanets",
+  "date": "2027-01-01",
+  "summary": "Over 6,400 confirmed exoplanets by December 2026, passing 6,000 in September 2025. NASA archive count, discovery methods and planet types in tables.",
+  "primaryKeyword": "how many exoplanets have been discovered",
+  "image": {
+   "src": "https://images-assets.nasa.gov/image/PIA22193/PIA22193~small.jpg",
+   "title": "Kepler-90 system compared to our solar system, artist concept",
+   "credit": "NASA/Ames Research Center/Wendy Stenzel",
+   "date": "2017-12-14",
+   "alt": "Artist concept comparing the Kepler-90 planetary system with eight planets to our own solar system",
+   "caption": "Kepler-90 system compared with our solar system, artist concept. Credit: NASA/Ames Research Center/Wendy Stenzel, PIA22193."
+  },
+  "keyFacts": [
+   [
+    "Confirmed",
+    "Over 6,400 by December 2026"
+   ],
+   [
+    "Milestone",
+    "6,000 reached September 2025"
+   ],
+   [
+    "Archive reading",
+    "6,476 on 8 December 2026"
+   ],
+   [
+    "Candidates waiting",
+    "Thousands more"
+   ],
+   [
+    "Main method",
+    "Transit, about three quarters"
+   ],
+   [
+    "First around Sun-like star",
+    "51 Pegasi b, 1995"
+   ]
+  ],
+  "sections": [
+   {
+    "heading": "Quick answer: more than 6,400 confirmed worlds",
+    "body": [
+     "Astronomers have confirmed more than 6,400 exoplanets, planets orbiting stars other than the Sun. The NASA Exoplanet Archive counter read 6,476 confirmed planets on 8 December 2026. NASA announced the 6,000 milestone on 17 September 2025, with thousands more candidates awaiting confirmation.",
+     "Counts move weekly as follow-up observations confirm candidates. That is why this article dates its figure. Any page giving an exact total without a date is already out of date.",
+     "This is a global catalogue, maintained by the NASA Exoplanet Science Institute at Caltech and IPAC in the United States, with discoveries from telescopes in space and in countries including Chile, Spain and Australia. Figures checked 1 January 2027. Space is independent, not an official NASA site."
+    ],
+    "table": {
+     "head": [
+      "Milestone",
+      "Date",
+      "Time taken"
+     ],
+     "rows": [
+      [
+       "First 1,000 confirmed",
+       "About 2014",
+       "Roughly 18 years from 1995"
+      ],
+      [
+       "5,000 confirmed",
+       "21 March 2022",
+       "About 8 more years"
+      ],
+      [
+       "6,000 confirmed",
+       "17 September 2025",
+       "Under 4 more years"
+      ],
+      [
+       "6,476 in archive",
+       "8 December 2026",
+       "About 15 months later"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "How the count is kept, and why catalogues differ",
+    "body": [
+     "The NASA Exoplanet Archive lists planets with peer-reviewed orbital or physical properties and follow-up that makes a false positive unlikely. It is a confirmation catalogue, not a list of every signal. Candidates from TESS, Kepler and other surveys wait in separate tables until evidence firms up.",
+     "Other catalogues use different rules. The Extrasolar Planets Encyclopaedia in Paris includes heavier objects and free-floating planets, so its total runs higher. Neither is wrong. They answer slightly different questions, and honest reporting names the catalogue.",
+     "A worked example shows the pace. From 5,000 in March 2022 to 6,000 in September 2025 is 1,000 planets in about 3.5 years, roughly 286 confirmations a year. That average hides batch releases, but it shows discovery is now industrial in scale."
+    ]
+   },
+   {
+    "heading": "How exoplanets are found",
+    "body": [
+     "Most confirmed exoplanets were found by the transit method: a planet crosses its star and dims the light by a tiny, regular amount. NASA's Kepler and TESS missions made transits dominant, about three quarters of confirmations at the 6,000 milestone. Radial velocity, measuring a star's wobble, accounts for roughly a fifth.",
+     "Direct imaging photographs the planet itself, hard because stars outshine planets by billions to one. Microlensing uses gravity to magnify a background star as a planet system passes in front. Each method favours different planets, so the catalogue is biased toward large, close-in worlds.",
+     "That bias matters. Absence of Earth twins in the list does not mean they are rare. It means they are hard to detect. Correcting for bias, astronomers estimate planets are common, likely at least one per star on average in the Milky Way, though that is an inference, not a count."
+    ],
+    "table": {
+     "head": [
+      "Method",
+      "Signal",
+      "Share at 6,000 milestone",
+      "Favours"
+     ],
+     "rows": [
+      [
+       "Transit",
+       "Star dims regularly",
+       "About 74 percent",
+       "Close-in, larger planets"
+      ],
+      [
+       "Radial velocity",
+       "Star wobbles",
+       "About 19 percent",
+       "Massive, close planets"
+      ],
+      [
+       "Direct imaging",
+       "Planet photographed",
+       "About 1 to 2 percent",
+       "Young, wide-orbit giants"
+      ],
+      [
+       "Microlensing",
+       "Gravity magnifies background star",
+       "Small share",
+       "Distant, cold planets"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "What kinds of planets dominate the list?",
+    "body": [
+     "At the 6,007 total in September 2025, NASA's breakdown listed about 2,035 Neptune-like planets, 1,984 gas giants, 1,761 super-Earths, 220 terrestrial-type planets and a few undetermined. Super-Earths and mini-Neptunes, sizes between Earth and Neptune, are common in the catalogue yet absent from our solar system.",
+     "Hot Jupiters, gas giants roasting close to their stars, were early surprises. 51 Pegasi b, found in 1995 around a Sun-like star, is one. The first confirmed exoplanets of all, in 1992, orbit a pulsar, a dead star, and remain among the strangest worlds known.",
+     "Earth-sized planets in habitable zones, where liquid water could exist on a surface, number in the dozens among well-characterised cases. Habitable zone means distance only. Atmosphere, geology and star activity decide actual habitability, and none is confirmed inhabited."
+    ]
+   },
+   {
+    "heading": "Telescopes behind the numbers",
+    "body": [
+     "Kepler, launched 2009, stared at one patch of sky and found thousands. TESS, launched 2018, surveys the whole sky for planets around bright nearby stars, ideal for follow-up. Ground telescopes confirm masses and atmospheres. The James Webb Space Telescope now reads exoplanet atmospheres by starlight filtering through them.",
+     "ESA's Gaia mission adds astrometry, precise star positions that reveal wobbles, with large candidate lists from its data releases. NASA's Roman telescope, planned for launch in the late 2020s, is expected to find many thousands more by microlensing. Projections are labelled as projections, not results.",
+     "Locality note: discovery is international. A planet may be spotted by a space telescope, confirmed from Chile, and characterised from Hawaii or Spain. Country labels in headlines usually name only one step."
+    ],
+    "sub": [
+     {
+      "heading": "Systems with many planets",
+      "body": [
+       "Some stars host many known planets. Kepler-90 has eight, matching our solar system count, and TRAPPIST-1 has seven Earth-sized worlds. Multi-planet systems show planet formation commonly produces families, not singletons. Our solar system looks normal in count, even if its exact layout, with no super-Earth, may be unusual."
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "What the count does not tell us",
+    "body": [
+     "Six thousand confirmed planets does not mean six thousand Earths. Most are larger, hotter or closer to their stars than Earth. It also does not mean life is common. No exoplanet has confirmed life, and biosignature claims need extraordinary checking, as our biosignature article explains.",
+     "The count also understates reality. Thousands of candidates await confirmation, and detection bias hides small distant planets. The true number in the Milky Way is likely in the hundreds of billions, inferred statistically. Keep confirmed, candidate and inferred in separate columns and the science stays clear.",
+     "For the live figure, use the NASA Exoplanet Archive linked below. For methods in depth, read our how exoplanets are found article."
+    ],
+    "table": {
+     "head": [
+      "Category",
+      "Meaning",
+      "Example status"
+     ],
+     "rows": [
+      [
+       "Confirmed",
+       "Peer-reviewed, false positive unlikely",
+       "6,476 on 8 Dec 2026"
+      ],
+      [
+       "Candidate",
+       "Signal awaiting confirmation",
+       "Thousands"
+      ],
+      [
+       "Inferred total",
+       "Statistical estimate for the galaxy",
+       "Hundreds of billions, not a count"
+      ]
+     ]
+    },
+    "sub": [
+     {
+      "heading": "Atmospheres are the next frontier",
+      "body": [
+       "Counting planets is giving way to characterising them. Webb and large ground telescopes measure water, carbon dioxide and methane in some atmospheres. Each spectrum is hard won and easy to overinterpret. A gas detection is not a life detection, and careful teams state uncertainties before journalists simplify them."
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Bottom line",
+    "body": [
+     "More than 6,400 exoplanets are confirmed, with the NASA archive at 6,476 on 8 December 2026, after passing 6,000 in September 2025. Transits found about three quarters. Thousands of candidates wait, and the true galactic total is far larger.",
+     "Quote the catalogue and date with any total. That single habit separates reliable reporting from stale numbers.",
+     "Explore our exoplanets hub and habitable zone guide next, then the archive itself below."
+    ],
+    "bullets": [
+     "Over 6,400 confirmed, dated count",
+     "6,000 milestone: September 2025",
+     "Transit method dominates",
+     "Candidates and inferred totals are separate"
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "How many exoplanets are confirmed?",
+    "a": "More than 6,400. The NASA Exoplanet Archive read 6,476 confirmed planets on 8 December 2026, after NASA announced 6,000 in September 2025."
+   },
+   {
+    "q": "When was the first exoplanet found?",
+    "a": "The first confirmed exoplanets were announced in 1992 around a pulsar. 51 Pegasi b in 1995 was the first around a Sun-like star."
+   },
+   {
+    "q": "How are most exoplanets discovered?",
+    "a": "By transits, when a planet dims its star regularly. Transits account for about three quarters of confirmations, led by Kepler and TESS."
+   },
+   {
+    "q": "Why do different websites give different totals?",
+    "a": "Catalogues use different rules. The Paris encyclopaedia includes heavier and free-floating objects, so it lists more than the NASA archive."
+   },
+   {
+    "q": "How many Earth-like planets are there?",
+    "a": "Dozens of roughly Earth-sized planets in habitable zones are well characterised. None is confirmed to have life or Earth-like conditions in full."
+   },
+   {
+    "q": "How many exoplanets exist in total?",
+    "a": "Probably hundreds of billions in the Milky Way by statistical inference. Confirmed planets are only the detectable tip."
+   }
+  ],
+  "sources": [
+   {
+    "label": "NASA Exoplanet Archive, 2025 news and 6,000 milestone",
+    "url": "https://exoplanetarchive.ipac.caltech.edu/docs/2025news.html"
+   },
+   {
+    "label": "NASA, 30 Years of Exoplanets",
+    "url": "https://science.nasa.gov/exoplanets/30-years-of-exoplanets-compilation"
+   }
+  ],
+  "related": [
+   {
+    "label": "Exoplanets hub",
+    "href": "/exoplanets/"
+   },
+   {
+    "label": "Confirmed exoplanets",
+    "href": "/exoplanets/confirmed/"
+   },
+   {
+    "label": "How exoplanets are found",
+    "href": "/articles/how-exoplanets-are-found/"
+   },
+   {
+    "label": "How hot Jupiters form",
+    "href": "/articles/how-do-hot-jupiters-form/"
+   },
+   {
+    "label": "What is a biosignature",
+    "href": "/articles/what-is-a-biosignature/"
+   }
+  ]
+ },
+ {
+  "slug": "comet-3i-atlas-interstellar-visitor",
+  "title": "Comet 3I/ATLAS: The Third Interstellar Visitor Explained",
+  "cat": "Asteroids and Comets",
+  "date": "2027-01-01",
+  "summary": "3I/ATLAS, found 1 July 2025 from Chile, is the third interstellar object known. Path, speed, closest approaches and what Hubble measured, with dated timeline.",
+  "primaryKeyword": "comet 3i atlas",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/3I-ATLAS_Hubble_heic2509b.jpg/960px-3I-ATLAS_Hubble_heic2509b.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20250807154800",
+   "title": "Interstellar comet 3I/ATLAS imaged by Hubble, 21 July 2025",
+   "credit": "NASA, ESA, D. Jewitt (UCLA); processing J. DePasquale (STScI), CC BY 4.0",
+   "date": "2025-07-21",
+   "alt": "Hubble Space Telescope image of interstellar comet 3I/ATLAS showing a bright teardrop-shaped cocoon of dust around its icy nucleus",
+   "caption": "Hubble image of 3I/ATLAS on 21 July 2025, about 277 million miles from Earth. Credit: NASA, ESA, D. Jewitt (UCLA); processing J. DePasquale (STScI), CC BY 4.0."
+  },
+  "keyFacts": [
+   [
+    "Discovered",
+    "1 July 2025, ATLAS telescope, Chile"
+   ],
+   [
+    "Rank",
+    "Third interstellar object known"
+   ],
+   [
+    "Closest to Sun",
+    "30 October 2025, about 1.4 AU, NASA"
+   ],
+   [
+    "Closest to Earth",
+    "19 December 2025, about 1.8 AU"
+   ],
+   [
+    "Speed at discovery",
+    "About 221,000 km/h"
+   ],
+   [
+    "Danger to Earth",
+    "None, NASA states"
+   ]
+  ],
+  "sections": [
+   {
+    "heading": "Quick answer: a comet from another star system",
+    "body": [
+     "Comet 3I/ATLAS is an icy body that formed around another star and crossed our solar system in 2025 and 2026. It is only the third interstellar object known, after Oumuamua in 2017 and 2I/Borisov in 2019. NASA states it posed no danger to Earth and came no closer than about 270 million kilometres, or 170 million miles.",
+     "The name decodes itself. The 3 means third, I means interstellar, and ATLAS is the survey that found it, the Asteroid Terrestrial-impact Last Alert System. Its comet designation is C/2025 N1 (ATLAS).",
+     "Discovery locality matters here: the NASA-funded ATLAS telescope at Rio Hurtado, Chile, reported it on 1 July 2025. Distances use kilometres and astronomical units, where 1 AU is the Earth-Sun distance. Facts checked against NASA on 1 January 2027. Space is independent, not an official NASA site."
+    ],
+    "table": {
+     "head": [
+      "Event",
+      "Date",
+      "Distance"
+     ],
+     "rows": [
+      [
+       "Discovery reported",
+       "1 July 2025",
+       "About 670 million km from the Sun"
+      ],
+      [
+       "Hubble image",
+       "21 July 2025",
+       "About 445 million km from Earth"
+      ],
+      [
+       "Closest to Sun",
+       "30 October 2025",
+       "About 1.4 AU, just outside Mars orbit"
+      ],
+      [
+       "Closest to Earth",
+       "19 December 2025",
+       "About 1.8 AU, 270 million km"
+      ],
+      [
+       "Outbound",
+       "2026 onward",
+       "Leaving, never to return"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "How astronomers knew it was interstellar",
+    "body": [
+     "Most comets follow closed elliptical orbits around the Sun. 3I/ATLAS follows a hyperbolic trajectory, an open curve. It arrived too fast to be bound by the Sun's gravity and will leave at the same speed it entered, once solar gravity finishes speeding it up and slowing it down.",
+     "At discovery it travelled about 137,000 miles per hour, or 221,000 kilometres per hour. Falling toward the Sun, it sped up to about 153,000 miles per hour, or 246,000 kilometres per hour, at perihelion, its closest point to the Sun. A worked example: divide 246,000 by 3,600 seconds and the speed is about 68 kilometres every second.",
+     "Its path is tilted almost opposite the planets' orbits, a retrograde trajectory. That geometry, plus the excess speed, marks it as a visitor, not a local comet knocked inward from the Kuiper Belt or Oort Cloud."
+    ]
+   },
+   {
+    "heading": "What Hubble and other telescopes measured",
+    "body": [
+     "Hubble photographed 3I/ATLAS on 21 July 2025, when it was about 277 million miles from Earth. The image above shows a teardrop-shaped cocoon of dust around the solid icy nucleus. Hubble constrained the nucleus diameter to at most 5.6 kilometres, and possibly as small as 320 metres, because the bright coma hides the surface.",
+     "Like normal comets, it grew a coma, a cloud of gas and dust, as sunlight warmed its ices. Spacecraft and telescopes across the solar system observed it, including missions at Mars and observatories on Earth. NASA's November 2025 summary stressed the plain conclusion: it behaves like a comet.",
+     "Claims that it was artificial spread online during 2025. The evidence, a coma, dust tail, natural trajectory and comet-like activity, supports a natural icy body. Extraordinary claims need evidence, and none met that bar."
+    ]
+   },
+   {
+    "heading": "The three interstellar visitors compared",
+    "body": [
+     "Oumuamua, found in 2017, was small, dry-looking and already leaving when spotted. 2I/Borisov in 2019 was a more typical active comet. 3I/ATLAS was found earlier in its approach, giving astronomers months of warning and the best observing campaign yet for an interstellar object.",
+     "Each visitor samples material from another planetary system, material we cannot reach with spacecraft. Their chemistry hints at how common water, carbon compounds and ices are around other stars. Three objects is a tiny sample, so conclusions stay cautious.",
+     "Surveys such as ATLAS and the Vera Rubin Observatory should find more. Rubin, in Chile, is expected to detect interstellar visitors regularly once its full survey runs. That expectation is a projection, labelled as such."
+    ],
+    "table": {
+     "head": [
+      "Object",
+      "Found",
+      "Type",
+      "Notable point"
+     ],
+     "rows": [
+      [
+       "Oumuamua",
+       "2017",
+       "Small rocky or icy body",
+       "Found already leaving"
+      ],
+      [
+       "2I/Borisov",
+       "2019",
+       "Active comet",
+       "First interstellar comet"
+      ],
+      [
+       "3I/ATLAS",
+       "2025",
+       "Active comet",
+       "Found inbound, long campaign"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "Path through the solar system, locality by locality",
+    "body": [
+     "3I/ATLAS entered from the direction of Sagittarius, near the galactic centre in our sky. It passed inside Mars orbit at perihelion on 30 October 2025, about 1.4 AU from the Sun by NASA's rounded figure, while Earth sat on the opposite side of the Sun. That geometry limited Earth-based views at the key moment.",
+     "Its closest approach to Earth came on 19 December 2025 at about 1.8 AU, nearly twice the Earth-Sun distance. No country had a naked-eye view. It was a telescope target, best followed by professional observatories and skilled amateurs with large instruments.",
+     "During 2026 it headed outbound past Jupiter's distance and onward to interstellar space. It will not return. Its visit was a single pass, which is why the observing campaign mattered so much."
+    ],
+    "sub": [
+     {
+      "heading": "How surveys find visitors early",
+      "body": [
+       "ATLAS telescopes scan the sky nightly for moving objects, mainly near-Earth asteroids. Software flags motion inconsistent with a bound orbit, and follow-up telescopes refine the path within days. 3I/ATLAS was caught inbound because survey cadence and sensitivity improved since Oumuamua, which was found only after perihelion."
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Why scientists care about a dirty snowball from elsewhere",
+    "body": [
+     "Comets preserve early material from planet formation. An interstellar comet preserves material from another star's disc, possibly older than our solar system. Measuring its gases tests whether the chemistry that built Earth is typical or unusual.",
+     "It also tests planetary defence surveys in a useful way. ATLAS exists to find asteroids that could threaten Earth. Finding a fast interstellar comet early, tracking it precisely and ruling out danger is the system working as designed.",
+     "For the public, the lesson is calibration. A rare visitor is exciting without being dangerous or artificial. Dated NASA figures, 1.8 AU closest to Earth, settle the risk question completely."
+    ],
+    "sub": [
+     {
+      "heading": "What its chemistry may reveal",
+      "body": [
+       "Gas ratios in 3I/ATLAS, measured by Webb and ground telescopes, test whether carbon dioxide, water and organics proportions match solar system comets. Similar chemistry would suggest planet-forming discs share ingredients everywhere. Different chemistry would show our system is one recipe among many. Either answer is publishable science, stated with uncertainties."
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Bottom line",
+    "body": [
+     "3I/ATLAS, discovered from Chile on 1 July 2025, is the third interstellar object known. It rounded the Sun on 30 October 2025, passed 1.8 AU from Earth on 19 December 2025, and is leaving forever. Hubble capped its nucleus at 5.6 kilometres across.",
+     "It behaved like a comet, because it is one, just born around another star. More visitors should follow as surveys improve.",
+     "Read our asteroids and comets coverage next, then NASA's 3I/ATLAS facts page below."
+    ],
+    "bullets": [
+     "Third interstellar object known",
+     "Found 1 July 2025 from Chile",
+     "Closest to Earth 1.8 AU, no danger",
+     "Leaving the solar system forever"
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "What is comet 3I/ATLAS?",
+    "a": "An interstellar comet, the third object known to visit from outside our solar system, discovered 1 July 2025 by the ATLAS survey in Chile."
+   },
+   {
+    "q": "Was 3I/ATLAS dangerous to Earth?",
+    "a": "No. NASA states it came no closer than about 270 million kilometres, 1.8 AU, on 19 December 2025."
+   },
+   {
+    "q": "How fast was 3I/ATLAS travelling?",
+    "a": "About 221,000 kilometres per hour at discovery, rising to about 246,000 kilometres per hour at perihelion on 30 October 2025."
+   },
+   {
+    "q": "How big is 3I/ATLAS?",
+    "a": "Hubble put its solid nucleus at no more than 5.6 kilometres across, possibly as small as 320 metres, hidden inside its dust coma."
+   },
+   {
+    "q": "What were the first interstellar objects?",
+    "a": "Oumuamua in 2017 and comet 2I/Borisov in 2019. 3I/ATLAS is the third."
+   },
+   {
+    "q": "Will 3I/ATLAS return?",
+    "a": "No. Its hyperbolic trajectory means it leaves the solar system permanently."
+   }
+  ],
+  "sources": [
+   {
+    "label": "NASA, 3I/ATLAS Facts and FAQs",
+    "url": "https://science.nasa.gov/solar-system/comets/3i-atlas/3i-atlas-facts-and-faqs/"
+   },
+   {
+    "label": "NASA Hubble, As NASA Missions Study Interstellar Comet, Hubble Makes Size Estimate",
+    "url": "https://science.nasa.gov/missions/hubble/as-nasa-missions-study-interstellar-comet-hubble-makes-size-estimate/"
+   }
+  ],
+  "related": [
+   {
+    "label": "Comets hub",
+    "href": "/comets/"
+   },
+   {
+    "label": "Asteroids hub",
+    "href": "/asteroids/"
+   },
+   {
+    "label": "Bennu and Ryugu samples",
+    "href": "/articles/what-bennu-and-ryugu-samples-revealed/"
+   },
+   {
+    "label": "Planetary defence",
+    "href": "/articles/how-planetary-defence-works/"
+   },
+   {
+    "label": "Lucy Trojan mission",
+    "href": "/articles/nasa-lucy-mission-trojan-asteroids-2027/"
+   }
+  ]
+ },
+ {
+  "slug": "nasa-lucy-mission-trojan-asteroids-2027",
+  "title": "NASA's Lucy Mission: Trojan Asteroids and the 2027 Flybys",
+  "cat": "Space Missions",
+  "date": "2027-01-01",
+  "summary": "Lucy launched 16 October 2021 and reaches its first Jupiter Trojan, Eurybates, in August 2027. Full timeline, targets and why Trojans are solar system.",
+  "primaryKeyword": "nasa lucy mission trojan asteroids",
+  "image": {
+   "src": "https://images-assets.nasa.gov/image/NHQ202110150003/NHQ202110150003~medium.jpg",
+   "title": "Lucy mission prelaunch, Atlas V at Cape Canaveral",
+   "credit": "NASA/Bill Ingalls",
+   "date": "2021-10-15",
+   "alt": "United Launch Alliance Atlas V rocket carrying NASA Lucy spacecraft on the launch pad at Cape Canaveral, Florida, at dusk",
+   "caption": "Atlas V with Lucy aboard at Space Launch Complex 41, Cape Canaveral, Florida, 15 October 2021. Credit: NASA/Bill Ingalls, NHQ202110150003."
+  },
+  "keyFacts": [
+   [
+    "Launch",
+    "16 October 2021, Cape Canaveral, Florida"
+   ],
+   [
+    "Prime mission",
+    "About 12 years"
+   ],
+   [
+    "Targets",
+    "3 main-belt and 8 Trojan asteroids, with moons"
+   ],
+   [
+    "First Trojan",
+    "Eurybates, August 2027"
+   ],
+   [
+    "Final target",
+    "Patroclus and Menoetius, March 2033"
+   ],
+   [
+    "Named for",
+    "Lucy hominin fossil"
+   ]
+  ],
+  "sections": [
+   {
+    "heading": "Quick answer: one spacecraft, eleven asteroids",
+    "body": [
+     "NASA's Lucy mission is a 12-year tour of asteroids that share Jupiter's orbit, called Trojans. It launched on 16 October 2021 from Cape Canaveral Space Force Station in Florida, United States, on an Atlas V rocket. In August 2027 it reaches its first Trojan target, Eurybates.",
+     "Lucy will fly by three main-belt asteroids and eight Trojans, counting their moons, a record number of independent solar system bodies for one mission. It ends its prime mission at the binary pair Patroclus and Menoetius in March 2033.",
+     "Locality is labelled throughout: launch in Florida, mission leadership at Southwest Research Institute in Texas, instruments and partners across the United States. Dates checked against NASA on 1 January 2027. Space is independent, not an official NASA publication."
+    ],
+    "table": {
+     "head": [
+      "Target",
+      "Type",
+      "Flyby date"
+     ],
+     "rows": [
+      [
+       "Dinkinesh and Selam",
+       "Main belt",
+       "1 November 2023, done"
+      ],
+      [
+       "Donaldjohanson",
+       "Main belt",
+       "20 April 2025, done"
+      ],
+      [
+       "Eurybates and Queta",
+       "Trojan, L4 camp",
+       "August 2027"
+      ],
+      [
+       "Polymele and moon",
+       "Trojan, L4 camp",
+       "September 2027"
+      ],
+      [
+       "Leucus",
+       "Trojan, L4 camp",
+       "18 April 2028"
+      ],
+      [
+       "Orus",
+       "Trojan, L4 camp",
+       "11 November 2028"
+      ],
+      [
+       "Patroclus and Menoetius",
+       "Trojan, L5 camp",
+       "3 March 2033"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "What Trojan asteroids are",
+    "body": [
+     "Jupiter's Trojans are asteroids trapped at two stable points in Jupiter's orbit, called L4 and L5 Lagrange points, about 60 degrees ahead of and behind the planet. The leading swarm is nicknamed the Greek camp, the trailing swarm the Trojan camp, after the Iliad. Together they may number in the hundreds of thousands.",
+     "Trojans are thought to be leftovers from planet formation, possibly captured when the giant planets migrated early in solar system history. Their composition may record where they formed, near Jupiter or far beyond, in the cold outer disc.",
+     "That is why Lucy is named for the Lucy fossil, an early human ancestor whose skeleton reshaped understanding of human origins. The mission aims to do the same for planet formation. The name is symbolism, clearly labelled, not science by itself."
+    ]
+   },
+   {
+    "heading": "What Lucy has already found",
+    "body": [
+     "Lucy's first target, Dinkinesh, on 1 November 2023, held a surprise: a small moon, Selam, itself two bodies in contact. Dinkinesh is only about 790 metres across. A worked example of scale: it would fit inside many city centres, yet it has its own satellite system.",
+     "On 20 April 2025 Lucy flew by Donaldjohanson, a roughly 4 kilometre main-belt asteroid named for a co-discoverer of the Lucy fossil. It is a fragment of a collision about 130 million years ago that produced the Erigone family. The flyby also rehearsed instruments for the Trojan encounters.",
+     "Earth gravity assists on 16 October 2022 and in December 2024 bent Lucy's path outward. Gravity assists trade momentum with a planet to change speed and direction without fuel, a standard deep-space technique explained in our missions coverage."
+    ]
+   },
+   {
+    "heading": "The 2027 encounters readers should watch",
+    "body": [
+     "Eurybates, about 64 kilometres across, comes first in August 2027, with its roughly 1 kilometre moon Queta. NASA lists 11 August 2027 Eastern Time; mission timelines in UTC give 12 August. Both refer to the same encounter, a timezone difference worth stating plainly.",
+     "Polymele follows in September 2027, about 21 kilometres across, also with a small moon found in 2022. Two Trojan systems in about five weeks will test Lucy's autonomous tracking, because radio signals take tens of minutes each way and the spacecraft must aim itself.",
+     "Eurybates leads the only known collisional family in the Trojans and is a C-type asteroid, common in the main belt but rare among Trojans. Its composition may show whether Trojans formed locally or were captured from farther out."
+    ],
+    "table": {
+     "head": [
+      "Camp",
+      "Position",
+      "Lucy targets"
+     ],
+     "rows": [
+      [
+       "L4, Greek camp",
+       "60 degrees ahead of Jupiter",
+       "Eurybates, Polymele, Leucus, Orus"
+      ],
+      [
+       "L5, Trojan camp",
+       "60 degrees behind Jupiter",
+       "Patroclus and Menoetius"
+      ],
+      [
+       "Main belt",
+       "Between Mars and Jupiter",
+       "Dinkinesh, Donaldjohanson"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "Instruments and how a flyby works",
+    "body": [
+     "Lucy carries cameras and spectrometers, including L'LORRI for high-resolution images, Ralph for colour and infrared mapping, and TES for thermal measurements. Radio tracking measures asteroid masses by tiny changes in spacecraft velocity. Solar arrays, unusually large for a deep-space probe, power it far from the Sun where sunlight is weak.",
+     "Each encounter follows a pattern. Acquisition begins about 60 days out, approach at 30 days, close science from 4 days before to 4 days after closest approach, then months of data playback. Flybys last hours; analysis lasts years.",
+     "Closest approaches are a few hundred kilometres at several kilometres per second. There is no second chance at each target, which is why rehearsals at Dinkinesh and Donaldjohanson mattered."
+    ],
+    "sub": [
+     {
+      "heading": "Power far from the Sun",
+      "body": [
+       "At Jupiter's distance sunlight is about 25 times weaker than at Earth. Lucy's two huge circular solar arrays, about 7 metres across each, compensate. They are among the largest flown on a planetary mission. Power limits instrument use, so encounter sequences are planned years ahead and rehearsed on the ground."
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Why Trojans matter for Earth's story",
+    "body": [
+     "If Trojans formed in the outer solar system and were captured during giant planet migration, their ices and organics record material that may also have seeded Earth. If they formed near Jupiter, the migration story changes. Either result sharpens models of how our solar system, and by extension others, assembled.",
+     "Lucy also visits diverse Trojan types in one mission, so differences between targets are real, not instrument differences. That controlled comparison is the mission's quiet strength.",
+     "After Patroclus in 2033, Lucy will keep orbiting the Sun, passing through Trojan swarms for hundreds of thousands of years. The spacecraft becomes its own long-lived artifact."
+    ],
+    "sub": [
+     {
+      "heading": "Following the 2027 flybys",
+      "body": [
+       "Encounter images usually arrive within days, with full data over months. Readers in any country can follow NASA and Southwest Research Institute releases, noting time zones on encounter dates. Expect first images to be raw and monochrome, with colour and analysis following. That sequence is normal, not a delay or a problem."
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Bottom line",
+    "body": [
+     "Lucy launched from Florida on 16 October 2021, has visited Dinkinesh and Donaldjohanson, and reaches Eurybates in August 2027 and Polymele in September 2027. Its 12-year tour ends at Patroclus in 2033.",
+     "Trojans are fossils of planet formation. Lucy reads them one flyby at a time, with dates and targets stated plainly above.",
+     "Follow our space missions hub for encounter coverage, and NASA's Lucy pages below for official timelines."
+    ],
+    "bullets": [
+     "Launched 16 October 2021, Florida",
+     "First Trojan Eurybates, August 2027",
+     "11 asteroids including moons",
+     "Prime mission ends 2033"
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "What is NASA's Lucy mission?",
+    "a": "A 12-year mission to fly by three main-belt and eight Trojan asteroids, launched 16 October 2021 from Cape Canaveral, Florida."
+   },
+   {
+    "q": "When does Lucy reach its first Trojan asteroid?",
+    "a": "Eurybates in August 2027, listed as 11 August Eastern Time by NASA and 12 August in UTC timelines. Polymele follows in September 2027."
+   },
+   {
+    "q": "What are Trojan asteroids?",
+    "a": "Asteroids sharing Jupiter's orbit at the L4 and L5 points, about 60 degrees ahead of and behind the planet."
+   },
+   {
+    "q": "What has Lucy discovered so far?",
+    "a": "A contact-binary moon, Selam, around Dinkinesh in 2023, and detailed views of Donaldjohanson in 2025, a fragment of an ancient collision."
+   },
+   {
+    "q": "Why is it called Lucy?",
+    "a": "After the Lucy hominin fossil, because the mission studies fossils of planet formation, as the fossil informed human origins."
+   },
+   {
+    "q": "When does the Lucy mission end?",
+    "a": "Prime mission ends after Patroclus and Menoetius in March 2033. The spacecraft will keep orbiting the Sun afterward."
+   }
+  ],
+  "sources": [
+   {
+    "label": "NASA, Lucy Mission Frequently Asked Questions",
+    "url": "https://science.nasa.gov/mission/lucy/frequently-asked-questions"
+   },
+   {
+    "label": "Southwest Research Institute, Lucy Mission Timeline",
+    "url": "https://lucy.swri.edu/timeline.html"
+   },
+   {
+    "label": "Southwest Research Institute, Lucy Mission Tour",
+    "url": "https://lucy.swri.edu/mission/Tour.html"
+   }
+  ],
+  "related": [
+   {
+    "label": "Space Missions hub",
+    "href": "/space-missions/"
+   },
+   {
+    "label": "Asteroids hub",
+    "href": "/asteroids/"
+   },
+   {
+    "label": "Bennu and Ryugu samples",
+    "href": "/articles/what-bennu-and-ryugu-samples-revealed/"
+   },
+   {
+    "label": "Comet 3I/ATLAS",
+    "href": "/articles/comet-3i-atlas-interstellar-visitor/"
+   },
+   {
+    "label": "How far Artemis II went",
+    "href": "/articles/how-far-did-artemis-ii-go/"
+   }
+  ]
+ },
+ {
   "slug": "nasa-vs-esa-vs-isro-space-agencies-compared",
   "title": "NASA vs ESA vs ISRO: How Space Agencies Compare",
   "cat": "Space Agencies",
@@ -12,7 +2485,7 @@
    "credit": "NASA Johnson Space Center",
    "date": "2025-06-26",
    "alt": "Axiom Mission 4 and Expedition 73 crew members posing together inside the Harmony module of the International Space Station",
-   "caption": "The Axiom Mission 4 and Expedition 73 crews pose inside the Harmony module on 26 June 2025. The group includes Shubhanshu Shukla of India and Sławosz Uznański-Wiśniewski of ESA. Credit: NASA Johnson Space Center."
+   "caption": "The Axiom Mission 4 and Expedition 73 crews pose inside the Harmony module on 26 June 2025. The group includes Shubhanshu Shukla of India and S\u0142awosz Uzna\u0144ski-Wi\u015bniewski of ESA. Credit: NASA Johnson Space Center."
   },
   "keyFacts": [
    [
