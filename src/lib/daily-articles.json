@@ -1,5 +1,1863 @@
 [
  {
+  "slug": "why-does-the-moon-change-shape",
+  "title": "Why Does the Moon Change Shape? Phases Explained",
+  "cat": "Astronomy",
+  "date": "2027-01-02",
+  "summary": "The Moon does not change shape. Sunlight lights half of it, and we see different parts of that lit half as it orbits Earth every 29.5 days.",
+  "primaryKeyword": "why does the moon change shape",
+  "image": {
+   "src": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000864/GSFC_20171208_Archive_e000864~small.jpg",
+   "title": "Moon Phases 2015, Northern Hemisphere",
+   "credit": "NASA GSFC",
+   "date": "2017-12-08",
+   "alt": "Sequence of Moon phases from crescent to full Moon against a dark sky",
+   "caption": "Moon phases as seen from the Northern Hemisphere. Credit: NASA GSFC archive."
+  },
+  "keyFacts": [
+   [
+    "Cycle length",
+    "29.5 days, new Moon to new Moon"
+   ],
+   [
+    "Cause",
+    "Viewing angle of the sunlit half"
+   ],
+   [
+    "Lit half",
+    "Always half the Moon is sunlit"
+   ],
+   [
+    "Waxing",
+    "Lit part grows, new to full"
+   ],
+   [
+    "Waning",
+    "Lit part shrinks, full to new"
+   ],
+   [
+    "Southern view",
+    "Phases appear mirrored"
+   ]
+  ],
+  "sections": [
+   {
+    "heading": "Quick answer: geometry, not shadow",
+    "body": [
+     "The Moon does not change shape, and Earth's shadow does not cause the monthly phases. Sunlight always lights half the Moon, the half facing the Sun. As the Moon orbits Earth, we see that lit half from different angles. Sometimes we see all of it, sometimes a sliver, sometimes none.",
+     "A ball lit by a lamp shows the same effect. Walk around the ball and the lit part seems to grow, shrink and flip sides, while the ball and lamp never change. The Moon cycle repeats every 29.5 days, called a synodic month. This article is global, with hemisphere differences labelled, and figures were checked against NASA Moon guidance on 2 January 2027. Space Explorer is independent, not an official NASA site."
+    ],
+    "table": {
+     "head": [
+      "Phase",
+      "What you see",
+      "Moon position"
+     ],
+     "rows": [
+      [
+       "New Moon",
+       "Dark side faces Earth",
+       "Between Earth and Sun"
+      ],
+      [
+       "Waxing crescent",
+       "Thin lit sliver grows",
+       "Moving away from Sun in sky"
+      ],
+      [
+       "First quarter",
+       "Half lit, right side in north",
+       "Quarter orbit done"
+      ],
+      [
+       "Waxing gibbous",
+       "More than half lit",
+       "Approaching full"
+      ],
+      [
+       "Full Moon",
+       "Whole face lit",
+       "Earth between Sun and Moon"
+      ],
+      [
+       "Waning gibbous",
+       "Lit part shrinks",
+       "Past full"
+      ],
+      [
+       "Last quarter",
+       "Half lit, left side in north",
+       "Three quarters done"
+      ],
+      [
+       "Waning crescent",
+       "Thin sliver before new",
+       "Approaching new"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "Waxing, waning, crescent and gibbous",
+    "body": [
+     "Waxing means the lit part we see is growing, from new Moon toward full. Waning means it is shrinking, from full toward new. Crescent means less than half the visible face is lit. Gibbous means more than half is lit but not full. Quarter moons look half lit, and the name refers to a quarter of the orbit, not a quarter of the face.",
+     "In the Northern Hemisphere, a waxing Moon is lit on the right and a waning Moon on the left. In the Southern Hemisphere the view flips, because observers stand the other way up relative to the Moon's path. Near the equator the crescent can look like a boat. Same Moon, different viewpoint."
+    ]
+   },
+   {
+    "heading": "Why the cycle takes 29.5 days",
+    "body": [
+     "The Moon orbits Earth in about 27.3 days relative to the stars, called a sidereal month. But Earth also moves around the Sun during that time, so the Moon needs about two extra days to return to the same Sun-Earth-Moon angle. That longer cycle, 29.5 days, sets the phases and the calendar of full moons.",
+     "Worked example: if full Moon falls on 1 January, the next full Moon is about 29.5 days later, around 30 or 31 January depending on the exact hour. Twelve cycles total about 354 days, which is why lunar calendars drift against the solar year."
+    ]
+   },
+   {
+    "heading": "Phases are not eclipses",
+    "body": [
+     "Earth's shadow causes lunar eclipses, but only when Sun, Earth and Moon align almost exactly at full Moon. Most months the Moon passes above or below Earth's shadow because its orbit is tilted about 5 degrees to Earth's orbit around the Sun. Phases happen every month regardless.",
+     "A crescent Moon is not Earth's shadow biting the Moon. Proof: a crescent appears near the Sun in the sky at sunset or sunrise, on the sunward side. The lit edge always faces the Sun. Once you notice that, phases become a compass you can read."
+    ]
+   },
+   {
+    "heading": "The same face, changing light",
+    "body": [
+     "The Moon rotates once per orbit, so the same side always faces Earth. That is tidal locking. Phases change the lighting on that familiar face, so shadows near the terminator, the line between light and dark, reveal craters and mountains best at quarter phases. Full Moon light is flat and washes detail out.",
+     "The far side is not permanently dark. It receives the same cycle of sunlight, opposite to our view. When we see new Moon, the far side is fully lit. Spacecraft have photographed it since Luna 3 in 1959."
+    ]
+   },
+   {
+    "heading": "Watching phases from your location",
+    "body": [
+     "Note the Moon at the same time each clear evening for two weeks. A waxing crescent sits in the west after sunset. First quarter Moon is high at sunset. Full Moon rises around sunset and sets around sunrise. Last quarter rises around midnight. These timings hold worldwide, with exact hours set by your latitude and season.",
+     "Binoculars show the terminator detail safely. Never point binoculars or telescopes near the Sun, and a crescent Moon close to the Sun needs care. Moonlight itself is safe to view directly."
+    ]
+   },
+   {
+    "heading": "Moon phase names and calendar drift",
+    "body": [
+     "Full moons carry traditional names tied to seasons in some cultures, such as harvest moon near autumn equinox. Names vary by culture and hemisphere, so label origin when using them. The 29.5-day cycle also explains why full moon dates move earlier by about 11 days each solar year.",
+     "Worked check: twelve cycles at 29.5 days total 354 days, about 11 days short of a 365-day year. Lunar calendars add leap months periodically to stay near seasons. Astronomy explains calendar design across cultures."
+    ]
+   },
+   {
+    "heading": "Common myths and what to remember",
+    "body": [
+     "Myths include Earth's shadow causing crescents, the Moon physically shrinking, and a permanently dark side. All three fail the lamp-and-ball test. Remember instead: half the Moon is always lit, we see a changing share of that half, and the lit edge points toward the Sun.",
+     "Next clear evening, find the Moon and ask where the Sun must be from the lit edge alone. That one habit turns a pretty sight into understood geometry."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Why does the Moon change shape?",
+    "a": "It does not. Sunlight lights half the Moon, and our viewing angle of that lit half changes as the Moon orbits Earth, creating the phases."
+   },
+   {
+    "q": "How long is a full Moon cycle?",
+    "a": "About 29.5 days from new Moon to new Moon, called a synodic month."
+   },
+   {
+    "q": "Does Earth's shadow cause Moon phases?",
+    "a": "No. Earth's shadow causes lunar eclipses only at exact alignment. Phases are viewing geometry and happen every month."
+   },
+   {
+    "q": "Why do phases look reversed in the Southern Hemisphere?",
+    "a": "Observers there view the Moon from the opposite orientation, so the lit side appears mirrored compared with northern views."
+   },
+   {
+    "q": "What does waxing and waning mean?",
+    "a": "Waxing means the lit part we see grows toward full Moon. Waning means it shrinks after full Moon."
+   },
+   {
+    "q": "Is there a dark side of the Moon?",
+    "a": "There is a far side we never see from Earth, but it gets sunlight in the same cycle. It is not permanently dark."
+   }
+  ],
+  "sources": [
+   {
+    "label": "NASA Science: Moon phases (official)",
+    "url": "https://science.nasa.gov/moon/moon-phases/"
+   },
+   {
+    "label": "NASA Science: Eclipses and the Moon (official)",
+    "url": "https://science.nasa.gov/moon/eclipses"
+   }
+  ],
+  "related": [
+   {
+    "label": "Earth's Moon hub",
+    "href": "/moons/earths-moon/"
+   },
+   {
+    "label": "Solar vs lunar eclipse",
+    "href": "/articles/solar-eclipse-vs-lunar-eclipse/"
+   },
+   {
+    "label": "Is there water on the Moon?",
+    "href": "/articles/is-there-water-on-the-moon/"
+   },
+   {
+    "label": "Meteor showers 2027",
+    "href": "/articles/meteor-showers-2027-dates/"
+   }
+  ]
+ },
+ {
+  "slug": "solar-eclipse-vs-lunar-eclipse",
+  "title": "Solar Eclipse vs Lunar Eclipse: Difference and Eye Safety",
+  "cat": "Solar System",
+  "date": "2027-01-02",
+  "summary": "A solar eclipse is the Moon's shadow on Earth at new Moon. A lunar eclipse is Earth's shadow on the Moon at full Moon. Only one needs eye protection.",
+  "primaryKeyword": "solar eclipse vs lunar eclipse",
+  "image": {
+   "src": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e002054/GSFC_20171208_Archive_e002054~medium.jpg",
+   "title": "NASA Solar Eclipse Composite Image, 11 July 2010",
+   "credit": "NASA GSFC",
+   "date": "2017-12-08",
+   "alt": "Composite image of a total solar eclipse showing the Sun's corona around the dark Moon",
+   "caption": "Total solar eclipse composite from 11 July 2010. Credit: NASA GSFC archive."
+  },
+  "keyFacts": [
+   [
+    "Solar eclipse",
+    "New Moon, Moon shadow on Earth"
+   ],
+   [
+    "Lunar eclipse",
+    "Full Moon, Earth shadow on Moon"
+   ],
+   [
+    "Totality width",
+    "Solar path about 480 km wide at most"
+   ],
+   [
+    "Duration",
+    "Solar totality minutes, lunar hours"
+   ],
+   [
+    "Eye safety",
+    "Solar needs certified protection, lunar is safe"
+   ],
+   [
+    "Frequency",
+    "4 to 7 eclipses a year in total, NASA"
+   ]
+  ],
+  "sections": [
+   {
+    "heading": "Quick answer: whose shadow, on what",
+    "body": [
+     "In a solar eclipse, the Moon passes between Sun and Earth and its shadow falls on Earth. It happens only at new Moon. In a lunar eclipse, Earth passes between Sun and Moon and Earth's shadow falls on the Moon. It happens only at full Moon. That one sentence separates every eclipse you will ever see.",
+     "NASA notes four to seven eclipses a year in total, in eclipse seasons when alignment is right. The Moon's orbit is tilted about 5 degrees to Earth's orbit, so most months the shadows miss. This article is global, visibility depends on your location and UTC timing, checked against NASA Science on 2 January 2027. Space Explorer is independent, not an official NASA site."
+    ],
+    "table": {
+     "head": [
+      "Feature",
+      "Solar eclipse",
+      "Lunar eclipse"
+     ],
+     "rows": [
+      [
+       "Alignment",
+       "Sun, Moon, Earth",
+       "Sun, Earth, Moon"
+      ],
+      [
+       "Phase",
+       "New Moon",
+       "Full Moon"
+      ],
+      [
+       "Shadow on",
+       "Earth",
+       "Moon"
+      ],
+      [
+       "Seen from",
+       "Narrow path for totality",
+       "Whole night side of Earth"
+      ],
+      [
+       "Duration",
+       "Totality minutes",
+       "Hours"
+      ],
+      [
+       "Eye protection",
+       "Certified solar viewers required",
+       "None needed"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "Types of solar eclipse",
+    "body": [
+     "Total solar eclipse: the Moon fully covers the Sun's disk along a narrow path, revealing the corona, the Sun's outer atmosphere. Partial: the Moon covers part of the Sun. Annular: the Moon is farther away and appears smaller, leaving a bright ring. The Sun is about 400 times wider than the Moon and about 400 times farther away, NASA notes, so they appear similar in size.",
+     "That size match is temporary on cosmic timescales. The Moon drifts away about 3.8 cm a year, measured by laser reflectors left on its surface. In the far future, total solar eclipses will end and only annular ones will remain."
+    ]
+   },
+   {
+    "heading": "Types of lunar eclipse and the red Moon",
+    "body": [
+     "Penumbral lunar eclipses dim the Moon slightly in Earth's outer shadow. Partial lunar eclipses darken part of the Moon in the inner shadow, the umbra. Total lunar eclipses put the whole Moon in the umbra, yet it glows red-orange. Sunlight bends through Earth's atmosphere, blue light scatters away and red light reaches the Moon, the same physics as red sunsets.",
+     "A total lunar eclipse is visible from the entire night side of Earth where the Moon is up, weather permitting. No travel to a narrow path, no eye protection, and hours to watch. It is the most accessible eclipse for most people."
+    ]
+   },
+   {
+    "heading": "Eye safety: the rule with no exceptions",
+    "body": [
+     "Never look at the Sun during partial or annular solar eclipse phases without certified solar eclipse glasses or a proper solar filter on optics. Ordinary sunglasses are not enough. The only naked-eye safe moment is totality itself, when the Sun's disk is fully covered, and only inside the path of totality. If in doubt, keep protection on.",
+     "Lunar eclipses are safe to watch with naked eyes, binoculars and telescopes. Moonlight, even full, does not harm eyes. Worked example of scale: NASA puts the Moon's shadow on Earth at only about 480 km wide, so totality is local, while a lunar eclipse shadow covers the Moon for half the planet at once."
+    ]
+   },
+   {
+    "heading": "Why eclipses come in seasons",
+    "body": [
+     "Eclipse seasons occur when the Moon crosses the plane of Earth's orbit near new or full Moon. Then a solar and lunar eclipse often arrive about two weeks apart. Outside those windows, the 5-degree tilt makes shadows miss above or below.",
+     "This is why eclipse dates cluster and why calendars list pairs. Check dates in UTC, then convert to your local time and confirm the Moon or Sun is above your horizon. An eclipse happening while your side of Earth faces away is not visible to you."
+    ]
+   },
+   {
+    "heading": "Watching and photographing safely",
+    "body": [
+     "For solar eclipses, use certified viewers from reputable suppliers, inspect for damage, and use solar filters on cameras, binoculars and telescopes. Pinhole projection onto paper is a safe indirect method. For lunar eclipses, a tripod and longer exposures capture the red colour as totality deepens.",
+     "Plan location for solar totality months ahead, with weather backups along the path. For lunar eclipses, a clear eastern or western horizon depending on timing matters more than travel."
+    ]
+   },
+   {
+    "heading": "Eclipse records and the Saros cycle",
+    "body": [
+     "Eclipses repeat in Saros cycles of about 18 years and 11 days, when Sun, Moon and node geometry nearly repeats, shifted in longitude. Babylonian astronomers recognised such patterns. Modern predictions use precise orbital mechanics and lunar limb profiles for totality edges.",
+     "Historical eclipse records help measure Earth's rotation slowing over centuries, because eclipse paths depend on exact rotation angle. Ancient observations become data, not just stories, when dated and located carefully."
+    ]
+   },
+   {
+    "heading": "What to remember",
+    "body": [
+     "Solar: Moon shadow, new Moon, narrow path, eye protection. Lunar: Earth shadow, full Moon, half the planet, safe to watch. If a headline says blood moon, it means total lunar eclipse. Ring of fire means annular solar eclipse.",
+     "Next eclipse season, check NASA eclipse pages for date, type and visibility map for your country, convert UTC to local time, and prepare eye protection only if the Sun is involved."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "What is the difference between solar and lunar eclipses?",
+    "a": "A solar eclipse is the Moon's shadow on Earth at new Moon. A lunar eclipse is Earth's shadow on the Moon at full Moon."
+   },
+   {
+    "q": "Which eclipse is safe to look at?",
+    "a": "Lunar eclipses are safe with naked eyes. Solar eclipses need certified protection except during totality inside the path."
+   },
+   {
+    "q": "Why does the Moon turn red in a lunar eclipse?",
+    "a": "Sunlight filters through Earth's atmosphere, blue light scatters and red light bends onto the Moon, like a sunset projected onto it."
+   },
+   {
+    "q": "How often do eclipses happen?",
+    "a": "NASA counts four to seven eclipses a year in total, clustered in eclipse seasons."
+   },
+   {
+    "q": "Why is there not an eclipse every month?",
+    "a": "The Moon's orbit is tilted about 5 degrees, so shadows usually miss. Alignment happens only in eclipse seasons."
+   },
+   {
+    "q": "What is an annular eclipse?",
+    "a": "A solar eclipse where the Moon appears smaller than the Sun, leaving a bright ring. Eye protection is required throughout."
+   }
+  ],
+  "sources": [
+   {
+    "label": "NASA Science: Eclipses and the Moon (official)",
+    "url": "https://science.nasa.gov/moon/eclipses"
+   },
+   {
+    "label": "NASA: What is an eclipse? (official)",
+    "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-an-eclipse"
+   }
+  ],
+  "related": [
+   {
+    "label": "Why the Moon changes shape",
+    "href": "/articles/why-does-the-moon-change-shape/"
+   },
+   {
+    "label": "Earth's Moon hub",
+    "href": "/moons/earths-moon/"
+   },
+   {
+    "label": "Meteor showers 2027",
+    "href": "/articles/meteor-showers-2027-dates/"
+   }
+  ]
+ },
+ {
+  "slug": "how-far-is-proxima-centauri",
+  "title": "How Far Is Proxima Centauri? Nearest Star, Real Travel Time",
+  "cat": "Stars",
+  "date": "2027-01-02",
+  "summary": "Proxima Centauri is 4.2465 light-years away, the nearest star beyond the Sun. Even our fastest probes would need tens of thousands of years.",
+  "primaryKeyword": "how far is proxima centauri",
+  "image": {
+   "src": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000214/GSFC_20171208_Archive_e000214~small.jpg",
+   "title": "Hubble's Best Image of Alpha Centauri A and B",
+   "credit": "NASA GSFC",
+   "date": "2017-12-08",
+   "alt": "Hubble image of Alpha Centauri A and B, the bright pair in the same system as Proxima Centauri",
+   "caption": "Alpha Centauri A and B imaged by Hubble. Proxima, the third star, is far fainter and not shown. Credit: NASA GSFC."
+  },
+  "keyFacts": [
+   [
+    "Distance",
+    "4.2465 light-years, Gaia parallax"
+   ],
+   [
+    "In kilometres",
+    "About 40 trillion km"
+   ],
+   [
+    "Type",
+    "Red dwarf, about 12 percent of Sun mass"
+   ],
+   [
+    "Constellation",
+    "Centaurus, southern sky"
+   ],
+   [
+    "Visible",
+    "Too faint for naked eye, magnitude about 11"
+   ],
+   [
+    "Planets",
+    "Proxima b and d confirmed, c candidate"
+   ]
+  ],
+  "sections": [
+   {
+    "heading": "Quick answer: 4.2465 light-years",
+    "body": [
+     "Proxima Centauri is the nearest star to the Sun, 4.2465 light-years away, measured by parallax, the tiny apparent shift as Earth orbits, most precisely by ESA's Gaia mission. One light-year is about 9.46 trillion km, so Proxima sits roughly 40 trillion km away. Light leaving it today arrives in about 4.25 years.",
+     "It is a red dwarf with about 12 percent of the Sun's mass, in the southern constellation Centaurus, far too faint to see with naked eyes. This article is global, with southern-hemisphere visibility labelled, checked against Gaia-based distance literature and NASA material on 2 January 2027. Space Explorer is independent, not an official agency site."
+    ],
+    "table": {
+     "head": [
+      "Destination",
+      "Distance",
+      "Light travel time"
+     ],
+     "rows": [
+      [
+       "Moon",
+       "384,400 km",
+       "1.3 seconds"
+      ],
+      [
+       "Sun",
+       "150 million km, 1 AU",
+       "8.3 minutes"
+      ],
+      [
+       "Proxima Centauri",
+       "4.2465 light-years",
+       "4.25 years"
+      ],
+      [
+       "Alpha Centauri A and B",
+       "About 4.37 light-years",
+       "4.37 years"
+      ],
+      [
+       "Barnard's Star",
+       "About 6 light-years",
+       "6 years"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "Part of a triple system",
+    "body": [
+     "Proxima is the third member of the Alpha Centauri system. The bright pair, Alpha Centauri A and B, orbit each other and are among the brightest stars in the southern sky. Proxima orbits far out, about 13,000 times the Earth-Sun distance from the pair, taking hundreds of thousands of years per orbit.",
+     "Its name means nearest of Centaurus in Latin. Scottish astronomer Robert Innes identified it in 1915 in South Africa. Southern observers can find the bright pair easily, but Proxima itself needs a telescope and a finder chart."
+    ]
+   },
+   {
+    "heading": "A red dwarf that flares",
+    "body": [
+     "Red dwarfs are small, cool and long-lived. Proxima's surface is far cooler than the Sun's, so most of its light is red and infrared. It is also a flare star: magnetic activity can brighten it sharply and blast its planets with radiation. That matters for any life around it.",
+     "Because red dwarfs burn fuel slowly, Proxima will shine for trillions of years in theory, far longer than the Sun's remaining life. Nearest does not mean most Sun-like. It means closest laboratory for studying the commonest type of star in the galaxy."
+    ]
+   },
+   {
+    "heading": "Planets around the nearest star",
+    "body": [
+     "Proxima b, announced in 2016, is a rocky planet of at least Earth-like mass orbiting in the star's habitable zone, where liquid water could exist on a surface with the right atmosphere. Proxima d, a smaller planet closer in, was confirmed later. A third candidate, Proxima c, remains disputed. Flares and unknown atmosphere mean habitable zone does not mean inhabited.",
+     "These planets were found by the radial velocity method: the star wobbles as planets tug it, shifting its light. They do not transit as seen from Earth, so direct atmospheric study is far harder than for transiting planets."
+    ]
+   },
+   {
+    "heading": "Travel time with real spacecraft",
+    "body": [
+     "Voyager 1, launched in 1977, travels about 17 km per second relative to the Sun. At that speed, 40 trillion km takes roughly 75,000 years. Parker Solar Probe reaches about 192 km per second only at the bottom of its dive near the Sun; it is not heading to Proxima and cannot keep that speed outward.",
+     "Worked example: at 10 percent of light speed, a speed no crewed or large probe has approached, the trip still takes about 42 years plus acceleration and braking. At 1 percent of light speed, about 425 years. Interstellar travel is an energy and longevity problem, not just a distance problem."
+    ]
+   },
+   {
+    "heading": "Why astronomers care anyway",
+    "body": [
+     "Proxima is close enough for precise mass, planet and flare measurements that calibrate studies of distant red dwarfs, which make up most stars. Its planets are the nearest potentially rocky worlds beyond our system, so every instrument advance is tested against them in planning.",
+     "It also anchors the distance scale. Parallax to nearby stars underpins methods that measure farther galaxies. Getting the nearest rung right matters for the whole cosmic ladder."
+    ]
+   },
+   {
+    "heading": "Parallax: how the distance is measured",
+    "body": [
+     "Parallax uses Earth's orbit as a baseline. A nearby star appears to shift against distant background stars over six months. The shift angle gives distance: parsecs equal one divided by parallax in arcseconds. Proxima's parallax is about 0.768 arcseconds, giving about 1.30 parsecs, or 4.2465 light-years.",
+     "Gaia measures such shifts for billions of stars from space, avoiding atmospheric blur. Distance errors shrink, and every luminosity and planet calculation built on distance improves with them."
+    ]
+   },
+   {
+    "heading": "What to remember",
+    "body": [
+     "Proxima Centauri: 4.2465 light-years, red dwarf, southern sky, invisible to naked eyes, with at least two confirmed planets and violent flares. Nearest star, yet tens of thousands of years away with current probes.",
+     "When a headline promises a trip to Proxima, ask three questions: what speed, what energy source, and how does it stop. Distance is only the first problem."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "How far is Proxima Centauri from Earth?",
+    "a": "4.2465 light-years, about 40 trillion km, measured by Gaia parallax."
+   },
+   {
+    "q": "Can I see Proxima Centauri with naked eyes?",
+    "a": "No. At magnitude about 11 it needs a telescope. The bright Alpha Centauri pair is visible from southern latitudes."
+   },
+   {
+    "q": "How long would it take to travel to Proxima Centauri?",
+    "a": "About 75,000 years at Voyager 1 speed. At 10 percent of light speed, still about 42 years plus braking."
+   },
+   {
+    "q": "Does Proxima Centauri have planets?",
+    "a": "Yes, Proxima b and d are confirmed, with a third candidate disputed. Proxima b sits in the habitable zone, which does not prove habitability."
+   },
+   {
+    "q": "What type of star is Proxima Centauri?",
+    "a": "A red dwarf with about 12 percent of the Sun's mass, prone to flares."
+   },
+   {
+    "q": "Who discovered Proxima Centauri?",
+    "a": "Robert Innes identified it in 1915 while working in South Africa."
+   }
+  ],
+  "sources": [
+   {
+    "label": "NASA Chandra: Alpha Centauri system",
+    "url": "https://www.nasa.gov/mission_pages/chandra/images/alpha-centauri-a-triple-star-system-about-4-light-years-from-earth.html"
+   },
+   {
+    "label": "ESA Gaia mission (official)",
+    "url": "https://www.cosmos.esa.int/web/gaia"
+   }
+  ],
+  "related": [
+   {
+    "label": "Red dwarfs hub",
+    "href": "/stars/red-dwarfs/"
+   },
+   {
+    "label": "Habitable zone explained",
+    "href": "/articles/what-is-the-habitable-zone/"
+   },
+   {
+    "label": "How exoplanets are found",
+    "href": "/articles/how-exoplanets-are-found/"
+   }
+  ]
+ },
+ {
+  "slug": "what-is-a-neutron-star",
+  "title": "What Is a Neutron Star? City-Sized, Heavier Than the Sun",
+  "cat": "Stars",
+  "date": "2027-01-02",
+  "summary": "A neutron star packs more than the Sun's mass into a city-sized sphere. Gravity crushes protons and electrons into neutrons. Pulsars are spinning ones.",
+  "primaryKeyword": "what is a neutron star",
+  "image": {
+   "src": "https://images-assets.nasa.gov/image/PIA23863/PIA23863~medium.jpg",
+   "title": "Different Types of Neutron Stars, illustration",
+   "credit": "NASA/JPL-Caltech",
+   "date": "2020-01-01",
+   "alt": "Artist illustration comparing types of neutron stars with beams and magnetic fields",
+   "caption": "Artist illustration of neutron star types. Credit: NASA/JPL-Caltech, PIA23863."
+  },
+  "keyFacts": [
+   [
+    "Size",
+    "About 20 km across, city-sized"
+   ],
+   [
+    "Mass",
+    "About 1.4 times the Sun, typically"
+   ],
+   [
+    "Density",
+    "A teaspoon would weigh billions of tonnes on Earth"
+   ],
+   [
+    "Origin",
+    "Core collapse of a massive star"
+   ],
+   [
+    "Spin",
+    "Some rotate hundreds of times a second"
+   ],
+   [
+    "Types",
+    "Pulsars, magnetars, ordinary neutron stars"
+   ]
+  ],
+  "sections": [
+   {
+    "heading": "Quick answer: a collapsed stellar core",
+    "body": [
+     "A neutron star is the crushed core left when a massive star explodes as a supernova. Gravity squeezes matter so hard that protons and electrons combine into neutrons. The result is about 20 km across yet heavier than the Sun. It is the densest stable matter astronomers can observe directly.",
+     "Think of the Sun's mass compressed into a city. Surface gravity is immense, magnetic fields can be trillions of times Earth's, and some spin hundreds of times per second. This article is global, units metric with imperial sense checks, checked against NASA neutron star material on 2 January 2027. Space Explorer is independent, not an official NASA site."
+    ],
+    "table": {
+     "head": [
+      "Remnant",
+      "Typical mass",
+      "Typical size",
+      "Formed from"
+     ],
+     "rows": [
+      [
+       "White dwarf",
+       "Up to 1.4 Suns",
+       "Earth-sized",
+       "Sun-like star"
+      ],
+      [
+       "Neutron star",
+       "About 1.4 to 2+ Suns",
+       "About 20 km",
+       "Massive star core"
+      ],
+      [
+       "Black hole",
+       "Above neutron star limit",
+       "Event horizon varies",
+       "Heaviest cores or mergers"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "How a neutron star forms",
+    "body": [
+     "A star much heavier than the Sun fuses elements up to iron, which releases no more energy. The core collapses in under a second, rebounds and blasts the outer layers away as a core-collapse supernova. If the remaining core is below a critical mass, neutron pressure halts collapse. Above it, a black hole forms.",
+     "The explosion forges and scatters heavy elements. Neutron star mergers, detected through gravitational waves since 2017, also forge gold and platinum. The jewellery on Earth partly comes from such collisions."
+    ]
+   },
+   {
+    "heading": "Density, gravity and a teaspoon",
+    "body": [
+     "Neutron star density reaches hundreds of millions of tonnes per cubic centimetre in the core. The famous teaspoon claim, billions of tonnes, is an Earth-weight analogy, not something you could scoop. Removed from the star, such matter would expand violently. The analogy teaches density, not kitchen physics.",
+     "Worked example: a 1.4 solar mass neutron star 20 km wide has average density around 400 million tonnes per cubic metre. Earth's average density is about 5.5 tonnes per cubic metre. The ratio is roughly seventy million to one, which is why ordinary intuition fails."
+    ]
+   },
+   {
+    "heading": "Pulsars and magnetars",
+    "body": [
+     "Pulsars are rotating neutron stars whose beams of radio waves sweep past Earth like a lighthouse, giving precise pulses. The first was found in 1967 by Jocelyn Bell Burnell and Antony Hewish. Millisecond pulsars spin hundreds of times a second, spun up by stealing matter from a companion star.",
+     "Magnetars have the strongest known magnetic fields and occasionally flare with enormous energy. Ordinary neutron stars cool quietly. Same object class, different spin, field and age produce very different behaviour."
+    ]
+   },
+   {
+    "heading": "How astronomers measure them",
+    "body": [
+     "Radio telescopes time pulsar pulses to extraordinary precision. X-ray observatories such as NASA's NICER measure hot spots rotating on surfaces, constraining size and mass. Gravitational wave detectors hear mergers. Each method attacks the same question: how does matter behave at densities no laboratory can reproduce.",
+     "Mass and radius together reveal the equation of state, the rule linking pressure and density inside. That rule decides the maximum mass before collapse to a black hole, still measured with uncertainty. Honest articles state ranges, not false precision."
+    ]
+   },
+   {
+    "heading": "Could a neutron star threaten Earth?",
+    "body": [
+     "Known neutron stars are far away. A nearby supernova or magnetar flare could matter in theory, but none is close enough to pose a known threat. Pulsar beams sweeping Earth are harmless radio signals at these distances.",
+     "The real value is physics: neutron stars test gravity, matter and magnetism in regimes Earth cannot create. They are natural laboratories, not hazards."
+    ]
+   },
+   {
+    "heading": "Gravitational waves from neutron star mergers",
+    "body": [
+     "In August 2017 detectors recorded gravitational waves from two neutron stars merging, followed by light across the spectrum, including a kilonova forging heavy elements. It was the first event seen in both gravitational waves and electromagnetic light, opening multi-messenger astronomy.",
+     "Merger data constrain how stiff neutron star matter is. Softer matter deforms more before merging, changing the wave signal. Physics at impossible densities becomes measurable from a billion light-years away."
+    ]
+   },
+   {
+    "heading": "What to remember",
+    "body": [
+     "Neutron star: supernova core, city-sized, heavier than the Sun, mostly neutrons, sometimes a pulsar or magnetar. Denser than a white dwarf, short of a black hole.",
+     "When you read teaspoon claims, translate them to density and ask for mass and size. Those two numbers carry the real story."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "What is a neutron star in simple words?",
+    "a": "The crushed core of an exploded massive star, about 20 km across and heavier than the Sun, made mostly of neutrons."
+   },
+   {
+    "q": "How dense is a neutron star?",
+    "a": "Hundreds of millions of tonnes per cubic centimetre in the core. Teaspoon analogies describe density, not scoopable matter."
+   },
+   {
+    "q": "What is the difference between a pulsar and neutron star?",
+    "a": "A pulsar is a rotating neutron star whose beams sweep past Earth. All pulsars are neutron stars, not all neutron stars are seen as pulsars."
+   },
+   {
+    "q": "How does a neutron star form?",
+    "a": "A massive star's core collapses during a supernova. If the core mass is below the black hole limit, neutron pressure stops the collapse."
+   },
+   {
+    "q": "What is a magnetar?",
+    "a": "A neutron star with an extreme magnetic field that can produce powerful flares."
+   },
+   {
+    "q": "How fast can neutron stars spin?",
+    "a": "Millisecond pulsars rotate hundreds of times per second."
+   }
+  ],
+  "sources": [
+   {
+    "label": "NASA Science: Universe, neutron stars (official)",
+    "url": "https://science.nasa.gov/universe/"
+   },
+   {
+    "label": "NASA NICER mission (official)",
+    "url": "https://science.nasa.gov/mission/nicer/"
+   }
+  ],
+  "related": [
+   {
+    "label": "Neutron stars hub",
+    "href": "/stars/neutron-stars/"
+   },
+   {
+    "label": "Pulsars hub",
+    "href": "/stars/pulsars/"
+   },
+   {
+    "label": "What is a white dwarf?",
+    "href": "/articles/what-is-a-white-dwarf/"
+   },
+   {
+    "label": "Inside a supernova",
+    "href": "/articles/what-happens-inside-a-supernova/"
+   }
+  ]
+ },
+ {
+  "slug": "why-is-venus-so-hot",
+  "title": "Why Is Venus So Hot? Runaway Greenhouse Explained",
+  "cat": "Planets",
+  "date": "2027-01-02",
+  "summary": "Venus averages about 464 degrees Celsius under 92 bars of carbon dioxide air. A runaway greenhouse effect, not distance from the Sun, makes it hottest.",
+  "primaryKeyword": "why is venus so hot",
+  "image": {
+   "src": "https://images-assets.nasa.gov/image/PIA03151/PIA03151~medium.jpg",
+   "title": "Venus Hemispherical Globes, Magellan radar",
+   "credit": "NASA/JPL",
+   "date": "2001-03-15",
+   "alt": "Two hemispherical globes of Venus surface mapped by Magellan radar in orange tones",
+   "caption": "Venus surface globes from Magellan radar mapping. Credit: NASA/JPL, PIA03151."
+  },
+  "keyFacts": [
+   [
+    "Surface temperature",
+    "About 464 C, 867 F, NASA fact sheet"
+   ],
+   [
+    "Pressure",
+    "About 92 bars, like 900 m under Earth's oceans"
+   ],
+   [
+    "Atmosphere",
+    "About 96.5 percent carbon dioxide"
+   ],
+   [
+    "Clouds",
+    "Sulfuric acid droplets"
+   ],
+   [
+    "Hotter than",
+    "Mercury, despite being farther from Sun"
+   ],
+   [
+    "Day length",
+    "243 Earth days, retrograde rotation"
+   ]
+  ],
+  "sections": [
+   {
+    "heading": "Quick answer: thick carbon dioxide air traps heat",
+    "body": [
+     "Venus is the hottest planet, averaging about 464 degrees Celsius at the surface, hot enough to melt lead, even though Mercury sits closer to the Sun. The cause is its atmosphere: about 96.5 percent carbon dioxide, pressing down at about 92 bars, roughly ninety-two times Earth's sea-level pressure. That blanket traps outgoing heat in an extreme greenhouse effect.",
+     "Sunlight reaches Venus, warms the ground, and the ground radiates infrared heat that the dense carbon dioxide absorbs and re-radiates. Temperatures barely vary between day and night or equator and poles. This article is global, checked against NASA Venus fact material on 2 January 2027. Space Explorer is independent, not an official NASA site."
+    ],
+    "table": {
+     "head": [
+      "Feature",
+      "Venus",
+      "Earth"
+     ],
+     "rows": [
+      [
+       "Average surface temperature",
+       "About 464 C",
+       "About 15 C"
+      ],
+      [
+       "Surface pressure",
+       "About 92 bars",
+       "1 bar"
+      ],
+      [
+       "Main gas",
+       "Carbon dioxide 96.5 percent",
+       "Nitrogen, oxygen"
+      ],
+      [
+       "Clouds",
+       "Sulfuric acid",
+       "Water"
+      ],
+      [
+       "Rotation",
+       "243 days, backwards",
+       "24 hours"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "Runaway greenhouse: the feedback loop",
+    "body": [
+     "Early Venus may have held liquid water. As the Sun brightened over billions of years, warming evaporated more water. Water vapour is itself a greenhouse gas, so warming fed warming. High in the atmosphere, sunlight split water molecules and light hydrogen escaped to space. The planet dried out.",
+     "Without liquid water, carbon dioxide could not be locked into rocks through weathering as on Earth. Volcanoes kept adding it. The result is a runaway greenhouse: a feedback that pushed climate past recovery. Evidence includes deuterium, heavy hydrogen, enriched about a hundredfold versus Earth, consistent with massive water loss. Timing and starting conditions remain debated."
+    ]
+   },
+   {
+    "heading": "Pressure and acid clouds",
+    "body": [
+     "Ninety-two bars feels like standing about 900 metres under Earth's oceans, except the fluid is hot gas. Soviet Venera landers in the 1970s and 1980s survived minutes to about two hours. Venera 13 in 1982 sent colour surface images before heat and pressure ended it.",
+     "Clouds of sulfuric acid droplets wrap the planet tens of kilometres up, reflecting sunlight and hiding the surface from visible-light cameras. Radar from NASA's Magellan orbiter in the 1990s mapped the volcanic surface through the clouds."
+    ]
+   },
+   {
+    "heading": "Why Mercury is cooler despite being closer",
+    "body": [
+     "Mercury has almost no atmosphere, so heat escapes to space at night and its surface swings from scorching day to freezing night. Venus keeps its heat. Distance sets sunlight received. Atmosphere decides how much stays. Venus receives less sunlight than Mercury and ends far hotter on average.",
+     "Worked comparison: Venus reflects much sunlight from bright clouds, yet still averages 464 C. Reflectivity cannot save a planet when the air below the clouds traps heat so effectively. Climate is about energy in minus energy out, not sunshine alone."
+    ]
+   },
+   {
+    "heading": "Could life exist in the clouds?",
+    "body": [
+     "About 50 km up, temperature and pressure become Earth-like, though acid droplets remain hostile. Scientists have debated possible microbial life in cloud layers, and a 2020 phosphine claim drew attention and strong dispute. No confirmed evidence of life on Venus exists. Honest wording matters: possible niche, unproven inhabitants.",
+     "Upcoming missions, including NASA's DAVINCI probe and VERITAS radar mapper and ESA's EnVision, aim to read Venus climate history and surface change. Schedules can shift, so check agency pages for current dates."
+    ]
+   },
+   {
+    "heading": "Lessons and limits for Earth",
+    "body": [
+     "Venus shows greenhouse physics at planetary scale and what feedbacks can do over geological time. It does not mean Earth faces the same runaway on human timescales. Earth has oceans, plate tectonics, a different distance and a biosphere. The lesson is mechanism, not identical fate.",
+     "Climate models use Venus to test physics, then apply validated physics to Earth with Earth inputs. Skipping that distinction turns science into slogan, in either direction."
+    ]
+   },
+   {
+    "heading": "Venus rotation and the long day",
+    "body": [
+     "Venus rotates backwards, retrograde, once every 243 Earth days, slower than its 225-day orbit. A solar day on Venus, sunrise to sunrise, lasts about 117 Earth days. Thick air still spreads heat so effectively that night side stays nearly as hot as day side.",
+     "Slow rotation once suggested permanent cold night side. Venera and orbiter data killed that idea. Atmosphere transport beats rotation period when the blanket is this thick."
+    ]
+   },
+   {
+    "heading": "What to remember",
+    "body": [
+     "Venus is hot because dense carbon dioxide traps heat after water loss drove a runaway greenhouse. Surface: about 464 C, 92 bars, acid clouds, slow backwards spin.",
+     "Next time Venus shines as morning or evening star, remember the bright clouds hide the most extreme surface in the solar system."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Why is Venus hotter than Mercury?",
+    "a": "Venus has a thick carbon dioxide atmosphere that traps heat. Mercury has almost none, so heat escapes at night despite being closer to the Sun."
+   },
+   {
+    "q": "How hot is Venus on the surface?",
+    "a": "About 464 degrees Celsius on average, per NASA fact sheet values, hot enough to melt lead."
+   },
+   {
+    "q": "What is a runaway greenhouse effect?",
+    "a": "A feedback where warming releases or creates more greenhouse gas, causing more warming, until oceans evaporate and water is lost to space."
+   },
+   {
+    "q": "Could life exist on Venus?",
+    "a": "No confirmed evidence exists. Cloud layers near 50 km have Earth-like temperature and pressure but sulfuric acid, and claims remain disputed."
+   },
+   {
+    "q": "How strong is Venus surface pressure?",
+    "a": "About 92 bars, similar to pressure 900 metres under Earth's oceans."
+   },
+   {
+    "q": "Did Venus once have oceans?",
+    "a": "Possibly. Deuterium enrichment suggests major water loss, but ocean size and timing remain debated."
+   }
+  ],
+  "sources": [
+   {
+    "label": "NASA Science: Venus (official)",
+    "url": "https://science.nasa.gov/venus/"
+   },
+   {
+    "label": "NASA NSSDCA Venus fact sheet (official)",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html"
+   }
+  ],
+  "related": [
+   {
+    "label": "Why is Mars red?",
+    "href": "/articles/why-is-mars-red/"
+   },
+   {
+    "label": "Habitable zone explained",
+    "href": "/articles/what-is-the-habitable-zone/"
+   },
+   {
+    "label": "Solar System: the Sun",
+    "href": "/solar-system/sun/"
+   }
+  ]
+ },
+ {
+  "slug": "europa-ocean-could-it-support-life",
+  "title": "Europa's Ocean: Could Jupiter's Moon Support Life?",
+  "cat": "Moons",
+  "date": "2027-01-02",
+  "summary": "Beneath Europa's ice shell lies a global salty ocean, kept liquid by tidal heating. NASA's Europa Clipper arrives in 2030 to test habitability.",
+  "primaryKeyword": "europa ocean life",
+  "image": {
+   "src": "https://images-assets.nasa.gov/image/PIA25694/PIA25694~small.jpg",
+   "title": "Looking for Eruptions at Jupiter's Moon Europa",
+   "credit": "NASA/JPL-Caltech",
+   "date": "2022-01-01",
+   "alt": "Jupiter's moon Europa with reddish cracks across its icy surface",
+   "caption": "Europa's cracked ice shell. Credit: NASA/JPL-Caltech, PIA25694."
+  },
+  "keyFacts": [
+   [
+    "Ocean",
+    "Global, beneath ice shell, evidence from Galileo"
+   ],
+   [
+    "Ice shell",
+    "Kilometres thick, estimates vary"
+   ],
+   [
+    "Heat source",
+    "Tidal flexing from Jupiter's gravity"
+   ],
+   [
+    "Water volume",
+    "Possibly twice Earth's oceans, estimated"
+   ],
+   [
+    "Clipper launch",
+    "14 October 2024, NASA"
+   ],
+   [
+    "Clipper arrival",
+    "2030, Jupiter system"
+   ]
+  ],
+  "sections": [
+   {
+    "heading": "Quick answer: ingredients yes, life unproven",
+    "body": [
+     "Europa, one of Jupiter's large moons, likely hides a global salty ocean under an ice shell. It has liquid water, chemical ingredients and energy from tidal heating, the three ingredients astrobiologists look for. No evidence of life there exists yet. Habitability is the question NASA's Europa Clipper mission, launched 14 October 2024 and arriving at Jupiter in 2030, is built to test.",
+     "Clipper will not land or drill. It will fly by Europa dozens of times, mapping ice, measuring ocean depth and salinity through magnetic and gravity signals, and sampling any plume material. This article is global, checked against NASA Europa Clipper material on 2 January 2027. Space Explorer is independent, not an official NASA site."
+    ],
+    "table": {
+     "head": [
+      "Ingredient",
+      "Europa evidence",
+      "Still unknown"
+     ],
+     "rows": [
+      [
+       "Liquid water",
+       "Magnetic induction, surface geology",
+       "Exact depth and salinity"
+      ],
+      [
+       "Chemistry",
+       "Salts on surface, possible organics",
+       "Ocean composition in detail"
+      ],
+      [
+       "Energy",
+       "Tidal heating, possible seafloor vents",
+       "Vent activity and chemical gradients"
+      ],
+      [
+       "Shielding",
+       "Ice shell blocks radiation",
+       "Ice thickness and exchange"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "How we know an ocean is there",
+    "body": [
+     "NASA's Galileo spacecraft in the 1990s found Europa's magnetic field responds to Jupiter's changing field as a conductive salty ocean would. The surface shows cracks, ridges and disrupted terrain consistent with ice moving over liquid. Few impact craters suggest a young, resurfaced shell.",
+     "Hubble observations have reported possible water vapour plumes, still debated in detail. Each line of evidence alone is suggestive. Together they make a subsurface ocean the best explanation, while depth, thickness and chemistry remain measured ranges, not settled numbers."
+    ]
+   },
+   {
+    "heading": "Tidal heating: Jupiter kneads the moon",
+    "body": [
+     "Europa orbits Jupiter in an elliptical path, locked in resonance with Io and Ganymede. Jupiter's gravity flexes Europa as distance changes, turning orbital energy into internal heat. That heat keeps the ocean liquid far from the Sun, where surface ice sits far below freezing.",
+     "Worked sense check: sunlight at Jupiter is about 4 percent as strong as at Earth, because Jupiter is about five times farther from the Sun and light falls with distance squared. Surface warmth cannot explain liquid water. Internal tidal energy must do the work."
+    ]
+   },
+   {
+    "heading": "Ice shell, radiation and exchange",
+    "body": [
+     "Europa's surface is bombarded by radiation from Jupiter's magnetosphere, hostile to exposed life and equipment. The ice shell shields the ocean below. But shielding raises a problem: how do surface chemicals, made by radiation, reach the ocean to feed chemistry there, and how would ocean material reach instruments?",
+     "Cracks, chaos terrain and possible plumes suggest exchange happens. Clipper's radar and imaging will test where ice is thin, fractured or moving. Exchange rate decides both habitability and detectability."
+    ]
+   },
+   {
+    "heading": "What Clipper will measure",
+    "body": [
+     "Clipper carries cameras, spectrometers, ice-penetrating radar, magnetometer, plasma and dust instruments. Repeated flybys avoid lingering in the worst radiation near Europa, looping out between encounters. Gravity measurements during flybys refine interior structure. Dust and gas sampling can taste plume or sputtered surface material.",
+     "Mission success means characterising ocean, ice and geology well enough to judge habitability and choose future landing sites. It does not mean finding life. Headlines that promise otherwise misread the mission."
+    ]
+   },
+   {
+    "heading": "Europa versus Enceladus and Titan",
+    "body": [
+     "Saturn's Enceladus sprays ocean material into space through south polar geysers, easier to sample. Titan has liquid methane lakes and a thick atmosphere, different chemistry. Europa's ocean is larger and older in estimates, but harder to access under ice and radiation.",
+     "Comparing ocean worlds stops single-mission thinking. Life's ingredients may be common. Detecting life requires access, instruments and unambiguous chemistry, the hard parts everywhere."
+    ]
+   },
+   {
+    "heading": "Radiation shielding and spacecraft design",
+    "body": [
+     "Jupiter's magnetosphere traps charged particles that would destroy unshielded electronics and harm exposed life. Clipper uses a vault for sensitive electronics and an orbit that dips near Europa briefly, then retreats. Mission design is radiation management as much as instrument design.",
+     "The same radiation processes Europa's surface chemistry, creating oxidants that might feed ocean chemistry if transported down. Hazard and ingredient are the same phenomenon viewed from different depths."
+    ]
+   },
+   {
+    "heading": "What to remember",
+    "body": [
+     "Europa: ice shell, global ocean likely, tidal heat, radiation surface, Clipper arriving 2030 to test habitability. Ingredients present, inhabitants unknown.",
+     "Follow Clipper milestones by instrument results, not hype. Ocean depth, ice thickness and chemistry measurements will be the real news."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Does Europa have an ocean?",
+    "a": "Evidence from Galileo magnetic measurements and surface geology strongly indicates a global salty ocean beneath the ice shell."
+   },
+   {
+    "q": "Could Europa support life?",
+    "a": "It has water, chemistry and tidal energy, so habitability is plausible. No evidence of life exists yet."
+   },
+   {
+    "q": "When does Europa Clipper arrive?",
+    "a": "Launched 14 October 2024, it arrives in the Jupiter system in 2030 for repeated Europa flybys."
+   },
+   {
+    "q": "Will Europa Clipper land or drill?",
+    "a": "No. It flies by dozens of times with remote sensing and sampling instruments."
+   },
+   {
+    "q": "What heats Europa's ocean?",
+    "a": "Tidal flexing from Jupiter's gravity as Europa's distance changes along its orbit."
+   },
+   {
+    "q": "How thick is Europa's ice?",
+    "a": "Estimates vary from kilometres to tens of kilometres. Clipper radar aims to narrow the range."
+   }
+  ],
+  "sources": [
+   {
+    "label": "NASA Europa Clipper mission (official)",
+    "url": "https://science.nasa.gov/mission/europa-clipper/"
+   },
+   {
+    "label": "NASA Science: Europa (official)",
+    "url": "https://science.nasa.gov/jupiter/moons/europa/"
+   }
+  ],
+  "related": [
+   {
+    "label": "Europa hub",
+    "href": "/moons/europa/"
+   },
+   {
+    "label": "Ocean moons and tidal heating",
+    "href": "/articles/how-do-ocean-moons-stay-warm-tidal-heating/"
+   },
+   {
+    "label": "What is a biosignature?",
+    "href": "/articles/what-is-a-biosignature/"
+   },
+   {
+    "label": "Could we live on Titan?",
+    "href": "/articles/could-we-live-on-titan/"
+   }
+  ]
+ },
+ {
+  "slug": "what-is-the-oort-cloud",
+  "title": "What Is the Oort Cloud? The Solar System's Icy Shell",
+  "cat": "Solar System",
+  "date": "2027-01-02",
+  "summary": "The Oort Cloud is a vast spherical shell of icy bodies far beyond Pluto, source of long-period comets. No spacecraft has reached it.",
+  "primaryKeyword": "what is the oort cloud",
+  "image": {
+   "src": "https://images-assets.nasa.gov/image/PIA17308/PIA17308~medium.jpg",
+   "title": "Transneptunian Object Sizes, artist concept",
+   "credit": "NASA/JPL-Caltech",
+   "date": "2013-01-01",
+   "alt": "Artist concept comparing sizes of icy trans-Neptunian objects beyond Neptune",
+   "caption": "Artist concept of icy bodies beyond Neptune, the population family the Oort Cloud extends. Credit: NASA/JPL-Caltech, PIA17308."
+  },
+  "keyFacts": [
+   [
+    "Location",
+    "Far beyond Pluto, spherical shell"
+   ],
+   [
+    "Distance",
+    "Roughly 2,000 to 100,000 AU, estimated"
+   ],
+   [
+    "Contents",
+    "Icy planetesimals, comet nuclei"
+   ],
+   [
+    "Evidence",
+    "Long-period comet orbits"
+   ],
+   [
+    "Proposed",
+    "Jan Oort, 1950"
+   ],
+   [
+    "Visited",
+    "No spacecraft has reached it"
+   ]
+  ],
+  "sections": [
+   {
+    "heading": "Quick answer: a shell of comets we infer, not see",
+    "body": [
+     "The Oort Cloud is a proposed spherical shell of icy bodies surrounding the solar system, roughly 2,000 to 100,000 astronomical units from the Sun, where one AU is the Earth-Sun distance. Astronomers infer it from long-period comets that dive in from all directions on hugely elongated orbits. No telescope has imaged the cloud as a whole, and no spacecraft has reached it.",
+     "Dutch astronomer Jan Oort proposed it in 1950 to explain where long-period comets come from. This article is global, distances in AU and light-years, checked against NASA solar system material on 2 January 2027. Space Explorer is independent, not an official NASA site."
+    ],
+    "table": {
+     "head": [
+      "Region",
+      "Shape",
+      "Distance",
+      "Comets"
+     ],
+     "rows": [
+      [
+       "Kuiper Belt",
+       "Flat disk beyond Neptune",
+       "About 30 to 55 AU",
+       "Short-period comets"
+      ],
+      [
+       "Scattered disk",
+       "Tilted, stretched orbits",
+       "Beyond Kuiper Belt",
+       "Some comets"
+      ],
+      [
+       "Oort Cloud",
+       "Spherical shell",
+       "Thousands to 100,000 AU",
+       "Long-period comets"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "How big is that, really",
+    "body": [
+     "Pluto averages about 39 AU from the Sun. The inner Oort Cloud may begin around 2,000 AU, fifty times farther. The outer edge near 100,000 AU is about 1.6 light-years, a large fraction of the distance to Proxima Centauri at 4.25 light-years. The Sun's gravitational domain fades into the galaxy's tides there.",
+     "Worked example: Voyager 1, the farthest human-made object, is only a few hundred AU out after launching in 1977. At its speed, reaching even the inner Oort Cloud would take thousands of years. Scale, not technology alone, keeps the cloud unvisited."
+    ]
+   },
+   {
+    "heading": "How the cloud formed",
+    "body": [
+     "Icy planetesimals formed near the giant planets, then gravitational encounters with Jupiter, Saturn, Uranus and Neptune flung many outward. Passing stars and galactic tides reshaped their orbits into a spherical shell. The cloud is a fossil record of planet formation, preserved in deep cold.",
+     "Objects there have barely changed since the solar system formed about 4.6 billion years ago. A comet falling inward carries ancient ice and dust, which is why comet missions sample early solar system chemistry."
+    ]
+   },
+   {
+    "heading": "Long-period comets: messengers",
+    "body": [
+     "Occasionally a passing star, galactic tide or giant molecular cloud nudges an Oort object inward. It falls toward the Sun over millions of years, heats near perihelion, grows a coma and tails, and may be seen once in recorded history. Halley's comet, period about 76 years, is a short-period Kuiper Belt object by contrast.",
+     "Long-period comets arrive from all inclinations, including retrograde orbits, matching a spherical source. Short-period comets hug the planetary plane, matching a disk source. Orbit geometry is the evidence."
+    ]
+   },
+   {
+    "heading": "Sedna and the inner edge",
+    "body": [
+     "Sedna, discovered in 2003, orbits between about 76 and 900 AU, far beyond the Kuiper Belt yet inside classic Oort distances. Objects like Sedna may populate an inner Oort region or detached population. Surveys keep finding distant bodies that refine where one region ends and another begins.",
+     "Definitions are working tools. As surveys improve, boundaries move. Honest reporting gives distance ranges and labels estimates, rather than pretending the cloud has a surveyed fence."
+    ]
+   },
+   {
+    "heading": "Threats, showers and speculation",
+    "body": [
+     "A passing star could in theory disturb many Oort objects and raise comet flux over millions of years. No such event is known to be imminent. Claims tying specific extinctions to Oort showers need geological and astronomical evidence together, and remain debated.",
+     "The cloud also defines the solar system's outer boundary in gravitational terms, beyond the heliosphere where solar wind ends. Where the solar system ends depends on whether you mean wind, planets or gravity."
+    ]
+   },
+   {
+    "heading": "Interstellar visitors versus Oort comets",
+    "body": [
+     "Objects such as Oumuamua in 2017 and comet Borisov in 2019 arrived on hyperbolic paths, unbound to the Sun, proving interstellar origin. Oort comets remain bound on huge ellipses. Orbit energy separates solar system natives from visitors.",
+     "Surveys now watch for both populations. Each interstellar object samples planet formation around another star, while Oort comets sample our own system's earliest ice."
+    ]
+   },
+   {
+    "heading": "What to remember",
+    "body": [
+     "Oort Cloud: spherical icy shell, thousands to 100,000 AU, source of long-period comets, inferred from orbits, never visited. Kuiper Belt is the flat disk far closer in.",
+     "When a bright long-period comet appears, you are watching an Oort object fall from near-interstellar distance. That is the cloud made visible, one messenger at a time."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "What is the Oort Cloud in simple words?",
+    "a": "A vast spherical shell of icy bodies far beyond Pluto, inferred as the source of long-period comets."
+   },
+   {
+    "q": "How far away is the Oort Cloud?",
+    "a": "Roughly 2,000 to 100,000 AU from the Sun, with outer parts about 1.6 light-years away. Boundaries are estimates."
+   },
+   {
+    "q": "Has any spacecraft reached the Oort Cloud?",
+    "a": "No. Voyager 1 is only a few hundred AU out, thousands of years from the inner cloud at current speed."
+   },
+   {
+    "q": "What is the difference between Kuiper Belt and Oort Cloud?",
+    "a": "The Kuiper Belt is a flat disk beyond Neptune. The Oort Cloud is a spherical shell vastly farther out."
+   },
+   {
+    "q": "Who proposed the Oort Cloud?",
+    "a": "Jan Oort in 1950, to explain long-period comet origins."
+   },
+   {
+    "q": "Where do long-period comets come from?",
+    "a": "The Oort Cloud, nudged inward by galactic tides or passing stars over millions of years."
+   }
+  ],
+  "sources": [
+   {
+    "label": "NASA Science: Kuiper Belt and Oort Cloud (official)",
+    "url": "https://science.nasa.gov/solar-system/kuiper-belt/"
+   },
+   {
+    "label": "NASA Science: Comets (official)",
+    "url": "https://science.nasa.gov/solar-system/comets/"
+   }
+  ],
+  "related": [
+   {
+    "label": "Oort Cloud hub",
+    "href": "/solar-system/oort-cloud/"
+   },
+   {
+    "label": "Kuiper Belt hub",
+    "href": "/solar-system/kuiper-belt/"
+   },
+   {
+    "label": "Where the solar system ends",
+    "href": "/articles/where-does-the-solar-system-end-heliosphere/"
+   },
+   {
+    "label": "Why Pluto is not a planet",
+    "href": "/articles/why-pluto-is-not-a-planet/"
+   }
+  ]
+ },
+ {
+  "slug": "how-do-rockets-work",
+  "title": "How Do Rockets Work? Thrust, Staging and the Rocket Equation",
+  "cat": "Spacecraft and Rockets",
+  "date": "2027-01-02",
+  "summary": "Rockets push exhaust one way and move the other, by Newton's third law. Staging and the rocket equation explain why most of a rocket is fuel.",
+  "primaryKeyword": "how do rockets work",
+  "image": {
+   "src": "https://images-assets.nasa.gov/image/B1B_Crew_Night_Launch/B1B_Crew_Night_Launch~medium.jpg",
+   "title": "NASA SLS Block 1B Crew Rocket night launch, illustration",
+   "credit": "NASA",
+   "date": "2020-01-01",
+   "alt": "Artist illustration of a large NASA rocket launching at night with bright exhaust plume",
+   "caption": "Artist illustration of NASA SLS Block 1B launch. Credit: NASA."
+  },
+  "keyFacts": [
+   [
+    "Principle",
+    "Newton's third law, action and reaction"
+   ],
+   [
+    "Vacuum",
+    "Rockets work better without air drag"
+   ],
+   [
+    "Key limit",
+    "Rocket equation, fuel must lift fuel"
+   ],
+   [
+    "Staging",
+    "Drop empty tanks to save mass"
+   ],
+   [
+    "Orbit speed",
+    "About 7.8 km per second in low Earth orbit"
+   ],
+   [
+    "Efficiency",
+    "Specific impulse measures exhaust speed"
+   ]
+  ],
+  "sections": [
+   {
+    "heading": "Quick answer: throw mass backward, move forward",
+    "body": [
+     "A rocket burns propellant and expels hot gas backward at high speed. By Newton's third law, every action has an equal opposite reaction, so the rocket accelerates forward. It does not push against air or ground. In vacuum it works even better, with no drag and exhaust expanding freely.",
+     "A balloon releasing air is the kitchen version. A rocket is the controlled, continuous, high-energy version. This article is global, units metric, checked against NASA Glenn rocket principles material on 2 January 2027. Space Explorer is independent, not an official NASA site."
+    ],
+    "table": {
+     "head": [
+      "Term",
+      "Meaning",
+      "Why it matters"
+     ],
+     "rows": [
+      [
+       "Thrust",
+       "Force from expelled exhaust",
+       "Must beat gravity and drag at liftoff"
+      ],
+      [
+       "Specific impulse",
+       "Efficiency, exhaust speed measure",
+       "Higher means less propellant per push"
+      ],
+      [
+       "Delta-v",
+       "Total velocity change budget",
+       "Mission feasibility in one number"
+      ],
+      [
+       "Mass ratio",
+       "Full mass divided by empty mass",
+       "Rocket equation input"
+      ],
+      [
+       "Staging",
+       "Dropping spent sections",
+       "Avoids carrying dead weight"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "The rocket equation: fuel must lift fuel",
+    "body": [
+     "Konstantin Tsiolkovsky's rocket equation links velocity change to exhaust speed and mass ratio, with a logarithm. In plain words, each extra unit of speed costs exponentially more propellant, because early fuel must lift later fuel. That is why launch rockets are mostly propellant by mass and payloads are small fractions.",
+     "Worked example: reaching low Earth orbit needs about 9 to 10 km per second of delta-v including gravity and drag losses, though orbital speed itself is about 7.8 km per second. Chemical exhaust speeds of a few km per second force mass ratios that demand staging. Physics sets the shape of every launch vehicle."
+    ]
+   },
+   {
+    "heading": "Staging: drop what is empty",
+    "body": [
+     "Stages are rocket sections with their own engines and tanks. When a stage empties, it separates, and the next stage accelerates a lighter vehicle. Without staging, a single-stage chemical rocket to orbit is brutally hard because tanks and engines count as dead mass all the way.",
+     "Reusable first stages, flown by SpaceX and others, recover the largest hardware. Reuse saves manufacturing cost but needs propellant reserved for landing, trading payload. Engineering is trade-offs with numbers attached."
+    ]
+   },
+   {
+    "heading": "Propellant choices",
+    "body": [
+     "Liquid hydrogen and oxygen give high efficiency but need deep cryogenic storage and large tanks. Kerosene and oxygen are denser and easier to handle. Methane and oxygen balance performance, storage and reuse. Solid propellants give huge thrust and simplicity but cannot throttle or stop easily once lit.",
+     "Electric ion propulsion expels charged atoms at very high speed with tiny thrust, ideal for deep-space cruise over months, useless for liftoff. Match propulsion to mission phase: chemical to escape gravity, electric to cruise efficiently."
+    ]
+   },
+   {
+    "heading": "Guidance, structure and surviving flight",
+    "body": [
+     "Rockets steer by gimbaling engines, small thrusters and aerodynamic surfaces in atmosphere. Structures must be light yet survive vibration, aerodynamic pressure at max-Q and engine loads. Heat shields protect returning capsules and reusable stages. Most mass and cost hides in reliability: valves, sensors, software and testing.",
+     "Countdown scrubs are this system working. A sensor reading outside limits stops launch because flight stresses forgive nothing. Boring reliability is the product."
+    ]
+   },
+   {
+    "heading": "Orbit is falling sideways",
+    "body": [
+     "Reaching space, about 100 km up by the Karman line convention, is easier than staying there. Orbit means moving sideways fast enough that Earth's surface curves away as you fall. That is why orbital rockets pitch over and accelerate horizontally, and why suborbital hops need far less energy.",
+     "Space stations, satellites and crewed capsules all fall continuously around Earth. Weightlessness is free fall, not absence of gravity. Gravity at station altitude is almost as strong as on the ground."
+    ]
+   },
+   {
+    "heading": "Delta-v budgets for real missions",
+    "body": [
+     "Mission planners add delta-v for launch, orbit changes, transfers, landing and reserves. Low Earth orbit needs about 9 to 10 km per second including losses. Geostationary transfer adds more. Landing on the Moon needs braking burns because no atmosphere helps. Mars adds months of cruise and entry heating.",
+     "Reusable stages, refuelling depots and electric propulsion all attack the same budget from different sides. Ask for the delta-v map and any mission claim becomes testable."
+    ]
+   },
+   {
+    "heading": "What to remember",
+    "body": [
+     "Rockets throw mass backward to move forward, work in vacuum, obey an exponential fuel law and stage away empty mass. Orbit is speed sideways, not just height.",
+     "Watch a launch and name the events: liftoff, max-Q, stage separation, fairing jettison, orbit insertion. Each is the rocket equation being managed in public."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "How do rockets work in space with nothing to push against?",
+    "a": "They push exhaust backward and the rocket reacts forward, by Newton's third law. No air or ground is needed."
+   },
+   {
+    "q": "Why are rockets mostly fuel?",
+    "a": "The rocket equation: fuel must lift later fuel, so velocity costs propellant exponentially. Payload is a small mass fraction."
+   },
+   {
+    "q": "What is staging in rockets?",
+    "a": "Dropping empty rocket sections during flight so remaining engines accelerate less dead mass."
+   },
+   {
+    "q": "What is specific impulse?",
+    "a": "A measure of propulsion efficiency tied to exhaust speed. Higher means more push per unit of propellant."
+   },
+   {
+    "q": "Why do rockets tilt over after launch?",
+    "a": "To build horizontal speed for orbit. Orbit is falling around Earth, requiring about 7.8 km per second sideways in low orbit."
+   },
+   {
+    "q": "Can ion propulsion launch from Earth?",
+    "a": "No. Ion thrust is tiny. It excels at long deep-space cruise after chemical rockets escape gravity."
+   }
+  ],
+  "sources": [
+   {
+    "label": "NASA Glenn: Beginner guide to aeronautics (official)",
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/"
+   },
+   {
+    "label": "NASA: Rockets (official)",
+    "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-a-rocket/"
+   }
+  ],
+  "related": [
+   {
+    "label": "Rockets hub",
+    "href": "/rockets/"
+   },
+   {
+    "label": "Ion propulsion explained",
+    "href": "/articles/how-does-ion-propulsion-work/"
+   },
+   {
+    "label": "Starship vs Saturn V",
+    "href": "/articles/starship-vs-saturn-v/"
+   }
+  ]
+ },
+ {
+  "slug": "what-is-the-habitable-zone",
+  "title": "What Is the Habitable Zone? Goldilocks Zone, With Caveats",
+  "cat": "Exoplanets",
+  "date": "2027-01-02",
+  "summary": "The habitable zone is where a rocky planet could hold liquid surface water. It does not mean inhabited, or even habitable. Atmosphere decides.",
+  "primaryKeyword": "what is the habitable zone",
+  "image": {
+   "src": "https://images-assets.nasa.gov/image/PIA21423/PIA21423~medium.jpg",
+   "title": "Surface of TRAPPIST-1f, artist concept",
+   "credit": "NASA/JPL-Caltech",
+   "date": "2017-02-22",
+   "alt": "Artist concept of the rocky surface of exoplanet TRAPPIST-1f under a red dwarf sky",
+   "caption": "Artist concept of TRAPPIST-1f surface. Credit: NASA/JPL-Caltech, PIA21423."
+  },
+  "keyFacts": [
+   [
+    "Definition",
+    "Distance range for possible liquid surface water"
+   ],
+   [
+    "Also called",
+    "Goldilocks zone"
+   ],
+   [
+    "Depends on",
+    "Star brightness, planet atmosphere, geology"
+   ],
+   [
+    "Earth",
+    "Inside Sun's zone, near inner part by some models"
+   ],
+   [
+    "Red dwarfs",
+    "Zone close in, tidal locking likely"
+   ],
+   [
+    "Caveat",
+    "Habitable zone does not mean inhabited"
+   ]
+  ],
+  "sections": [
+   {
+    "heading": "Quick answer: possible liquid water, nothing more",
+    "body": [
+     "The habitable zone is the distance range from a star where a rocky planet with a suitable atmosphere could maintain liquid water on its surface. Too close, water evaporates and may be lost. Too far, it freezes. The nickname Goldilocks zone means not too hot, not too cold, in energy received.",
+     "It is a screening tool, not a life detector. Venus and Mars sit near or in optimistic versions of the Sun's zone by some definitions, yet neither has surface oceans today. Atmosphere, geology, magnetic field, rotation and history decide outcomes. This article is global, checked against NASA exoplanet material on 2 January 2027. Space Explorer is independent, not an official NASA site."
+    ],
+    "table": {
+     "head": [
+      "Star type",
+      "Zone location",
+      "Main complication"
+     ],
+     "rows": [
+      [
+       "Sun-like",
+       "About Earth distance scale",
+       "Atmosphere still decides"
+      ],
+      [
+       "Red dwarf",
+       "Close to star, short orbits",
+       "Flares, tidal locking"
+      ],
+      [
+       "Bright hot star",
+       "Far from star",
+       "Short stellar lifetime"
+      ],
+      [
+       "White dwarf remnant",
+       "Very close, evolving",
+       "Star cooling over time"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "How the zone is calculated",
+    "body": [
+     "Models balance incoming starlight against outgoing infrared heat, assuming an atmosphere with water and carbon dioxide feedbacks. Inner edge estimates use runaway greenhouse limits. Outer edge uses maximum greenhouse warming before carbon dioxide condenses. Different assumptions give conservative and optimistic zones, so ranges must be quoted with definitions.",
+     "Worked sense check: move Earth to half its distance and sunlight quadruples, because light falls with distance squared. Move it twice as far and sunlight quarters. Small distance changes mean large climate forcing, which is why zone boundaries matter."
+    ]
+   },
+   {
+    "heading": "Red dwarf planets: close zones, hard conditions",
+    "body": [
+     "Most stars are red dwarfs, dim and long-lived, so their zones hug the star with orbits of days to weeks. Planets there may be tidally locked, one face in permanent day, unless atmosphere and oceans move heat. Flares can strip atmospheres and bathe surfaces in radiation, especially early in the star's life.",
+     "TRAPPIST-1 hosts seven Earth-sized planets, several in or near the zone, making it a prime laboratory. Proxima b also sits in its red dwarf's zone. Studying their atmospheres with Webb and future telescopes tests whether zone planets keep air at all."
+    ]
+   },
+   {
+    "heading": "Beyond surface water: subsurface oceans",
+    "body": [
+     "Europa and Enceladus sit far outside the Sun's surface habitable zone, yet likely hold liquid oceans under ice, heated by tides. The classic zone misses subsurface habitability. Astrobiology therefore uses two maps: surface-water zones for rocky planets, and internal-heat oceans for icy moons.",
+     "This widens the search and complicates headlines. Habitable can mean surface oceans under a sky, or dark oceans under ice with chemical energy. Specify which you mean."
+    ]
+   },
+   {
+    "heading": "What would make a zone planet truly promising",
+    "body": [
+     "Evidence stacks: rocky mass and size, atmosphere detected with water vapour and carbon dioxide, temperate brightness temperature, stable star, and chemistry out of equilibrium that geology alone struggles to explain. Single-gas claims, especially oxygen or methane alone, have non-life explanations that must be ruled out.",
+     "That is why biosignature science demands context: planet, star, atmosphere and false-positive tests together. A zone address is the start of the case, never the verdict."
+    ]
+   },
+   {
+    "heading": "Earth's place and the moving zone",
+    "body": [
+     "Stars brighten as they age, so zones move outward over billions of years. Earth has stayed habitable through feedbacks including carbon dioxide weathering, plate tectonics and life itself altering air. Future brightening will eventually push Earth toward inner-edge stress on geological timescales, far beyond human planning horizons.",
+     "Human-caused climate change is a different, fast forcing within the zone. Confusing geological zone movement with present climate change mixes timescales by billions of years."
+    ]
+   },
+   {
+    "heading": "Atmosphere loss around active stars",
+    "body": [
+     "A planet can start in the zone and lose its atmosphere to stellar wind and flares, especially around young red dwarfs. Mars lost much of its early atmosphere as its magnetic field faded and solar wind stripped gas. Zone calculations that ignore escape overpromise.",
+     "Webb observations of rocky exoplanets test for atmospheres directly through heat signatures. Bare rock results are progress too: they prune false hope and refine target lists."
+    ]
+   },
+   {
+    "heading": "What to remember",
+    "body": [
+     "Habitable zone: possible liquid surface water by distance and starlight, atmosphere permitting. Not inhabited, not guaranteed habitable, and not the only place oceans can exist.",
+     "When a headline says Earth-like planet in habitable zone, ask for mass, atmosphere evidence and star activity. Those answers separate screening from discovery."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "What is the habitable zone in simple words?",
+    "a": "The distance from a star where a rocky planet with the right atmosphere could have liquid water on its surface."
+   },
+   {
+    "q": "Does habitable zone mean life exists there?",
+    "a": "No. It means liquid surface water is possible in principle. Atmosphere and history decide, and life needs separate evidence."
+   },
+   {
+    "q": "Why is Venus not habitable if near the zone?",
+    "a": "Its thick carbon dioxide atmosphere drove a runaway greenhouse. Zone position alone does not guarantee surface water."
+   },
+   {
+    "q": "What is the Goldilocks zone?",
+    "a": "A nickname for the habitable zone: not too hot, not too cold for liquid surface water."
+   },
+   {
+    "q": "Can moons outside the habitable zone have oceans?",
+    "a": "Yes. Europa and Enceladus likely hold subsurface oceans heated by tides, far from the Sun's surface zone."
+   },
+   {
+    "q": "Why are red dwarf habitable zones challenging?",
+    "a": "Zones sit close to flare-active stars, and planets may be tidally locked, threatening atmospheres."
+   }
+  ],
+  "sources": [
+   {
+    "label": "NASA Exoplanet Exploration (official)",
+    "url": "https://exoplanets.nasa.gov/"
+   },
+   {
+    "label": "NASA Science: Habitable zone (official)",
+    "url": "https://science.nasa.gov/exoplanets/habitable-zone/"
+   }
+  ],
+  "related": [
+   {
+    "label": "Habitable zone hub",
+    "href": "/exoplanets/habitable-zone/"
+   },
+   {
+    "label": "How exoplanets are found",
+    "href": "/articles/how-exoplanets-are-found/"
+   },
+   {
+    "label": "What is a biosignature?",
+    "href": "/articles/what-is-a-biosignature/"
+   },
+   {
+    "label": "Europa ocean and life",
+    "href": "/articles/europa-ocean-could-it-support-life/"
+   }
+  ]
+ },
+ {
+  "slug": "parker-solar-probe-fastest-spacecraft",
+  "title": "Parker Solar Probe: Fastest Spacecraft, Closest to the Sun",
+  "cat": "Space Missions",
+  "date": "2027-01-02",
+  "summary": "On 24 December 2024 Parker Solar Probe passed 3.8 million miles from the Sun at 430,000 mph, the fastest human-made object ever, NASA confirmed.",
+  "primaryKeyword": "parker solar probe fastest spacecraft",
+  "image": {
+   "src": "https://images-assets.nasa.gov/image/KSC-20180419-PH_KLS01_0054/KSC-20180419-PH_KLS01_0054~medium.jpg",
+   "title": "Parker Solar Probe Antenna Deployment",
+   "credit": "NASA/KSC",
+   "date": "2018-04-19",
+   "alt": "Parker Solar Probe spacecraft during antenna deployment testing before launch",
+   "caption": "Parker Solar Probe during pre-launch testing, April 2018. Credit: NASA/KSC."
+  },
+  "keyFacts": [
+   [
+    "Record pass",
+    "24 December 2024, NASA confirmed"
+   ],
+   [
+    "Closest distance",
+    "3.8 million miles, about 6.1 million km from surface"
+   ],
+   [
+    "Top speed",
+    "430,000 mph, about 692,000 km/h"
+   ],
+   [
+    "Launched",
+    "12 August 2018, Delta IV Heavy"
+   ],
+   [
+    "Venus flybys",
+    "Seven gravity assists"
+   ],
+   [
+    "Heat shield",
+    "Carbon composite, faces about 1,377 C"
+   ]
+  ],
+  "sections": [
+   {
+    "heading": "Quick answer: fastest by falling toward the Sun",
+    "body": [
+     "NASA's Parker Solar Probe is the fastest human-made object ever. On 24 December 2024 it passed about 3.8 million miles, roughly 6.1 million km, above the Sun's surface at about 430,000 miles per hour, near 692,000 km per hour. NASA confirmed the record pass days later by beacon signal. Speed is measured relative to the Sun at perihelion, the closest point of its orbit.",
+     "Parker got fast by shedding sideways orbital speed through seven Venus gravity assists since its 12 August 2018 launch, letting solar gravity accelerate it on each dive. This article is global, units imperial and metric, checked against NASA Science reporting on 2 January 2027. Space Explorer is independent, not an official NASA site."
+    ],
+    "table": {
+     "head": [
+      "Milestone",
+      "Date",
+      "Record"
+     ],
+     "rows": [
+      [
+       "Launch",
+       "12 Aug 2018",
+       "Delta IV Heavy from Cape Canaveral"
+      ],
+      [
+       "Beat Helios 2 speed",
+       "29 Oct 2018",
+       "Fastest relative to Sun then"
+      ],
+      [
+       "First corona entry",
+       "2021",
+       "First spacecraft inside Sun's atmosphere"
+      ],
+      [
+       "Final Venus flyby",
+       "6 Nov 2024",
+       "Set record orbit"
+      ],
+      [
+       "Closest, fastest pass",
+       "24 Dec 2024",
+       "3.8 million miles, 430,000 mph"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "Why go that close: the corona mystery",
+    "body": [
+     "The Sun's visible surface is about 5,500 degrees Celsius. Its outer atmosphere, the corona, reaches millions of degrees, hotter farther from the heat source. Parker flies through the corona to measure magnetic fields, plasma and energetic particles where solar wind is born and accelerated.",
+     "Solar wind and storms affect satellites, power grids, aviation and astronauts. Understanding heating and acceleration improves space weather forecasting. Parker is a physics mission with practical consequences, not a stunt."
+    ]
+   },
+   {
+    "heading": "Surviving the dive: heat shield and autonomy",
+    "body": [
+     "A carbon composite heat shield about 11.5 cm thick faces temperatures around 1,377 degrees Celsius while instruments behind it stay near room temperature. The spacecraft must keep the shield pointed at the Sun autonomously, because signal delay and intense conditions rule out joystick control during encounters.",
+     "Worked example: at 692,000 km per hour, Parker crosses the Earth-Moon distance of 384,400 km in about 33 minutes. It holds that speed only near perihelion, slowing as it climbs back out, trading speed for height like a roller coaster."
+    ]
+   },
+   {
+    "heading": "Gravity assists: braking to fall faster",
+    "body": [
+     "Earth orbits the Sun at about 30 km per second sideways. To fall close to the Sun, a spacecraft must cancel much of that sideways motion, which rockets alone cannot afford. Venus flybys stole orbital energy in planned encounters, shrinking Parker's orbit step by step over six years.",
+     "This is the counterintuitive heart of the mission: Parker became fastest by first slowing down relative to Earth's orbit, then letting the Sun's gravity do the accelerating on each plunge."
+    ]
+   },
+   {
+    "heading": "What Parker has found",
+    "body": [
+     "Parker has mapped coronal magnetic structures, found switchbacks, sudden reversals in solar wind magnetic field, measured dust-free zones near the Sun and sampled energetic particles at their source. Each closer pass adds data no remote telescope can gather, because the instruments are inside the plasma.",
+     "Results refine models of solar wind and coronal heating without closing every question. That is normal frontier science: sharper questions, better constraints, new puzzles in the data."
+    ]
+   },
+   {
+    "heading": "Records in context",
+    "body": [
+     "Helios 2 held the speed record from 1976 until Parker passed it in 2018. Crewed speed records are separate and far slower. Parker speed is heliocentric, relative to the Sun, at perihelion. Comparing it with Earth-relative speeds without naming the frame misleads.",
+     "Mission extensions keep Parker diving at record distance while instruments and propellant allow. Check NASA mission pages for current encounter dates, because schedules and status update."
+    ]
+   },
+   {
+    "heading": "Space weather: why solar wind data matters",
+    "body": [
+     "Coronal mass ejections can disturb Earth's magnetosphere, threaten satellites, disrupt radio and GPS, and induce currents in power grids. Parker measures source regions and particle acceleration, feeding forecast models that warn operators hours to days ahead.",
+     "Forecasting space weather protects infrastructure modern life assumes. A physics mission inside the corona becomes practical insurance for grids, aviation and crewed flight beyond low orbit."
+    ]
+   },
+   {
+    "heading": "What to remember",
+    "body": [
+     "Parker Solar Probe: launched 2018, seven Venus assists, 3.8 million miles from the Sun and 430,000 mph on 24 December 2024, shielded carbon face to the corona. Fastest object humans have built.",
+     "When speed headlines appear, ask relative to what, at what point in orbit, and confirmed by whom. Parker passes all three tests."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "How fast is Parker Solar Probe?",
+    "a": "About 430,000 mph, roughly 692,000 km per hour at closest approach, relative to the Sun. NASA confirmed the 24 December 2024 record pass."
+   },
+   {
+    "q": "How close does Parker Solar Probe get to the Sun?",
+    "a": "About 3.8 million miles, roughly 6.1 million km, above the solar surface at record perihelion."
+   },
+   {
+    "q": "How does Parker survive the heat?",
+    "a": "A thick carbon composite heat shield faces the Sun, keeping instruments near room temperature behind it, with autonomous pointing."
+   },
+   {
+    "q": "Why did Parker fly by Venus seven times?",
+    "a": "Gravity assists shed sideways orbital speed so solar gravity could pull it into closer, faster dives."
+   },
+   {
+    "q": "What is Parker Solar Probe studying?",
+    "a": "The corona, solar wind origin, magnetic fields and energetic particles, to solve coronal heating and improve space weather understanding."
+   },
+   {
+    "q": "When was Parker Solar Probe launched?",
+    "a": "12 August 2018 on a Delta IV Heavy from Cape Canaveral, Florida."
+   }
+  ],
+  "sources": [
+   {
+    "label": "NASA Science: Parker closest pass record (official)",
+    "url": "https://science.nasa.gov/science-research/heliophysics/nasas-parker-solar-probe-makes-history-with-closest-pass-to-sun/"
+   },
+   {
+    "label": "NASA Parker Solar Probe mission (official)",
+    "url": "https://science.nasa.gov/mission/parker-solar-probe/"
+   }
+  ],
+  "related": [
+   {
+    "label": "The Sun hub",
+    "href": "/solar-system/sun/"
+   },
+   {
+    "label": "How rockets work",
+    "href": "/articles/how-do-rockets-work/"
+   },
+   {
+    "label": "NASA Lucy mission",
+    "href": "/articles/nasa-lucy-mission-trojan-asteroids-2027/"
+   }
+  ]
+ },
+ {
   "slug": "what-is-cosmic-inflation",
   "title": "What Is Cosmic Inflation? Evidence and Open Questions",
   "cat": "Universe",
@@ -2485,7 +4343,7 @@
    "credit": "NASA Johnson Space Center",
    "date": "2025-06-26",
    "alt": "Axiom Mission 4 and Expedition 73 crew members posing together inside the Harmony module of the International Space Station",
-   "caption": "The Axiom Mission 4 and Expedition 73 crews pose inside the Harmony module on 26 June 2025. The group includes Shubhanshu Shukla of India and Sławosz Uznański-Wiśniewski of ESA. Credit: NASA Johnson Space Center."
+   "caption": "The Axiom Mission 4 and Expedition 73 crews pose inside the Harmony module on 26 June 2025. The group includes Shubhanshu Shukla of India and S\u0142awosz Uzna\u0144ski-Wi\u015bniewski of ESA. Credit: NASA Johnson Space Center."
   },
   "keyFacts": [
    [
